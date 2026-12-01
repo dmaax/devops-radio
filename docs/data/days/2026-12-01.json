@@ -1,0 +1,663 @@
+{
+ "date": "2026-12-01",
+ "weekday": 1,
+ "weekday_name": "Terça",
+ "title": "Terça · deep focus 🎧",
+ "description": "Minimal, deep tech e deep house instrumental. Notificações no mudo.",
+ "genres": [
+  "Deep House",
+  "Minimal / Deep Tech",
+  "Techno (Raw / Deep / Hypnotic)"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 246,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "3IED76o87zKWeqBz3xB2mV",
+   "title": "Feel It",
+   "artists": [
+    "Karmon"
+   ],
+   "genre": "Deep House",
+   "bpm": 118,
+   "camelot": "8B",
+   "energy": 0.53,
+   "instrumental": 0.89,
+   "duration_s": 486
+  },
+  {
+   "n": 2,
+   "id": "7LmhpcvKYAhuSPbPV9OaNp",
+   "title": "She's On Fire - Maya Jane Coles Remix",
+   "artists": [
+    "Bo Saris",
+    "Maya Jane Coles"
+   ],
+   "genre": "Deep House",
+   "bpm": 118,
+   "camelot": "9A",
+   "energy": 0.61,
+   "instrumental": 0.81,
+   "duration_s": 360
+  },
+  {
+   "n": 3,
+   "id": "77CrqzLz5ZPXvm5d5Tn1Iw",
+   "title": "Bluesky",
+   "artists": [
+    "Karmon"
+   ],
+   "genre": "Deep House",
+   "bpm": 119,
+   "camelot": "10B",
+   "energy": 0.37,
+   "instrumental": 0.86,
+   "duration_s": 469
+  },
+  {
+   "n": 4,
+   "id": "3fClZVCcMlEDiZgTiJF96R",
+   "title": "Quarantine Cowboys",
+   "artists": [
+    "Daniel Jaeger",
+    "Valenti"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 119,
+   "camelot": "10A",
+   "energy": 0.56,
+   "instrumental": 0.87,
+   "duration_s": 350
+  },
+  {
+   "n": 5,
+   "id": "6Rr68P1ZxzCZOPn4kfNf11",
+   "title": "Petroleum",
+   "artists": [
+    "Kris Davis"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 119,
+   "camelot": "9A",
+   "energy": 0.66,
+   "instrumental": 0.89,
+   "duration_s": 420
+  },
+  {
+   "n": 6,
+   "id": "6lEM7FPuQapGIDEwy0tNvj",
+   "title": "Wake Up - Nuage Remix",
+   "artists": [
+    "Sterling Grove",
+    "Ellyn Woods",
+    "Nuage"
+   ],
+   "genre": "Deep House",
+   "bpm": 119,
+   "camelot": "3A",
+   "energy": 0.72,
+   "instrumental": 0.88,
+   "duration_s": 216
+  },
+  {
+   "n": 7,
+   "id": "7i0YstRYGpnBmOscFys0yH",
+   "title": "Libellula - Alexander Bogdanov Remix",
+   "artists": [
+    "Francesco Tamburrano",
+    "Alexander Bogdanov"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "2B",
+   "energy": 0.3,
+   "instrumental": 0.9,
+   "duration_s": 468
+  },
+  {
+   "n": 8,
+   "id": "2fg0iwuorLfQzsmK88ZHj6",
+   "title": "Where you loose yourself",
+   "artists": [
+    "Tone Temple"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "9A",
+   "energy": 0.48,
+   "instrumental": 0.87,
+   "duration_s": 350
+  },
+  {
+   "n": 9,
+   "id": "7HfnM2PzqFmGrwEOloObE6",
+   "title": "White Rabbit",
+   "artists": [
+    "Gurhan"
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "2B",
+   "energy": 0.56,
+   "instrumental": 0.82,
+   "duration_s": 419
+  },
+  {
+   "n": 10,
+   "id": "7g1K0Hq3OIBhbhQSxA6GFc",
+   "title": "Balcony in Milano",
+   "artists": [
+    "Palmate"
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "6A",
+   "energy": 0.65,
+   "instrumental": 0.87,
+   "duration_s": 192
+  },
+  {
+   "n": 11,
+   "id": "4p2huo3cTwy477D3Y9bKWP",
+   "title": "Night Blooming Jasmine - Rodriguez Jr. Remix Edit",
+   "artists": [
+    "Eli & Fur",
+    "Rodriguez Jr."
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "4A",
+   "energy": 0.69,
+   "instrumental": 0.72,
+   "duration_s": 316
+  },
+  {
+   "n": 12,
+   "id": "36JlfppB5TBeYdAhUxUq5m",
+   "title": "Sparta",
+   "artists": [
+    "Ten Walls"
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "4A",
+   "energy": 0.73,
+   "instrumental": 0.89,
+   "duration_s": 355
+  },
+  {
+   "n": 13,
+   "id": "5Q0ZCy1ZfikDAgjuJhnSpp",
+   "title": "State of Grace",
+   "artists": [
+    "Booka Shade"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 120,
+   "camelot": "3B",
+   "energy": 0.74,
+   "instrumental": 0.91,
+   "duration_s": 389
+  },
+  {
+   "n": 14,
+   "id": "0sRu1LD1obAV8x0NE7NUZe",
+   "title": "True",
+   "artists": [
+    "Anthony Mea"
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "11A",
+   "energy": 0.77,
+   "instrumental": 0.91,
+   "duration_s": 376
+  },
+  {
+   "n": 15,
+   "id": "59AENqTzAkXWJKutjR08Nb",
+   "title": "Mutual Motion",
+   "artists": [
+    "Loure"
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "10B",
+   "energy": 0.79,
+   "instrumental": 0.61,
+   "duration_s": 374
+  },
+  {
+   "n": 16,
+   "id": "4cNzR9qeeTLUYpG4KMHEmT",
+   "title": "Silk Dub",
+   "artists": [
+    "Move D"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "4B",
+   "energy": 0.33,
+   "instrumental": 0.9,
+   "duration_s": 306
+  },
+  {
+   "n": 17,
+   "id": "7lRamlFCjrv819aSw591bR",
+   "title": "Deep Deluxe",
+   "artists": [
+    "Edmund"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "11B",
+   "energy": 0.74,
+   "instrumental": 0.9,
+   "duration_s": 385
+  },
+  {
+   "n": 18,
+   "id": "6V4Q5e0Ovxc03e43SxSMjT",
+   "title": "Sooty Shearwater, King of Migration",
+   "artists": [
+    "Fatima Yamaha"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "4B",
+   "energy": 0.56,
+   "instrumental": 0.89,
+   "duration_s": 292
+  },
+  {
+   "n": 19,
+   "id": "4GOv9djoUZgZB6UGBsKRXM",
+   "title": "Without You - Original Mix",
+   "artists": [
+    "Marko Furstenberg"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 122,
+   "camelot": "9B",
+   "energy": 0.6,
+   "instrumental": 0.9,
+   "duration_s": 515
+  },
+  {
+   "n": 20,
+   "id": "40VxRlHRZERtvbDQRVPtxH",
+   "title": "Atlantis",
+   "artists": [
+    "Deep Active Sound"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 122,
+   "camelot": "10A",
+   "energy": 0.62,
+   "instrumental": 0.87,
+   "duration_s": 346
+  },
+  {
+   "n": 21,
+   "id": "6jOnNJdHJ6y1eCDl4obRXX",
+   "title": "Cold Heart - Edit",
+   "artists": [
+    "Dusky"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.72,
+   "instrumental": 0.84,
+   "duration_s": 196
+  },
+  {
+   "n": 22,
+   "id": "2m9doqZQdjPDiBkVpmZoS0",
+   "title": "Quintana - Jimpster Remix",
+   "artists": [
+    "Stanccione",
+    "Jimpster"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "5A",
+   "energy": 0.76,
+   "instrumental": 0.81,
+   "duration_s": 366
+  },
+  {
+   "n": 23,
+   "id": "6ZuqpFD6oFdortRGNbR3rF",
+   "title": "Triangles",
+   "artists": [
+    "Lucio Agustin",
+    "Toman"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "8B",
+   "energy": 0.56,
+   "instrumental": 0.92,
+   "duration_s": 407
+  },
+  {
+   "n": 24,
+   "id": "4ttLcDVdjEk0HplGao9m6j",
+   "title": "Blind",
+   "artists": [
+    "Konomo"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 123,
+   "camelot": "3A",
+   "energy": 0.57,
+   "instrumental": 0.88,
+   "duration_s": 451
+  },
+  {
+   "n": 25,
+   "id": "6PhLFtMxC1L0e8NbYyJUyr",
+   "title": "Lovely Summer Dreams",
+   "artists": [
+    "Supernova"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "8A",
+   "energy": 0.64,
+   "instrumental": 0.72,
+   "duration_s": 197
+  },
+  {
+   "n": 26,
+   "id": "3QTRSMkio5iEka29Ek2DD5",
+   "title": "Moving In",
+   "artists": [
+    "Rezident",
+    "Elmar"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "2B",
+   "energy": 0.66,
+   "instrumental": 0.87,
+   "duration_s": 243
+  },
+  {
+   "n": 27,
+   "id": "6oAR7cVXwwQQJtq4UgnuPs",
+   "title": "Dead End - Tim Green Remix",
+   "artists": [
+    "Atelier Francesco",
+    "Astrid",
+    "Tim Green"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "9A",
+   "energy": 0.74,
+   "instrumental": 0.82,
+   "duration_s": 594
+  },
+  {
+   "n": 28,
+   "id": "0IS1suFcLRha4dotjSltIJ",
+   "title": "Reverbs and Delays",
+   "artists": [
+    "Yagya"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 124,
+   "camelot": "2B",
+   "energy": 0.48,
+   "instrumental": 0.86,
+   "duration_s": 330
+  },
+  {
+   "n": 29,
+   "id": "7A9DalS7EFeSz97oBBWc0g",
+   "title": "Histoire d'amour",
+   "artists": [
+    "Evren Ulusoy"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "11A",
+   "energy": 0.54,
+   "instrumental": 0.83,
+   "duration_s": 405
+  },
+  {
+   "n": 30,
+   "id": "3SREiqxY1wbKjn6zgxT0l7",
+   "title": "Reminisce Avenue",
+   "artists": [
+    "Rioleval"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "8A",
+   "energy": 0.57,
+   "instrumental": 0.73,
+   "duration_s": 224
+  },
+  {
+   "n": 31,
+   "id": "2w1JSr3I1BXnTRyGskbJ45",
+   "title": "Juniper",
+   "artists": [
+    "Matador"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 124,
+   "camelot": "6A",
+   "energy": 0.7,
+   "instrumental": 0.91,
+   "duration_s": 414
+  },
+  {
+   "n": 32,
+   "id": "7dHqjhuS8c5Jm8HYqSE4dJ",
+   "title": "My Boy - Meduza Dance Edit",
+   "artists": [
+    "R Plus",
+    "Dido",
+    "MEDUZA"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "11A",
+   "energy": 0.79,
+   "instrumental": 0.65,
+   "duration_s": 264
+  },
+  {
+   "n": 33,
+   "id": "1hZrkFAJO2VgexTxM3UfyA",
+   "title": "Please Don't Take Me Home",
+   "artists": [
+    "Gui Boratto"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "3A",
+   "energy": 0.6,
+   "instrumental": 0.84,
+   "duration_s": 368
+  },
+  {
+   "n": 34,
+   "id": "3mzxOurPPV8JgzBrL9wtkW",
+   "title": "Anthurie",
+   "artists": [
+    "Boris Brejcha"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "4A",
+   "energy": 0.73,
+   "instrumental": 0.84,
+   "duration_s": 447
+  },
+  {
+   "n": 35,
+   "id": "4lc5oFyk3SUxwj3ilptwNU",
+   "title": "Fugitives - Joseph Capriati Remix",
+   "artists": [
+    "Pan-Pot",
+    "Joseph Capriati"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "11B",
+   "energy": 0.69,
+   "instrumental": 0.61,
+   "duration_s": 529
+  },
+  {
+   "n": 36,
+   "id": "4YmglRnGJVFqKwKDTL8qe4",
+   "title": "Sun Step",
+   "artists": [
+    "Oxia"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "12A",
+   "energy": 0.74,
+   "instrumental": 0.88,
+   "duration_s": 512
+  },
+  {
+   "n": 37,
+   "id": "2LohYS4MUDjh7GYItQM1Ym",
+   "title": "Charlotte",
+   "artists": [
+    "Booka Shade"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "8B",
+   "energy": 0.75,
+   "instrumental": 0.83,
+   "duration_s": 271
+  },
+  {
+   "n": 38,
+   "id": "12JNfIjXk5rJ5IH0kmkkKM",
+   "title": "Planet Namek (Priori Spellcaster Mix)",
+   "artists": [
+    "Riohv",
+    "Priori"
+   ],
+   "genre": "Deep House",
+   "bpm": 127,
+   "camelot": "9A",
+   "energy": 0.29,
+   "instrumental": 0.9,
+   "duration_s": 362
+  },
+  {
+   "n": 39,
+   "id": "47nJQ1Y0yJ5FWvajNz0uAq",
+   "title": "Secret Sociey",
+   "artists": [
+    "Orlando Voorn"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 128,
+   "camelot": "7A",
+   "energy": 0.39,
+   "instrumental": 0.94,
+   "duration_s": 425
+  },
+  {
+   "n": 40,
+   "id": "3wJgbWI3zYI9E1VI9z4FP6",
+   "title": "The Composer",
+   "artists": [
+    "Ben Champell"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 128,
+   "camelot": "9B",
+   "energy": 0.69,
+   "instrumental": 0.88,
+   "duration_s": 390
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

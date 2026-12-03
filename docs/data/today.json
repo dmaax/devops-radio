@@ -1,589 +1,604 @@
 {
- "date": "2026-12-02",
- "weekday": 2,
- "weekday_name": "Quarta",
- "title": "Quarta · on-call 🔥",
- "description": "Techno peak time pra segurar o incidente. Pager ligado.",
+ "date": "2026-12-03",
+ "weekday": 3,
+ "weekday_name": "Quinta",
+ "title": "Quinta · flow state 🌊",
+ "description": "Melodic house & techno e progressive pra entrar no flow.",
  "genres": [
-  "Techno (Peak Time / Driving)",
-  "Hard Techno"
+  "Melodic House & Techno",
+  "Progressive House"
  ],
  "playlist_name": "DevOps Radio",
  "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
  "repo_url": "github.com/dmaax/devops-radio",
- "duration_min": 240,
+ "duration_min": 249,
  "tracks": [
   {
    "n": 1,
-   "id": "3sxQJsyArUDcxvmNynJvYE",
-   "title": "Hermetic Culture",
+   "id": "1rSr0HDAOpafQ6fJFJRpYr",
+   "title": "Space Knights",
    "artists": [
-    "Pig&Dan",
-    "Gregor Tresher"
+    "Adriatique"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 125,
-   "camelot": "3B",
-   "energy": 0.81,
-   "instrumental": 0.88,
-   "duration_s": 252
+   "genre": "Melodic House & Techno",
+   "bpm": 120,
+   "camelot": "11A",
+   "energy": 0.41,
+   "instrumental": 0.91,
+   "duration_s": 433
   },
   {
    "n": 2,
-   "id": "1wjqeEcXApHk6HhkKkSvzJ",
-   "title": "Intensify",
+   "id": "5syEp3BeXTxh4CIExEuY9L",
+   "title": "Resize - Alar & Korolova Remix",
    "artists": [
-    "Timmo"
+    "Bondi",
+    "ROTH",
+    "Alar",
+    "Korolova"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 125,
-   "camelot": "11B",
-   "energy": 0.93,
-   "instrumental": 0.93,
-   "duration_s": 434
+   "genre": "Melodic House & Techno",
+   "bpm": 120,
+   "camelot": "2A",
+   "energy": 0.64,
+   "instrumental": 0.75,
+   "duration_s": 474
   },
   {
    "n": 3,
-   "id": "2spksuDM1a7wICynsNMwGX",
-   "title": "When I Am Only a Dream",
+   "id": "13HDTxGLX75krczQM9xRKP",
+   "title": "Return to Oz",
    "artists": [
-    "ANNA"
+    "Monolink"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 127,
-   "camelot": "12A",
-   "energy": 0.78,
-   "instrumental": 0.94,
-   "duration_s": 398
+   "genre": "Melodic House & Techno",
+   "bpm": 120,
+   "camelot": "4B",
+   "energy": 0.77,
+   "instrumental": 0.81,
+   "duration_s": 432
   },
   {
    "n": 4,
-   "id": "40gB8TLrDzmUDX2a5fkjgp",
-   "title": "Singularity - ANNA Remix",
+   "id": "0t0P8rzoZpd0EhgdWnYk8r",
+   "title": "No Dancers - Adam Port Remix (Edit)",
    "artists": [
-    "Jon Hopkins",
-    "ANNA"
+    "Cubicolor",
+    "Adam Port"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 127,
-   "camelot": "1B",
-   "energy": 0.8,
-   "instrumental": 0.91,
-   "duration_s": 512
+   "genre": "Melodic House & Techno",
+   "bpm": 120,
+   "camelot": "10A",
+   "energy": 0.88,
+   "instrumental": 0.62,
+   "duration_s": 295
   },
   {
    "n": 5,
-   "id": "4hulj08qi6HvsUfipIkzdk",
-   "title": "Glow",
+   "id": "4zC9MjbIIHJoBpny7Sh35s",
+   "title": "Taking Flight - Colyn Extended Remix",
    "artists": [
-    "Rebūke"
+    "Eelke Kleijn",
+    "Nathan Nicholson",
+    "Colyn"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 127,
-   "camelot": "8B",
-   "energy": 0.91,
-   "instrumental": 0.84,
-   "duration_s": 194
+   "genre": "Melodic House & Techno",
+   "bpm": 121,
+   "camelot": "10B",
+   "energy": 0.58,
+   "instrumental": 0.66,
+   "duration_s": 417
   },
   {
    "n": 6,
-   "id": "0fSWx7tvMiwvmFCSBVmkqA",
-   "title": "Forced To Move",
+   "id": "4YlPfwx8aqehj7eSAhtS23",
+   "title": "Maybe Not",
    "artists": [
-    "Amelie Lens"
+    "Jan Blomqvist"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 128,
-   "camelot": "9B",
-   "energy": 0.71,
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "3A",
+   "energy": 0.43,
    "instrumental": 0.9,
-   "duration_s": 395
+   "duration_s": 294
   },
   {
    "n": 7,
-   "id": "4GAl7Z9uE6aehvrkGvorpm",
-   "title": "Another Life - Original Mix",
+   "id": "0f0akmH768sNyykkYNDL7e",
+   "title": "Purple Line",
    "artists": [
-    "Spektre"
+    "Ben Böhmer"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 128,
-   "camelot": "10B",
-   "energy": 0.82,
-   "instrumental": 0.44,
-   "duration_s": 382
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "8B",
+   "energy": 0.7,
+   "instrumental": 0.84,
+   "duration_s": 480
   },
   {
    "n": 8,
-   "id": "3ogkFdjmZGO1zf3JUleIOJ",
-   "title": "Galaxy Phase - Original Mix",
+   "id": "5sBIoOu3KTj9TvlQBHfRaX",
+   "title": "Aquarius",
    "artists": [
-    "Joyhauser"
+    "ARTBAT"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 128,
-   "camelot": "3B",
-   "energy": 0.84,
-   "instrumental": 0.93,
-   "duration_s": 424
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "9A",
+   "energy": 0.71,
+   "instrumental": 0.89,
+   "duration_s": 472
   },
   {
    "n": 9,
-   "id": "5e3y6mi0r6ILGYfu757Rfv",
-   "title": "Tormenta",
+   "id": "0RqYY6Nv50bkadMDS6o7gP",
+   "title": "Kadanza - Original Mix",
    "artists": [
-    "Victor Ruiz"
+    "Stereo Express",
+    "Seth Schwarz"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 128,
-   "camelot": "9B",
-   "energy": 0.88,
-   "instrumental": 0.92,
-   "duration_s": 516
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "3A",
+   "energy": 0.8,
+   "instrumental": 0.9,
+   "duration_s": 374
   },
   {
    "n": 10,
-   "id": "76JCUyCoCfWVdI3KuFGtv4",
-   "title": "Off My Mind",
+   "id": "7jkcNYcu5CikxlNVkngl4Z",
+   "title": "Multiverse",
    "artists": [
-    "Daniel Levak"
+    "Ewan Rill"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 128,
-   "camelot": "4A",
-   "energy": 0.94,
-   "instrumental": 0.76,
-   "duration_s": 244
+   "genre": "Progressive House",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.89,
+   "instrumental": 0.92,
+   "duration_s": 406
   },
   {
    "n": 11,
-   "id": "52t7xzykDMyjyU6IzZioYX",
-   "title": "Solar - Original Mix",
+   "id": "1s1FV82JHP6sY1TdnSflUQ",
+   "title": "Midnight In Paris",
    "artists": [
-    "Jay Lumen"
+    "Fat Sushi"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 128,
-   "camelot": "8A",
-   "energy": 0.97,
-   "instrumental": 0.86,
-   "duration_s": 438
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "10B",
+   "energy": 0.93,
+   "instrumental": 0.88,
+   "duration_s": 262
   },
   {
    "n": 12,
-   "id": "7ES8jlhdVix1Zy7tx9DAwm",
-   "title": "Rijwiel",
+   "id": "4A2u7RmGIQk9bjoKExlqj7",
+   "title": "March of the giants",
    "artists": [
-    "Keith Carnal"
+    "Solee"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 129,
-   "camelot": "10A",
-   "energy": 0.81,
-   "instrumental": 0.89,
-   "duration_s": 420
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "2B",
+   "energy": 0.65,
+   "instrumental": 0.88,
+   "duration_s": 457
   },
   {
    "n": 13,
-   "id": "6WkYkRD05hhJ1HlFrGD97S",
-   "title": "Coup of Doubt",
+   "id": "2fZHk3JebuDm8RJDn8plJQ",
+   "title": "To The Sea - Oliver Schories Remix",
    "artists": [
-    "Wehbba"
+    "Mike Spirit",
+    "Spieltape",
+    "Oliver Schories"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 129,
-   "camelot": "9B",
-   "energy": 0.85,
-   "instrumental": 0.81,
-   "duration_s": 449
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "4A",
+   "energy": 0.68,
+   "instrumental": 0.91,
+   "duration_s": 439
   },
   {
    "n": 14,
-   "id": "5ySFsXJeB8lGYftGTTB062",
-   "title": "Hint Of Acid",
+   "id": "5XbLsMSesMMVYQc0FrSQbY",
+   "title": "Silhouettes & Sparks - Denis Horvat Remix",
    "artists": [
-    "Novem Vivit"
+    "Alex Niggemann",
+    "Hendrik Burkhard",
+    "Denis Horvat"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 129,
-   "camelot": "4B",
-   "energy": 0.91,
-   "instrumental": 0.9,
-   "duration_s": 393
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "3A",
+   "energy": 0.72,
+   "instrumental": 0.84,
+   "duration_s": 378
   },
   {
    "n": 15,
-   "id": "1h4bq2MqFYoAu9XVXwZbKD",
-   "title": "Seat Belt",
+   "id": "5nzW5Wwrg9EVQWDuWr0Mi5",
+   "title": "Cognition",
    "artists": [
-    "ROBPM"
+    "Joseph Carlo",
+    "Sebastian Frett"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 130,
-   "camelot": "4B",
-   "energy": 0.77,
-   "instrumental": 0.85,
-   "duration_s": 274
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "3B",
+   "energy": 0.78,
+   "instrumental": 0.88,
+   "duration_s": 380
   },
   {
    "n": 16,
-   "id": "0LbsXnCXWjsjP3e1TVuSvZ",
-   "title": "Pace",
+   "id": "3CmrCp138uFktedGFL3nsy",
+   "title": "Silent Lost",
    "artists": [
-    "Setaoc Mass"
+    "Hollt"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 130,
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
    "camelot": "3A",
-   "energy": 0.88,
-   "instrumental": 0.89,
-   "duration_s": 331
+   "energy": 0.81,
+   "instrumental": 0.81,
+   "duration_s": 256
   },
   {
    "n": 17,
-   "id": "3njqaFNyjhhLKzWf1JLujj",
-   "title": "Gypsy Woman (La-Da-Dee)",
+   "id": "5WHtYopcNXTHKZLBylpczo",
+   "title": "One Day At A Time",
    "artists": [
-    "Luca Morris",
-    "Mozzy Rekorder"
+    "Trilucid"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 130,
-   "camelot": "3B",
-   "energy": 0.89,
-   "instrumental": 0.85,
-   "duration_s": 446
+   "genre": "Progressive House",
+   "bpm": 123,
+   "camelot": "6A",
+   "energy": 0.86,
+   "instrumental": 0.87,
+   "duration_s": 215
   },
   {
    "n": 18,
-   "id": "6X6Ow0iioCrYQSK1QDHQbC",
-   "title": "The Age Of Love - Charlotte de Witte & Enrico Sangiuliano Remix",
+   "id": "1yBGkMuZCL5JfRfRAUWzj1",
+   "title": "Time Again",
    "artists": [
-    "Age Of Love",
-    "Charlotte de Witte",
-    "Enrico Sangiuliano"
+    "Jan Blomqvist",
+    "Alar",
+    "Korolova"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 130,
-   "camelot": "4A",
-   "energy": 0.91,
-   "instrumental": 0.89,
-   "duration_s": 489
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "10B",
+   "energy": 0.86,
+   "instrumental": 0.86,
+   "duration_s": 502
   },
   {
    "n": 19,
-   "id": "0VxLR2T9KZz8JpYiX21jlB",
-   "title": "No Defeat No Retreat",
+   "id": "06WDGDhZhbrOwIpvh6gXFK",
+   "title": "Saharan Dust",
    "artists": [
-    "Adam Beyer"
+    "Fur Coat"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 130,
-   "camelot": "4B",
-   "energy": 0.92,
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "8A",
+   "energy": 0.89,
    "instrumental": 0.8,
-   "duration_s": 463
+   "duration_s": 210
   },
   {
    "n": 20,
-   "id": "39N9R61hAatOAIjBs2RH6z",
-   "title": "Storm 2022",
+   "id": "7ckkvqgfTyqit24GUeRWRU",
+   "title": "Perceive",
    "artists": [
-    "Rebūke",
-    "Storm",
-    "Jam El Mar"
+    "Hollt",
+    "Lake Avalon"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 130,
-   "camelot": "4A",
-   "energy": 0.95,
-   "instrumental": 0.94,
-   "duration_s": 182
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "1A",
+   "energy": 0.9,
+   "instrumental": 0.82,
+   "duration_s": 239
   },
   {
    "n": 21,
-   "id": "1qvtFBWczWfbPTGS1AE9v6",
-   "title": "Dimensions",
+   "id": "2XtZJT95velAU6zUUdNiJJ",
+   "title": "73",
    "artists": [
-    "ANNA"
+    "Wurtz",
+    "Iberian Muse"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 130,
-   "camelot": "10B",
-   "energy": 0.97,
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "8A",
+   "energy": 0.62,
    "instrumental": 0.9,
-   "duration_s": 362
+   "duration_s": 450
   },
   {
    "n": 22,
-   "id": "6zRX6lvFlk4ljHbzCNtKzL",
-   "title": "Oceanus",
+   "id": "67cjrE0b9Oy5TYakiZMHOf",
+   "title": "Biomarker - Hunter/Game Remix",
    "artists": [
-    "Luca Agnelli"
+    "Precursor (NL)",
+    "Bad Spirit",
+    "Hunter/Game"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 130,
-   "camelot": "12A",
-   "energy": 0.98,
-   "instrumental": 0.9,
-   "duration_s": 443
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "11A",
+   "energy": 0.65,
+   "instrumental": 0.71,
+   "duration_s": 294
   },
   {
    "n": 23,
-   "id": "2ksIkwelR9zZLamiD3jfj4",
-   "title": "Acid Incident - Thomas Schumacher Remix",
+   "id": "15GXQER4wABunPKG0v7JLQ",
+   "title": "Ex Life",
    "artists": [
-    "Reinier Zonneveld",
-    "Thomas Schumacher"
+    "Alberth"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 131,
-   "camelot": "8B",
-   "energy": 0.88,
-   "instrumental": 0.91,
-   "duration_s": 425
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "9B",
+   "energy": 0.73,
+   "instrumental": 0.86,
+   "duration_s": 523
   },
   {
    "n": 24,
-   "id": "7o9t0mKNMpb5HJCFNGZTOS",
-   "title": "Bells of Notre Dame",
+   "id": "6sy75F04ju1HmRErttVg4X",
+   "title": "With Lou",
    "artists": [
-    "Daniel Levak"
+    "ELAX"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "10B",
-   "energy": 0.72,
-   "instrumental": 0.88,
-   "duration_s": 251
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.77,
+   "instrumental": 0.81,
+   "duration_s": 396
   },
   {
    "n": 25,
-   "id": "43pbWuR8x8JuIC9DRUPYN2",
-   "title": "Isaac - ANNA Remix",
+   "id": "7rL4fiEldkFSNpCNlkLJnV",
+   "title": "Hell To The Liars - Kölsch Remix",
    "artists": [
-    "Stephan Bodzin",
-    "ANNA"
+    "London Grammar",
+    "Kölsch"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "9B",
-   "energy": 0.75,
-   "instrumental": 0.92,
-   "duration_s": 442
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "4A",
+   "energy": 0.79,
+   "instrumental": 0.36,
+   "duration_s": 762
   },
   {
    "n": 26,
-   "id": "6CD2ZQKfzlXHa1WlIETbLi",
-   "title": "Strange Dreamz - Mixed",
+   "id": "3PgIZG6N4bNzmBoqETxwPj",
+   "title": "Busted and Blue - Yotto Remix",
    "artists": [
-    "Wehbba"
+    "Gorillaz",
+    "YOTTO"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "12A",
-   "energy": 0.76,
-   "instrumental": 0.8,
-   "duration_s": 269
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "7B",
+   "energy": 0.82,
+   "instrumental": 0.78,
+   "duration_s": 406
   },
   {
    "n": 27,
-   "id": "5dTAqD4MDYDTkNXCL34S7t",
-   "title": "Pura Vida - Mixed",
+   "id": "4k2XhQNH68LpS0YxQDTcov",
+   "title": "Untold",
    "artists": [
-    "Victor Ruiz"
+    "Stil & Bense",
+    "Margret"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "8B",
-   "energy": 0.86,
-   "instrumental": 0.88,
-   "duration_s": 291
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "3B",
+   "energy": 0.83,
+   "instrumental": 0.79,
+   "duration_s": 402
   },
   {
    "n": 28,
-   "id": "0oKYqOAuzGrLbakRHMbFnk",
-   "title": "Gaia",
+   "id": "4ZhVRSxT1JP0SWp4VF0EL9",
+   "title": "The Feeling - 2022 Remaster",
    "artists": [
-    "Mario Ochoa"
+    "Massano"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "3A",
-   "energy": 0.88,
-   "instrumental": 0.92,
-   "duration_s": 385
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "10A",
+   "energy": 0.86,
+   "instrumental": 0.88,
+   "duration_s": 369
   },
   {
    "n": 29,
-   "id": "6QRRcBuBAXUcKZfLZxn6cP",
-   "title": "Stargate",
+   "id": "72kB1jI3G6H3zv33Qwmmhe",
+   "title": "Closing Doors - Edit",
    "artists": [
-    "Hollen"
+    "Khen"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "3B",
-   "energy": 0.91,
-   "instrumental": 0.84,
-   "duration_s": 240
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "9B",
+   "energy": 0.87,
+   "instrumental": 0.93,
+   "duration_s": 229
   },
   {
    "n": 30,
-   "id": "3dwDBE5AMcHLxemIAEp2xb",
-   "title": "Future Dust - Original Mix",
+   "id": "4JSUAxALzaXQHuhEVMvJ0v",
+   "title": "Fractions",
    "artists": [
-    "Enrico Sangiuliano"
+    "Vintage Culture"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
+   "genre": "Progressive House",
+   "bpm": 124,
    "camelot": "9B",
-   "energy": 0.92,
-   "instrumental": 0.84,
-   "duration_s": 509
+   "energy": 0.95,
+   "instrumental": 0.74,
+   "duration_s": 197
   },
   {
    "n": 31,
-   "id": "1ORp1yoMlfMqlRn83VTB2O",
-   "title": "BRAZIL",
+   "id": "6fTSUWqV3phM7w0MthdDOl",
+   "title": "Deep Sea - Outro",
    "artists": [
-    "HI-LO",
-    "Oliver Heldens"
+    "Giolì & Assia"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "8B",
-   "energy": 0.95,
-   "instrumental": 0.89,
-   "duration_s": 213
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "5A",
+   "energy": 0.5,
+   "instrumental": 0.9,
+   "duration_s": 204
   },
   {
    "n": 32,
-   "id": "2PDUedbgzYyAI0EjJWbrVg",
-   "title": "Here with You - Original Mix",
+   "id": "0oPkb31xP0VwBkIuNMVN9D",
+   "title": "Mondfinsternis",
    "artists": [
-    "Mha Iri"
+    "Innellea",
+    "Kevin de Vries"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "8B",
-   "energy": 0.95,
-   "instrumental": 0.84,
-   "duration_s": 444
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "12A",
+   "energy": 0.54,
+   "instrumental": 0.92,
+   "duration_s": 361
   },
   {
    "n": 33,
-   "id": "40up5wCfwQXTDXyE18hJbJ",
-   "title": "Believe",
+   "id": "1rGnpPG0QHfqjDgM8cIf4A",
+   "title": "Closer",
    "artists": [
-    "Eli Brown"
+    "ARTBAT",
+    "WhoMadeWho"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "5B",
-   "energy": 0.98,
-   "instrumental": 0.85,
-   "duration_s": 409
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "3A",
+   "energy": 0.59,
+   "instrumental": 0.52,
+   "duration_s": 461
   },
   {
    "n": 34,
-   "id": "6dvQqxZa0pxkKxB30cxaul",
-   "title": "ZAOR",
+   "id": "6EX5Snp54fpLogViiJXKd9",
+   "title": "Spacetime Hero",
    "artists": [
-    "Reinier Zonneveld",
-    "T78"
+    "Stephan Bodzin"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 132,
-   "camelot": "3A",
-   "energy": 0.99,
-   "instrumental": 0.8,
-   "duration_s": 311
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "10B",
+   "energy": 0.64,
+   "instrumental": 0.86,
+   "duration_s": 482
   },
   {
    "n": 35,
-   "id": "4Dhnjs9FhjdAaB70LnfGRs",
-   "title": "L’Obscurité",
+   "id": "3v2oAQomhOcYCPPHafS3KV",
+   "title": "Opus",
    "artists": [
-    "Amelie Lens"
+    "Eric Prydz"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 133,
-   "camelot": "3B",
-   "energy": 0.94,
-   "instrumental": 0.73,
-   "duration_s": 288
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "11A",
+   "energy": 0.72,
+   "instrumental": 0.82,
+   "duration_s": 543
   },
   {
    "n": 36,
-   "id": "5AUX9FmLLFtn0VW5k1Gfzy",
-   "title": "Renegade",
+   "id": "7EBx3o9ENjW5ZcjuoLlXRY",
+   "title": "Never Ends",
    "artists": [
-    "Tiger Stripes"
+    "MRAK"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 133,
-   "camelot": "7A",
-   "energy": 0.98,
-   "instrumental": 0.77,
-   "duration_s": 259
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "10B",
+   "energy": 0.84,
+   "instrumental": 0.86,
+   "duration_s": 400
   },
   {
    "n": 37,
-   "id": "10OXHKcZZA1KBWbPYB1x90",
-   "title": "Electric Acid",
+   "id": "4vracPswzgc3jMuuI496SO",
+   "title": "Tremors :Nemesis - Adriatique Remix Edit",
    "artists": [
-    "Mark Dekoda"
+    "Delhia De France",
+    "Robot Koch",
+    "Adriatique"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 134,
-   "camelot": "9B",
-   "energy": 0.93,
-   "instrumental": 0.75,
-   "duration_s": 344
+   "genre": "Melodic House & Techno",
+   "bpm": 126,
+   "camelot": "3B",
+   "energy": 0.52,
+   "instrumental": 0.37,
+   "duration_s": 221
   },
   {
    "n": 38,
-   "id": "7B5NyuAKnhLj0aasbRpaIp",
-   "title": "Flashing Lights",
+   "id": "5TcSQKqjyDmYCLlslZKU9u",
+   "title": "Next Door",
    "artists": [
-    "Alan Fitzpatrick",
-    "Bklava"
+    "GODAI"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 135,
-   "camelot": "5A",
-   "energy": 0.94,
-   "instrumental": 0.42,
-   "duration_s": 225
+   "genre": "Melodic House & Techno",
+   "bpm": 126,
+   "camelot": "9A",
+   "energy": 0.72,
+   "instrumental": 0.86,
+   "duration_s": 178
   },
   {
    "n": 39,
-   "id": "65avt9HtCTofE3r4sYGs48",
-   "title": "Time",
+   "id": "4VcdnnR8PjcZVmSZ5HbtxZ",
+   "title": "Shamen",
    "artists": [
-    "Alignment"
+    "Matador"
    ],
-   "genre": "Techno (Peak Time / Driving)",
-   "bpm": 138,
-   "camelot": "2B",
-   "energy": 0.92,
-   "instrumental": 0.66,
-   "duration_s": 364
+   "genre": "Melodic House & Techno",
+   "bpm": 126,
+   "camelot": "10B",
+   "energy": 0.81,
+   "instrumental": 0.88,
+   "duration_s": 419
   },
   {
    "n": 40,
-   "id": "09OONn3fkGVUCPjPTG7Xyp",
-   "title": "Nothingness",
+   "id": "6VeUc7eABffdzy11gvAkJT",
+   "title": "Sleep - Andhim Remix",
    "artists": [
-    "Alignment"
+    "Sailor & I",
+    "Luca Vasta",
+    "andhim"
    ],
-   "genre": "Hard Techno",
-   "bpm": 140,
-   "camelot": "1B",
-   "energy": 0.95,
-   "instrumental": 0.84,
-   "duration_s": 318
+   "genre": "Melodic House & Techno",
+   "bpm": 126,
+   "camelot": "3A",
+   "energy": 0.91,
+   "instrumental": 0.48,
+   "duration_s": 250
   }
  ],
  "week": [

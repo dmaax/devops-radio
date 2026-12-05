@@ -1,0 +1,663 @@
+{
+ "date": "2026-12-05",
+ "weekday": 5,
+ "weekday_name": "Sábado",
+ "title": "Sábado · side project 🛠️",
+ "description": "Ambient, electronica e downtempo pro projeto pessoal.",
+ "genres": [
+  "Downtempo",
+  "Ambient",
+  "Electronica"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 225,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "1LSwdZTx7nXBKEI4YVzJtG",
+   "title": "09:26",
+   "artists": [
+    "Aliya Lark"
+   ],
+   "genre": "Ambient",
+   "bpm": 61,
+   "camelot": "5B",
+   "energy": 0.08,
+   "instrumental": 0.9,
+   "duration_s": 137
+  },
+  {
+   "n": 2,
+   "id": "1F4PCnppmZKfL0gcM0bIoX",
+   "title": "Bound - Alex Somers Rework",
+   "artists": [
+    "Kiasmos",
+    "Alex Somers",
+    "Ólafur Arnalds",
+    "Janus Rasmussen"
+   ],
+   "genre": "Ambient",
+   "bpm": 67,
+   "camelot": "2B",
+   "energy": 0.11,
+   "instrumental": 0.95,
+   "duration_s": 403
+  },
+  {
+   "n": 3,
+   "id": "0IEl7oEXcyhD3ETT2sWydg",
+   "title": "Under The Mariana Trench",
+   "artists": [
+    "Pan-American",
+    "Kramer"
+   ],
+   "genre": "Ambient",
+   "bpm": 72,
+   "camelot": "9B",
+   "energy": 0.03,
+   "instrumental": 0.92,
+   "duration_s": 216
+  },
+  {
+   "n": 4,
+   "id": "44sMwI1u5Pf4t1nSyGutyo",
+   "title": "In a Hidden Nook Between Worlds III",
+   "artists": [
+    "Cole Pulice"
+   ],
+   "genre": "Ambient",
+   "bpm": 78,
+   "camelot": "7A",
+   "energy": 0.13,
+   "instrumental": 0.9,
+   "duration_s": 281
+  },
+  {
+   "n": 5,
+   "id": "054fli2JKCmC8nHThHeSgl",
+   "title": "Cassiopeia",
+   "artists": [
+    "Dan Bay"
+   ],
+   "genre": "Downtempo",
+   "bpm": 78,
+   "camelot": "7A",
+   "energy": 0.41,
+   "instrumental": 0.83,
+   "duration_s": 212
+  },
+  {
+   "n": 6,
+   "id": "2WHsmyXzyDas7bHiqap0sB",
+   "title": "Background Radiation",
+   "artists": [
+    "Max Richter"
+   ],
+   "genre": "Ambient",
+   "bpm": 82,
+   "camelot": "1B",
+   "energy": 0.13,
+   "instrumental": 0.97,
+   "duration_s": 221
+  },
+  {
+   "n": 7,
+   "id": "76ZzbHJqu3jahM8IhaEHkW",
+   "title": "HereAfter",
+   "artists": [
+    "yanaco"
+   ],
+   "genre": "Ambient",
+   "bpm": 82,
+   "camelot": "11B",
+   "energy": 0.52,
+   "instrumental": 0.91,
+   "duration_s": 363
+  },
+  {
+   "n": 8,
+   "id": "6J1xOaI8US79L1R9plNgNk",
+   "title": "Dreaming of the Kelly Pool",
+   "artists": [
+    "Mary Lattimore",
+    "Paul Sukeena"
+   ],
+   "genre": "Ambient",
+   "bpm": 87,
+   "camelot": "8B",
+   "energy": 0.16,
+   "instrumental": 0.83,
+   "duration_s": 235
+  },
+  {
+   "n": 9,
+   "id": "7i0xmlXfZuX3RigpmiJkGy",
+   "title": "Once Upon a Grind",
+   "artists": [
+    "Luca Musto"
+   ],
+   "genre": "Downtempo",
+   "bpm": 87,
+   "camelot": "4B",
+   "energy": 0.55,
+   "instrumental": 0.78,
+   "duration_s": 300
+  },
+  {
+   "n": 10,
+   "id": "5fs8AW4lfldsjggjlpIqmB",
+   "title": "Estilha",
+   "artists": [
+    "Kurup"
+   ],
+   "genre": "Downtempo",
+   "bpm": 90,
+   "camelot": "2B",
+   "energy": 0.27,
+   "instrumental": 0.74,
+   "duration_s": 459
+  },
+  {
+   "n": 11,
+   "id": "4QTVCBkEQ6XmsoupzuuM2k",
+   "title": "Precipice",
+   "artists": [
+    "The Flashbulb"
+   ],
+   "genre": "Electronica",
+   "bpm": 90,
+   "camelot": "7A",
+   "energy": 0.37,
+   "instrumental": 0.93,
+   "duration_s": 131
+  },
+  {
+   "n": 12,
+   "id": "4zS9xGUsZgIY10s7I78qwA",
+   "title": "6 P.M. In Bali",
+   "artists": [
+    "Abyasa"
+   ],
+   "genre": "Downtempo",
+   "bpm": 93,
+   "camelot": "2B",
+   "energy": 0.59,
+   "instrumental": 0.8,
+   "duration_s": 252
+  },
+  {
+   "n": 13,
+   "id": "11yvAXL9HVKOAWEewOGXb4",
+   "title": "Morning Haze",
+   "artists": [
+    "MONKYMAN",
+    "Pshiuu",
+    "We Küyen"
+   ],
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "9A",
+   "energy": 0.4,
+   "instrumental": 0.89,
+   "duration_s": 407
+  },
+  {
+   "n": 14,
+   "id": "3ljrwS2BATzmxsckbeKnBK",
+   "title": "Avek",
+   "artists": [
+    "thds"
+   ],
+   "genre": "Downtempo",
+   "bpm": 98,
+   "camelot": "9A",
+   "energy": 0.56,
+   "instrumental": 0.81,
+   "duration_s": 287
+  },
+  {
+   "n": 15,
+   "id": "13AfqbGU6XdUJuGJ15EjjF",
+   "title": "Love Machine (In Memoriam Kurt Hauenstein)",
+   "artists": [
+    "Louie Austen"
+   ],
+   "genre": "Downtempo",
+   "bpm": 99,
+   "camelot": "10B",
+   "energy": 0.58,
+   "instrumental": 0.57,
+   "duration_s": 330
+  },
+  {
+   "n": 16,
+   "id": "1wJqA0VSGHeW793qzXKOPU",
+   "title": "Wega",
+   "artists": [
+    "Deep Ändi",
+    "AKASHA MX"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "10B",
+   "energy": 0.36,
+   "instrumental": 0.86,
+   "duration_s": 499
+  },
+  {
+   "n": 17,
+   "id": "3JzDhFDh8yJoqO0Pbk7TAF",
+   "title": "Horizon",
+   "artists": [
+    "apaj"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "9B",
+   "energy": 0.38,
+   "instrumental": 0.85,
+   "duration_s": 404
+  },
+  {
+   "n": 18,
+   "id": "3O86x9IOgRuno84BJMvj47",
+   "title": "Fliegendes Schwimmbad",
+   "artists": [
+    "O/Y"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "10B",
+   "energy": 0.44,
+   "instrumental": 0.87,
+   "duration_s": 391
+  },
+  {
+   "n": 19,
+   "id": "0DVvUMnSBYkcRmRgr8zwtZ",
+   "title": "Sun",
+   "artists": [
+    "Trippin Jaguar"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "6A",
+   "energy": 0.45,
+   "instrumental": 0.89,
+   "duration_s": 400
+  },
+  {
+   "n": 20,
+   "id": "7MWx1Fmh5t8wxretNjeDO3",
+   "title": "Gasping Fox",
+   "artists": [
+    "Pshiuu"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "10A",
+   "energy": 0.52,
+   "instrumental": 0.95,
+   "duration_s": 338
+  },
+  {
+   "n": 21,
+   "id": "3n3fTLy4xtuAm3LbNi5otb",
+   "title": "Dub Vreak",
+   "artists": [
+    "Niju"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "12A",
+   "energy": 0.53,
+   "instrumental": 0.92,
+   "duration_s": 518
+  },
+  {
+   "n": 22,
+   "id": "08HXWfAzFmUzWBiOrCcHBd",
+   "title": "Priscillo",
+   "artists": [
+    "Luca Musto"
+   ],
+   "genre": "Downtempo",
+   "bpm": 101,
+   "camelot": "4A",
+   "energy": 0.35,
+   "instrumental": 0.71,
+   "duration_s": 183
+  },
+  {
+   "n": 23,
+   "id": "2BQmLz8EBs6wX9vy25b5s3",
+   "title": "After All",
+   "artists": [
+    "Iorie",
+    "Luca Musto"
+   ],
+   "genre": "Downtempo",
+   "bpm": 101,
+   "camelot": "9A",
+   "energy": 0.53,
+   "instrumental": 0.87,
+   "duration_s": 451
+  },
+  {
+   "n": 24,
+   "id": "4UK72P8ikR42wS5971nQMl",
+   "title": "In Between - Apaj Remix",
+   "artists": [
+    "Feinheitsbrei",
+    "apaj"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "3B",
+   "energy": 0.43,
+   "instrumental": 0.84,
+   "duration_s": 454
+  },
+  {
+   "n": 25,
+   "id": "5JDmXw3abS5KArNegxRGsb",
+   "title": "Farfalle su vacanza",
+   "artists": [
+    "Geju"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "10B",
+   "energy": 0.44,
+   "instrumental": 0.9,
+   "duration_s": 480
+  },
+  {
+   "n": 26,
+   "id": "50Gd25paCza1mZz7MKVN11",
+   "title": "Desolación",
+   "artists": [
+    "Antaares"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "3B",
+   "energy": 0.46,
+   "instrumental": 0.85,
+   "duration_s": 456
+  },
+  {
+   "n": 27,
+   "id": "3No5c72Ju5EBnN19uoFsMT",
+   "title": "Serenade",
+   "artists": [
+    "luçïd (Paris)"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "11B",
+   "energy": 0.59,
+   "instrumental": 0.92,
+   "duration_s": 435
+  },
+  {
+   "n": 28,
+   "id": "1vW8krAHupYxF1xRCfQnkD",
+   "title": "Symmetry Systems (Emerald)",
+   "artists": [
+    "36"
+   ],
+   "genre": "Ambient",
+   "bpm": 105,
+   "camelot": "9B",
+   "energy": 0.44,
+   "instrumental": 0.95,
+   "duration_s": 202
+  },
+  {
+   "n": 29,
+   "id": "4CchBbqP8IRdFQrGUNKysi",
+   "title": "Cumbia De Piedra - Derrok Remix",
+   "artists": [
+    "Montoya",
+    "Derrok"
+   ],
+   "genre": "Downtempo",
+   "bpm": 105,
+   "camelot": "10B",
+   "energy": 0.45,
+   "instrumental": 0.86,
+   "duration_s": 409
+  },
+  {
+   "n": 30,
+   "id": "2F2GiRlV9oF6Asngsfo6Ln",
+   "title": "Tapete Voador",
+   "artists": [
+    "Xique-Xique"
+   ],
+   "genre": "Downtempo",
+   "bpm": 107,
+   "camelot": "9B",
+   "energy": 0.51,
+   "instrumental": 0.9,
+   "duration_s": 292
+  },
+  {
+   "n": 31,
+   "id": "6OGRM4MAOlyOdhHuX0OJ6P",
+   "title": "A New Error",
+   "artists": [
+    "Moderat"
+   ],
+   "genre": "Electronica",
+   "bpm": 111,
+   "camelot": "10A",
+   "energy": 0.46,
+   "instrumental": 0.8,
+   "duration_s": 367
+  },
+  {
+   "n": 32,
+   "id": "3njQUVPfTGhlUJI45lgjJV",
+   "title": "Land of Roots",
+   "artists": [
+    "Manojpuri"
+   ],
+   "genre": "Downtempo",
+   "bpm": 112,
+   "camelot": "9B",
+   "energy": 0.52,
+   "instrumental": 0.86,
+   "duration_s": 328
+  },
+  {
+   "n": 33,
+   "id": "4WXIcBXdNAvsFKSMMqettI",
+   "title": "Heaven - Nicolas Jaar Remix",
+   "artists": [
+    "Kasper Bjørke",
+    "Nicolas Jaar"
+   ],
+   "genre": "Downtempo",
+   "bpm": 114,
+   "camelot": "12A",
+   "energy": 0.25,
+   "instrumental": 0.32,
+   "duration_s": 317
+  },
+  {
+   "n": 34,
+   "id": "1Alcws0xXs4eQDchjn3RGh",
+   "title": "Dreamer",
+   "artists": [
+    "Abakus"
+   ],
+   "genre": "Downtempo",
+   "bpm": 114,
+   "camelot": "10B",
+   "energy": 0.51,
+   "instrumental": 0.75,
+   "duration_s": 413
+  },
+  {
+   "n": 35,
+   "id": "7q4VyDsed6UIaS9lONsRD9",
+   "title": "Start",
+   "artists": [
+    "Hanmann"
+   ],
+   "genre": "Downtempo",
+   "bpm": 118,
+   "camelot": "3A",
+   "energy": 0.58,
+   "instrumental": 0.87,
+   "duration_s": 413
+  },
+  {
+   "n": 36,
+   "id": "3MfbA1oqDBXC2teY5yFqR5",
+   "title": "One Too Many",
+   "artists": [
+    "Exist Strategy"
+   ],
+   "genre": "Downtempo",
+   "bpm": 120,
+   "camelot": "6B",
+   "energy": 0.42,
+   "instrumental": 0.85,
+   "duration_s": 240
+  },
+  {
+   "n": 37,
+   "id": "3zLh53i6F8DLaJahG3BNPt",
+   "title": "Opals (Andhim Remix)",
+   "artists": [
+    "Catching Flies",
+    "andhim"
+   ],
+   "genre": "Downtempo",
+   "bpm": 120,
+   "camelot": "2B",
+   "energy": 0.61,
+   "instrumental": 0.87,
+   "duration_s": 275
+  },
+  {
+   "n": 38,
+   "id": "5wezqZ6Nnyyx2cnzsfHKeJ",
+   "title": "From Afar - Makebo Remix",
+   "artists": [
+    "Tom Day",
+    "Monsoonsiren"
+   ],
+   "genre": "Downtempo",
+   "bpm": 121,
+   "camelot": "12A",
+   "energy": 0.63,
+   "instrumental": 0.83,
+   "duration_s": 336
+  },
+  {
+   "n": 39,
+   "id": "7hCIU4hiTwMiZ3r9C5cX87",
+   "title": "Developments 2: Motion",
+   "artists": [
+    "Six Missing",
+    "Patrik Berg Almkvisth"
+   ],
+   "genre": "Ambient",
+   "bpm": 125,
+   "camelot": "9B",
+   "energy": 0.06,
+   "instrumental": 0.91,
+   "duration_s": 247
+  },
+  {
+   "n": 40,
+   "id": "73fKdX8gg3rCySU4Dsbug3",
+   "title": "Sun (Midland Edit)",
+   "artists": [
+    "Caribou"
+   ],
+   "genre": "Electronica",
+   "bpm": 125,
+   "camelot": "2A",
+   "energy": 0.38,
+   "instrumental": 0.93,
+   "duration_s": 408
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

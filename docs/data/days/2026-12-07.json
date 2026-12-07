@@ -1,0 +1,673 @@
+{
+ "date": "2026-12-07",
+ "weekday": 0,
+ "weekday_name": "Segunda",
+ "title": "Segunda · aquecendo a sprint ☕",
+ "description": "Organic house e downtempo pra abrir a semana sem susto.",
+ "genres": [
+  "Organic House",
+  "Downtempo"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 275,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "2Yy852XdfVFCSzExXXioJM",
+   "title": "Embrace the Dark",
+   "artists": [
+    "Paul Traeumer",
+    "AKASHA MX"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "11B",
+   "energy": 0.39,
+   "instrumental": 0.73,
+   "duration_s": 490
+  },
+  {
+   "n": 2,
+   "id": "4sWhZaZB0HdemQgS8p2eWM",
+   "title": "Hafahafa (Original Mix)",
+   "artists": [
+    "soy",
+    "luçïd (Paris)"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "8A",
+   "energy": 0.4,
+   "instrumental": 0.95,
+   "duration_s": 422
+  },
+  {
+   "n": 3,
+   "id": "79koNHdCFb8XrOiLztsWKB",
+   "title": "Bamboo Grove",
+   "artists": [
+    "Trippin Jaguar"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "9A",
+   "energy": 0.43,
+   "instrumental": 0.86,
+   "duration_s": 413
+  },
+  {
+   "n": 4,
+   "id": "79GaTmaWwfMiZ2G1igH8fH",
+   "title": "circles",
+   "artists": [
+    "bonifas"
+   ],
+   "genre": "Organic House",
+   "bpm": 100,
+   "camelot": "2B",
+   "energy": 0.52,
+   "instrumental": 0.86,
+   "duration_s": 298
+  },
+  {
+   "n": 5,
+   "id": "1kp8416NZYeaRdc39vBlR0",
+   "title": "Kabuffeule - iorie Remix",
+   "artists": [
+    "Coss",
+    "Hannes Fischer",
+    "Iorie"
+   ],
+   "genre": "Organic House",
+   "bpm": 103,
+   "camelot": "10A",
+   "energy": 0.45,
+   "instrumental": 0.91,
+   "duration_s": 506
+  },
+  {
+   "n": 6,
+   "id": "67fptovF6bGzPJHGmhTnsU",
+   "title": "Cercling - Iorie \"Waiting for Love\" Mix",
+   "artists": [
+    "Zoe Reijue",
+    "Iorie"
+   ],
+   "genre": "Organic House",
+   "bpm": 104,
+   "camelot": "7A",
+   "energy": 0.59,
+   "instrumental": 0.85,
+   "duration_s": 483
+  },
+  {
+   "n": 7,
+   "id": "2KiOAlD1gkEMjkdyaxXpgx",
+   "title": "Okoa - Xique-Xique Remix",
+   "artists": [
+    "Ben & Vincent",
+    "Xique-Xique"
+   ],
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "9A",
+   "energy": 0.3,
+   "instrumental": 0.87,
+   "duration_s": 405
+  },
+  {
+   "n": 8,
+   "id": "6Ia0AeGReOsByu3u6BM3NV",
+   "title": "Believe",
+   "artists": [
+    "Viken Arman",
+    "Jo.Ke"
+   ],
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "10B",
+   "energy": 0.38,
+   "instrumental": 0.73,
+   "duration_s": 404
+  },
+  {
+   "n": 9,
+   "id": "4z8WeaINCyRHgcB4Fn4AwT",
+   "title": "Sun in the night",
+   "artists": [
+    "Landhouse",
+    "Sima Aava"
+   ],
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "8A",
+   "energy": 0.46,
+   "instrumental": 0.73,
+   "duration_s": 443
+  },
+  {
+   "n": 10,
+   "id": "4rNKuiWywDg1Y92n0GZyCu",
+   "title": "Amanares",
+   "artists": [
+    "PAAX (Tulum)",
+    "Megan Morrison"
+   ],
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "11A",
+   "energy": 0.53,
+   "instrumental": 0.9,
+   "duration_s": 482
+  },
+  {
+   "n": 11,
+   "id": "49NKccHKnVnLSDa4J4yNTn",
+   "title": "El Abuelo - Dandara Remix",
+   "artists": [
+    "Rodrigo Gallardo",
+    "Fernando Milagros",
+    "Dandara Remix"
+   ],
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "1A",
+   "energy": 0.53,
+   "instrumental": 0.8,
+   "duration_s": 381
+  },
+  {
+   "n": 12,
+   "id": "4YiAmotbXcIwFkDNRd2tQw",
+   "title": "Lullaby",
+   "artists": [
+    "Luca Musto"
+   ],
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "6A",
+   "energy": 0.56,
+   "instrumental": 0.86,
+   "duration_s": 222
+  },
+  {
+   "n": 13,
+   "id": "3GaWY4EYBZSJLJGtrRncvk",
+   "title": "Quimera Cosmica",
+   "artists": [
+    "Landikhan"
+   ],
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "10B",
+   "energy": 0.57,
+   "instrumental": 0.85,
+   "duration_s": 352
+  },
+  {
+   "n": 14,
+   "id": "65COVlZ66FVw0ODNgUgKBu",
+   "title": "Highway Contemplation",
+   "artists": [
+    "Iorie",
+    "Geju"
+   ],
+   "genre": "Organic House",
+   "bpm": 106,
+   "camelot": "2B",
+   "energy": 0.48,
+   "instrumental": 0.89,
+   "duration_s": 420
+  },
+  {
+   "n": 15,
+   "id": "1jk9NRyYFKPgfCX9BnW6yW",
+   "title": "Man O To - Original Mix",
+   "artists": [
+    "Nu"
+   ],
+   "genre": "Organic House",
+   "bpm": 107,
+   "camelot": "6A",
+   "energy": 0.42,
+   "instrumental": 0.51,
+   "duration_s": 580
+  },
+  {
+   "n": 16,
+   "id": "6pMDOleHsjZ0R61XbEplB6",
+   "title": "Pulle Pulle feat. Chrischou",
+   "artists": [
+    "Kleintierschaukel",
+    "Chrischou"
+   ],
+   "genre": "Organic House",
+   "bpm": 108,
+   "camelot": "2A",
+   "energy": 0.47,
+   "instrumental": 0.84,
+   "duration_s": 448
+  },
+  {
+   "n": 17,
+   "id": "1OGG3xZwAkQaPJSf7cI4cK",
+   "title": "Soleil",
+   "artists": [
+    "HAFT"
+   ],
+   "genre": "Organic House",
+   "bpm": 108,
+   "camelot": "10B",
+   "energy": 0.49,
+   "instrumental": 0.87,
+   "duration_s": 344
+  },
+  {
+   "n": 18,
+   "id": "3qrH9bnJV6qQ3hoGA3dq66",
+   "title": "Tumalu",
+   "artists": [
+    "Santi & Tuğçe"
+   ],
+   "genre": "Organic House",
+   "bpm": 108,
+   "camelot": "11A",
+   "energy": 0.5,
+   "instrumental": 0.91,
+   "duration_s": 371
+  },
+  {
+   "n": 19,
+   "id": "0AjkeK1h5FBhpKODi10tFj",
+   "title": "Ochsenfrosch - Original Mix",
+   "artists": [
+    "Zebra Centauri"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "10A",
+   "energy": 0.34,
+   "instrumental": 0.9,
+   "duration_s": 397
+  },
+  {
+   "n": 20,
+   "id": "6e8st698kE6B5bx5ZUsAWs",
+   "title": "Certeza",
+   "artists": [
+    "LUM"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "9A",
+   "energy": 0.43,
+   "instrumental": 0.94,
+   "duration_s": 585
+  },
+  {
+   "n": 21,
+   "id": "18spFXNNurRZKG3fBZR5UV",
+   "title": "Timebender",
+   "artists": [
+    "Ouhana",
+    "Daniel Hokum"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "9B",
+   "energy": 0.45,
+   "instrumental": 0.93,
+   "duration_s": 299
+  },
+  {
+   "n": 22,
+   "id": "5NwqL1xMf5PH89O71VTD56",
+   "title": "Deep South",
+   "artists": [
+    "Marco Tegui"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "1B",
+   "energy": 0.5,
+   "instrumental": 0.84,
+   "duration_s": 336
+  },
+  {
+   "n": 23,
+   "id": "31fCepWhkjBt3Y0EPrYQA9",
+   "title": "Into Your Tribe - Remaster 2023",
+   "artists": [
+    "Guy Laliberté",
+    "Soul Of Zoo",
+    "The Frog Collective",
+    "Dominique Fils-Aimé"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "9A",
+   "energy": 0.57,
+   "instrumental": 0.83,
+   "duration_s": 458
+  },
+  {
+   "n": 24,
+   "id": "1Mm0wUuAHjeZSbCQF0vloY",
+   "title": "Zellega",
+   "artists": [
+    "Mula (FR)"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "3A",
+   "energy": 0.59,
+   "instrumental": 0.88,
+   "duration_s": 379
+  },
+  {
+   "n": 25,
+   "id": "6gwSCjpyH4toD0IL2d49RV",
+   "title": "Espelho Prata - Scorpios Edit",
+   "artists": [
+    "Kurup",
+    "Jaçira"
+   ],
+   "genre": "Organic House",
+   "bpm": 111,
+   "camelot": "10B",
+   "energy": 0.61,
+   "instrumental": 0.79,
+   "duration_s": 214
+  },
+  {
+   "n": 26,
+   "id": "5bLzPYvky0dRsormR8Db88",
+   "title": "Luna",
+   "artists": [
+    "Ali Kuru"
+   ],
+   "genre": "Organic House",
+   "bpm": 112,
+   "camelot": "9A",
+   "energy": 0.42,
+   "instrumental": 0.91,
+   "duration_s": 532
+  },
+  {
+   "n": 27,
+   "id": "1C0kpiqzIRZRXB1uHtD8kV",
+   "title": "Birth of the Phoenix",
+   "artists": [
+    "Birds of Mind"
+   ],
+   "genre": "Organic House",
+   "bpm": 112,
+   "camelot": "8A",
+   "energy": 0.43,
+   "instrumental": 0.95,
+   "duration_s": 248
+  },
+  {
+   "n": 28,
+   "id": "4oic9o824ppv6mXAxwrDaE",
+   "title": "Jouska - Mixed",
+   "artists": [
+    "Mai",
+    "Yasmeen Olya"
+   ],
+   "genre": "Organic House",
+   "bpm": 112,
+   "camelot": "10B",
+   "energy": 0.54,
+   "instrumental": 0.84,
+   "duration_s": 413
+  },
+  {
+   "n": 29,
+   "id": "74hcbDkN1muBPfMJL11F8T",
+   "title": "Natural Medicina",
+   "artists": [
+    "She Knows"
+   ],
+   "genre": "Organic House",
+   "bpm": 112,
+   "camelot": "3A",
+   "energy": 0.61,
+   "instrumental": 0.83,
+   "duration_s": 443
+  },
+  {
+   "n": 30,
+   "id": "3dzCmd2kN8DXaH0OgwccZG",
+   "title": "Pédia",
+   "artists": [
+    "Dandara",
+    "Tom Nikso",
+    "Lola Calvet"
+   ],
+   "genre": "Organic House",
+   "bpm": 113,
+   "camelot": "8A",
+   "energy": 0.52,
+   "instrumental": 0.64,
+   "duration_s": 436
+  },
+  {
+   "n": 31,
+   "id": "3Pd1HEol9zpq1hXQTewJSP",
+   "title": "Kanun - Original Mix",
+   "artists": [
+    "Jacob Groening"
+   ],
+   "genre": "Organic House",
+   "bpm": 114,
+   "camelot": "8B",
+   "energy": 0.51,
+   "instrumental": 0.89,
+   "duration_s": 367
+  },
+  {
+   "n": 32,
+   "id": "3TYp5qxohTWMynJ2SNvgHJ",
+   "title": "Gole Sahra",
+   "artists": [
+    "Jerry Spoon",
+    "Ben & Vincent"
+   ],
+   "genre": "Organic House",
+   "bpm": 116,
+   "camelot": "9B",
+   "energy": 0.55,
+   "instrumental": 0.82,
+   "duration_s": 503
+  },
+  {
+   "n": 33,
+   "id": "3SrKBDCYrimxpnSv4hPr9c",
+   "title": "Siddhartha",
+   "artists": [
+    "Jacob Groening"
+   ],
+   "genre": "Organic House",
+   "bpm": 117,
+   "camelot": "8A",
+   "energy": 0.63,
+   "instrumental": 0.91,
+   "duration_s": 479
+  },
+  {
+   "n": 34,
+   "id": "4l8uLVx8kIhr5EBBYTGFN7",
+   "title": "The Tree of Knowledge",
+   "artists": [
+    "Birds of Mind"
+   ],
+   "genre": "Organic House",
+   "bpm": 117,
+   "camelot": "2A",
+   "energy": 0.65,
+   "instrumental": 0.86,
+   "duration_s": 423
+  },
+  {
+   "n": 35,
+   "id": "7Hb5xRqDi0x1S1HQDDshIz",
+   "title": "Gold Town",
+   "artists": [
+    "Stavroz"
+   ],
+   "genre": "Organic House",
+   "bpm": 118,
+   "camelot": "8B",
+   "energy": 0.49,
+   "instrumental": 0.89,
+   "duration_s": 343
+  },
+  {
+   "n": 36,
+   "id": "2GXJiS0j04RhOXbJndO99A",
+   "title": "Fata Morgana - Timboletti Remix",
+   "artists": [
+    "Moonwax",
+    "Refael Mirila",
+    "Timboletti"
+   ],
+   "genre": "Organic House",
+   "bpm": 118,
+   "camelot": "10A",
+   "energy": 0.57,
+   "instrumental": 0.85,
+   "duration_s": 495
+  },
+  {
+   "n": 37,
+   "id": "7G82RELqYiB0EZ8F61Ht8T",
+   "title": "In Mindibu",
+   "artists": [
+    "Stavroz"
+   ],
+   "genre": "Organic House",
+   "bpm": 119,
+   "camelot": "4B",
+   "energy": 0.56,
+   "instrumental": 0.84,
+   "duration_s": 309
+  },
+  {
+   "n": 38,
+   "id": "4LXl83AHAkdMVLWoFfKF31",
+   "title": "Madman",
+   "artists": [
+    "Depart"
+   ],
+   "genre": "Organic House",
+   "bpm": 120,
+   "camelot": "7A",
+   "energy": 0.33,
+   "instrumental": 0.78,
+   "duration_s": 448
+  },
+  {
+   "n": 39,
+   "id": "4WfbGrYuZQnVNRo7sKDs59",
+   "title": "Solo Nosotros",
+   "artists": [
+    "Death on the Balcony",
+    "Carson",
+    "Adri"
+   ],
+   "genre": "Organic House",
+   "bpm": 120,
+   "camelot": "9B",
+   "energy": 0.49,
+   "instrumental": 0.83,
+   "duration_s": 549
+  },
+  {
+   "n": 40,
+   "id": "0ykq16aXfe3SFwXV0CEQoI",
+   "title": "I Am I",
+   "artists": [
+    "Latteo"
+   ],
+   "genre": "Organic House",
+   "bpm": 120,
+   "camelot": "4A",
+   "energy": 0.5,
+   "instrumental": 0.85,
+   "duration_s": 404
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

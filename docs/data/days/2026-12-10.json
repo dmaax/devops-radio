@@ -1,0 +1,673 @@
+{
+ "date": "2026-12-10",
+ "weekday": 3,
+ "weekday_name": "Quinta",
+ "title": "Quinta · flow state 🌊",
+ "description": "Melodic house & techno e progressive pra entrar no flow.",
+ "genres": [
+  "Melodic House & Techno",
+  "Progressive House"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 243,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "3Us9tjtkfnmdlMjPjMKKKo",
+   "title": "All Time High",
+   "artists": [
+    "Niconé"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 119,
+   "camelot": "4B",
+   "energy": 0.96,
+   "instrumental": 0.82,
+   "duration_s": 310
+  },
+  {
+   "n": 2,
+   "id": "5dyVrDue2N9ArxW34JyeO4",
+   "title": "The World Retreats - Marino Canal Remix",
+   "artists": [
+    "David O'Dowda",
+    "Marino Canal"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 120,
+   "camelot": "10A",
+   "energy": 0.46,
+   "instrumental": 0.86,
+   "duration_s": 426
+  },
+  {
+   "n": 3,
+   "id": "58OYezRlf4QMiBaLWYvh7C",
+   "title": "Dreamstate",
+   "artists": [
+    "Marino Canal"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 120,
+   "camelot": "4A",
+   "energy": 0.52,
+   "instrumental": 0.86,
+   "duration_s": 508
+  },
+  {
+   "n": 4,
+   "id": "2hajbIMeBEON3ZFpKt79YF",
+   "title": "The Line - Solomun Remix - Kristian's Vote",
+   "artists": [
+    "Âme",
+    "Matthew Herbert",
+    "Solomun"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 120,
+   "camelot": "3A",
+   "energy": 0.93,
+   "instrumental": 0.86,
+   "duration_s": 216
+  },
+  {
+   "n": 5,
+   "id": "5OKoDYrRmSbPJAGxdN8UO3",
+   "title": "Swallow",
+   "artists": [
+    "Monolink"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 121,
+   "camelot": "11A",
+   "energy": 0.76,
+   "instrumental": 0.45,
+   "duration_s": 266
+  },
+  {
+   "n": 6,
+   "id": "4ukLAzXMLNzr9yxjlH7mJF",
+   "title": "Voices From The Dawn",
+   "artists": [
+    "Adriatique"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 121,
+   "camelot": "7B",
+   "energy": 0.78,
+   "instrumental": 0.88,
+   "duration_s": 429
+  },
+  {
+   "n": 7,
+   "id": "2d7TJXGNI2nvyWF51CLFkJ",
+   "title": "Temperament of the Beat",
+   "artists": [
+    "CAMELPHAT",
+    "Cari Golden"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 121,
+   "camelot": "10B",
+   "energy": 0.86,
+   "instrumental": 0.92,
+   "duration_s": 389
+  },
+  {
+   "n": 8,
+   "id": "43mXmrgzS40wcS03Odh4Ol",
+   "title": "Easy - Lehar & Musumeci Remix",
+   "artists": [
+    "Ost & Kjex",
+    "Jens Carelius",
+    "Lehar",
+    "Musumeci"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "9A",
+   "energy": 0.48,
+   "instrumental": 0.78,
+   "duration_s": 416
+  },
+  {
+   "n": 9,
+   "id": "4UGtoN1j6i8gtMb64Y2cDY",
+   "title": "Lose Your Senses",
+   "artists": [
+    "Cubicolor"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "4A",
+   "energy": 0.58,
+   "instrumental": 0.32,
+   "duration_s": 388
+  },
+  {
+   "n": 10,
+   "id": "1jxqydik3GJxRAte0IR8e2",
+   "title": "What's a Man to Do - Club Remix",
+   "artists": [
+    "Chi Thanh",
+    "Ben McCrary"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "10A",
+   "energy": 0.72,
+   "instrumental": 0.74,
+   "duration_s": 350
+  },
+  {
+   "n": 11,
+   "id": "2kXiVa8vQ0xPDDTQ93TvqR",
+   "title": "Pictures In My Head - Matthias Schuell Remix",
+   "artists": [
+    "Bondi",
+    "Matthias Schuell"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.73,
+   "instrumental": 0.82,
+   "duration_s": 418
+  },
+  {
+   "n": 12,
+   "id": "5TIVajxZ6ehhD8dgs81XRp",
+   "title": "That Night",
+   "artists": [
+    "David Tort",
+    "Kurt Caesar",
+    "Diva Vocal"
+   ],
+   "genre": "Progressive House",
+   "bpm": 122,
+   "camelot": "9B",
+   "energy": 0.78,
+   "instrumental": 0.48,
+   "duration_s": 223
+  },
+  {
+   "n": 13,
+   "id": "76zC50pGjKLQrauWqoRkqO",
+   "title": "Irreversible",
+   "artists": [
+    "Innellea"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "10A",
+   "energy": 0.79,
+   "instrumental": 0.85,
+   "duration_s": 381
+  },
+  {
+   "n": 14,
+   "id": "3DTdC9y1dLT1BmfV8mgKKi",
+   "title": "Wetlands",
+   "artists": [
+    "Nora En Pure"
+   ],
+   "genre": "Progressive House",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.9,
+   "instrumental": 0.82,
+   "duration_s": 144
+  },
+  {
+   "n": 15,
+   "id": "6kZOfRM1yZUyLGATRhPTuf",
+   "title": "Cenote",
+   "artists": [
+    "Sainte Vie"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "1A",
+   "energy": 0.9,
+   "instrumental": 0.88,
+   "duration_s": 298
+  },
+  {
+   "n": 16,
+   "id": "7qRqmkHtKgk9B8FTGp9YjL",
+   "title": "No Time - RÜFÜS DU SOL Remix",
+   "artists": [
+    "Lastlings",
+    "RÜFÜS DU SOL"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 122,
+   "camelot": "11A",
+   "energy": 0.9,
+   "instrumental": 0.45,
+   "duration_s": 399
+  },
+  {
+   "n": 17,
+   "id": "1i2FEnJcvXm5Se9gb6q3Hx",
+   "title": "Arteon (Dealing With God)",
+   "artists": [
+    "Ae:ther"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "4A",
+   "energy": 0.56,
+   "instrumental": 0.89,
+   "duration_s": 413
+  },
+  {
+   "n": 18,
+   "id": "4ymwhTks853ksXIpkXgskI",
+   "title": "One in a Million - Lunar Plane Remix",
+   "artists": [
+    "Stil & Bense",
+    "Ally",
+    "Lunar Plane"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "11A",
+   "energy": 0.65,
+   "instrumental": 0.92,
+   "duration_s": 443
+  },
+  {
+   "n": 19,
+   "id": "0jfq755RyyEeOc7pLiVYQl",
+   "title": "Bird Vision",
+   "artists": [
+    "Township Rebellion",
+    "Kellerkind"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "3A",
+   "energy": 0.68,
+   "instrumental": 0.88,
+   "duration_s": 396
+  },
+  {
+   "n": 20,
+   "id": "78axf8O5oV8CM0FMHdANAa",
+   "title": "Emphatic",
+   "artists": [
+    "Apir"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "10B",
+   "energy": 0.69,
+   "instrumental": 0.9,
+   "duration_s": 547
+  },
+  {
+   "n": 21,
+   "id": "37JuRzV6YDSjQHo4Cxuvka",
+   "title": "World Of Sound",
+   "artists": [
+    "Alessandro Pierozzi"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "5A",
+   "energy": 0.81,
+   "instrumental": 0.82,
+   "duration_s": 195
+  },
+  {
+   "n": 22,
+   "id": "4ygUGbPP2Q9blIlOw5A0iN",
+   "title": "Bringing Me Up",
+   "artists": [
+    "STANDERWICK",
+    "Gid Sedgwick"
+   ],
+   "genre": "Progressive House",
+   "bpm": 123,
+   "camelot": "10B",
+   "energy": 0.83,
+   "instrumental": 0.67,
+   "duration_s": 215
+  },
+  {
+   "n": 23,
+   "id": "1M7tO5JDHxDK4TPtG8swNL",
+   "title": "What We Think - Lunar Plane Remix",
+   "artists": [
+    "Giorgia Angiuli",
+    "Teenage Mutants",
+    "Lunar Plane"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 123,
+   "camelot": "10B",
+   "energy": 0.95,
+   "instrumental": 0.83,
+   "duration_s": 377
+  },
+  {
+   "n": 24,
+   "id": "6kXLPKSZwkZgBUdIePNkZ0",
+   "title": "Obnoxious Desire",
+   "artists": [
+    "Colyn",
+    "Innellea"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "10A",
+   "energy": 0.48,
+   "instrumental": 0.89,
+   "duration_s": 451
+  },
+  {
+   "n": 25,
+   "id": "4dnmKgkhPvrRrDYjajpPS5",
+   "title": "To The Light - Fideles Remix",
+   "artists": [
+    "Lufthaus",
+    "Fideles"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.62,
+   "instrumental": 0.44,
+   "duration_s": 270
+  },
+  {
+   "n": 26,
+   "id": "4VSh1lWZ3N9x5qPWWOgDnI",
+   "title": "You Shine",
+   "artists": [
+    "Giorgia Angiuli"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "12A",
+   "energy": 0.64,
+   "instrumental": 0.71,
+   "duration_s": 404
+  },
+  {
+   "n": 27,
+   "id": "3X1EpASwYMAWRwi9WpvFTe",
+   "title": "Bipolar Disorder",
+   "artists": [
+    "Carlo Whale",
+    "BeeGee"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "4A",
+   "energy": 0.72,
+   "instrumental": 0.88,
+   "duration_s": 377
+  },
+  {
+   "n": 28,
+   "id": "4nRnBrZ4yIdMTC9E1QxTTH",
+   "title": "Kerberos Revisited - Solomun & Johannes Brecht Remix",
+   "artists": [
+    "Stephan Bodzin",
+    "Marc Romboy",
+    "Solomun",
+    "Johannes Brecht"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.74,
+   "instrumental": 0.83,
+   "duration_s": 513
+  },
+  {
+   "n": 29,
+   "id": "29dS3rd7OxyaGh1FFs2WL8",
+   "title": "Turmoil",
+   "artists": [
+    "Beswerda"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "11B",
+   "energy": 0.77,
+   "instrumental": 0.84,
+   "duration_s": 375
+  },
+  {
+   "n": 30,
+   "id": "1k3I5MyJF15oWjhyuhPqJs",
+   "title": "I Don't Think I Can Stay",
+   "artists": [
+    "Spada"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "9A",
+   "energy": 0.81,
+   "instrumental": 0.55,
+   "duration_s": 181
+  },
+  {
+   "n": 31,
+   "id": "5x6sZ6mz23tTf7lCCa7F7A",
+   "title": "Azurblau",
+   "artists": [
+    "GIGEE"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "9B",
+   "energy": 0.91,
+   "instrumental": 0.87,
+   "duration_s": 412
+  },
+  {
+   "n": 32,
+   "id": "2nsuUT8ey4AhPkkyM74shh",
+   "title": "Phoenix",
+   "artists": [
+    "Kasablanca"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 124,
+   "camelot": "10B",
+   "energy": 0.97,
+   "instrumental": 0.78,
+   "duration_s": 261
+  },
+  {
+   "n": 33,
+   "id": "7oWKQrFAffaiyfROl2GAcI",
+   "title": "Mura",
+   "artists": [
+    "Gardens of God"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "1B",
+   "energy": 0.59,
+   "instrumental": 0.93,
+   "duration_s": 423
+  },
+  {
+   "n": 34,
+   "id": "3lvVoXVA0KOMzRhy6nyMR6",
+   "title": "The Hangar",
+   "artists": [
+    "Tale Of Us",
+    "Vaal"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "8B",
+   "energy": 0.63,
+   "instrumental": 0.89,
+   "duration_s": 369
+  },
+  {
+   "n": 35,
+   "id": "5aQsFqrUKPWk2IWIDVT1Vs",
+   "title": "Infinite Monkey",
+   "artists": [
+    "Stephan Bodzin"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "9B",
+   "energy": 0.78,
+   "instrumental": 0.86,
+   "duration_s": 433
+  },
+  {
+   "n": 36,
+   "id": "0Keuz1iGQsOdIxqsdbKanO",
+   "title": "Pura Vida",
+   "artists": [
+    "Yulia Niko"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "10B",
+   "energy": 0.81,
+   "instrumental": 0.86,
+   "duration_s": 434
+  },
+  {
+   "n": 37,
+   "id": "0yqNGfESkxfNgc11ouwykd",
+   "title": "Delta",
+   "artists": [
+    "Moonwalk"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "10B",
+   "energy": 0.89,
+   "instrumental": 0.95,
+   "duration_s": 346
+  },
+  {
+   "n": 38,
+   "id": "6PFtSqHwedOGVRgL7YGIcN",
+   "title": "Fegen",
+   "artists": [
+    "Julian Wassermann",
+    "Florian Kruse"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 125,
+   "camelot": "10B",
+   "energy": 0.95,
+   "instrumental": 0.9,
+   "duration_s": 480
+  },
+  {
+   "n": 39,
+   "id": "6rGqiK4oKP9RtRdTjGepNH",
+   "title": "The Future Is The Past",
+   "artists": [
+    "Colyn"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 126,
+   "camelot": "3A",
+   "energy": 0.82,
+   "instrumental": 0.81,
+   "duration_s": 284
+  },
+  {
+   "n": 40,
+   "id": "7E0hnklrmh6LjMIJ3Y2g6M",
+   "title": "Itajai",
+   "artists": [
+    "Matador"
+   ],
+   "genre": "Melodic House & Techno",
+   "bpm": 126,
+   "camelot": "10B",
+   "energy": 0.9,
+   "instrumental": 0.91,
+   "duration_s": 404
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

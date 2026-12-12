@@ -1,0 +1,681 @@
+{
+ "date": "2026-12-11",
+ "weekday": 4,
+ "weekday_name": "Sexta",
+ "title": "Sexta · sem deploy hoje 🪩",
+ "description": "House, nu disco e indie dance. Ninguém faz deploy na sexta.",
+ "genres": [
+  "House",
+  "Jackin House",
+  "Nu Disco / Disco",
+  "Indie Dance"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 170,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "2FgJ0toSqpItZ8BOUO4RLm",
+   "title": "Need Your Lovin - Tiger & Woods Remix",
+   "artists": [
+    "Tensnake",
+    "Tiger & Woods"
+   ],
+   "genre": "Nu Disco / Disco",
+   "bpm": 114,
+   "camelot": "5A",
+   "energy": 0.94,
+   "instrumental": 0.88,
+   "duration_s": 459
+  },
+  {
+   "n": 2,
+   "id": "4jFt8ztVSyGt2NFGQdd5pQ",
+   "title": "L.O.V.E.",
+   "artists": [
+    "Purple Disco Machine",
+    "Boris Dlugosch"
+   ],
+   "genre": "Nu Disco / Disco",
+   "bpm": 118,
+   "camelot": "11A",
+   "energy": 0.57,
+   "instrumental": 0.61,
+   "duration_s": 331
+  },
+  {
+   "n": 3,
+   "id": "5VhbDRcJUdYJAiaBlgwLE9",
+   "title": "King Not Naked - Mixed",
+   "artists": [
+    "Stereocalypse"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 119,
+   "camelot": "8B",
+   "energy": 0.65,
+   "instrumental": 0.91,
+   "duration_s": 299
+  },
+  {
+   "n": 4,
+   "id": "05w04BiSjRO522rVscQ34c",
+   "title": "I don't know why - SOMMA Remix",
+   "artists": [
+    "AVAION",
+    "SOMMA"
+   ],
+   "genre": "House",
+   "bpm": 120,
+   "camelot": "4A",
+   "energy": 0.57,
+   "instrumental": 0.04,
+   "duration_s": 157
+  },
+  {
+   "n": 5,
+   "id": "199wv1uOJYZ1XyK8FTzwh2",
+   "title": "Ascend",
+   "artists": [
+    "Dezko"
+   ],
+   "genre": "House",
+   "bpm": 120,
+   "camelot": "1A",
+   "energy": 0.83,
+   "instrumental": 0.79,
+   "duration_s": 200
+  },
+  {
+   "n": 6,
+   "id": "1vvNmPOiUuyCbgWmtc6yfm",
+   "title": "My Way",
+   "artists": [
+    "Calvin Harris"
+   ],
+   "genre": "House",
+   "bpm": 120,
+   "camelot": "9A",
+   "energy": 0.91,
+   "instrumental": 0.0,
+   "duration_s": 219
+  },
+  {
+   "n": 7,
+   "id": "4z5cVxK8z9mENv1xEN4Yq9",
+   "title": "Slip Away",
+   "artists": [
+    "Mario Basanov",
+    "Rahjwanti"
+   ],
+   "genre": "Nu Disco / Disco",
+   "bpm": 121,
+   "camelot": "8A",
+   "energy": 0.58,
+   "instrumental": 0.46,
+   "duration_s": 392
+  },
+  {
+   "n": 8,
+   "id": "413SY7G5mKweV0jJ0hBDUj",
+   "title": "In Love",
+   "artists": [
+    "Boris Dlugosch"
+   ],
+   "genre": "Jackin House",
+   "bpm": 121,
+   "camelot": "3A",
+   "energy": 0.61,
+   "instrumental": 0.72,
+   "duration_s": 351
+  },
+  {
+   "n": 9,
+   "id": "1VUopy3AMP5sEh0o0cHcfO",
+   "title": "The Moment",
+   "artists": [
+    "Sonny Fodera",
+    "Lilly Ahlberg"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "10A",
+   "energy": 0.66,
+   "instrumental": 0.0,
+   "duration_s": 211
+  },
+  {
+   "n": 10,
+   "id": "14ujuwQgPDil8QMx75HEm1",
+   "title": "Xaras",
+   "artists": [
+    "Trajano"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "3A",
+   "energy": 0.71,
+   "instrumental": 0.87,
+   "duration_s": 433
+  },
+  {
+   "n": 11,
+   "id": "56YpW3nISMuVvM6pHkR9oU",
+   "title": "Summer Of Love",
+   "artists": [
+    "Aluna",
+    "Punctual"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "7B",
+   "energy": 0.76,
+   "instrumental": 0.05,
+   "duration_s": 196
+  },
+  {
+   "n": 12,
+   "id": "0nPNl3LpoX45942NCN2Kq1",
+   "title": "Twin Humanities",
+   "artists": [
+    "Whitesquare"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.77,
+   "instrumental": 0.91,
+   "duration_s": 383
+  },
+  {
+   "n": 13,
+   "id": "6oSWam6C5d0HyUS4bVNVqN",
+   "title": "Only The Gods (feat. Anabel Englund)",
+   "artists": [
+    "Disciples",
+    "Lee Foss",
+    "Anabel Englund"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "10B",
+   "energy": 0.79,
+   "instrumental": 0.01,
+   "duration_s": 278
+  },
+  {
+   "n": 14,
+   "id": "0z1wdax2gQPYja2Rho8D1u",
+   "title": "Big Fun - Simian Mobile Disco Remix",
+   "artists": [
+    "Kevin Saunderson",
+    "Inner City"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "3A",
+   "energy": 0.88,
+   "instrumental": 0.76,
+   "duration_s": 549
+  },
+  {
+   "n": 15,
+   "id": "1NutcTqIvNfkJZax13JNp9",
+   "title": "Man of the Land (feat. Real Lies)",
+   "artists": [
+    "Icarus",
+    "Real Lies"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "7B",
+   "energy": 0.89,
+   "instrumental": 0.01,
+   "duration_s": 277
+  },
+  {
+   "n": 16,
+   "id": "2eS6pqoic3puCKVWmwZxD3",
+   "title": "Stay The Night",
+   "artists": [
+    "Just Kiddin",
+    "Camden Cox"
+   ],
+   "genre": "House",
+   "bpm": 123,
+   "camelot": "6A",
+   "energy": 0.7,
+   "instrumental": 0.16,
+   "duration_s": 167
+  },
+  {
+   "n": 17,
+   "id": "7mbtS5gWz8taYcMHPsI9aq",
+   "title": "Fallen (feat. Hayley May)",
+   "artists": [
+    "Joel Corry",
+    "Hayley May"
+   ],
+   "genre": "House",
+   "bpm": 123,
+   "camelot": "2A",
+   "energy": 0.77,
+   "instrumental": 0.39,
+   "duration_s": 183
+  },
+  {
+   "n": 18,
+   "id": "2dGiKnFEOev9qyDvW8bAMq",
+   "title": "Ain't Got No",
+   "artists": [
+    "David Penn",
+    "KPD"
+   ],
+   "genre": "Jackin House",
+   "bpm": 123,
+   "camelot": "8B",
+   "energy": 0.85,
+   "instrumental": 0.41,
+   "duration_s": 199
+  },
+  {
+   "n": 19,
+   "id": "0VdwHBLCTSdrTJFIjWOsEC",
+   "title": "World Hold On (Radio Edit) [Vintage Culture & Dubdogz Remix]",
+   "artists": [
+    "Bob Sinclar",
+    "Vintage Culture",
+    "Dubdogz",
+    "Steve Edwards"
+   ],
+   "genre": "House",
+   "bpm": 123,
+   "camelot": "1B",
+   "energy": 0.89,
+   "instrumental": 0.0,
+   "duration_s": 172
+  },
+  {
+   "n": 20,
+   "id": "5WxtmHAcrDbghHVGupu18h",
+   "title": "Save Me (feat. MKLA)",
+   "artists": [
+    "Vintage Culture",
+    "Adam K",
+    "MKLA"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "1B",
+   "energy": 0.55,
+   "instrumental": 0.0,
+   "duration_s": 194
+  },
+  {
+   "n": 21,
+   "id": "0RIUDqFvfSDsCqLnuOvMIO",
+   "title": "Levitate",
+   "artists": [
+    "Arielle Free",
+    "GotSome",
+    "Icarus"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "11A",
+   "energy": 0.72,
+   "instrumental": 0.87,
+   "duration_s": 207
+  },
+  {
+   "n": 22,
+   "id": "5QYKmxfPsl69GgeZKDAVSx",
+   "title": "House Arrest",
+   "artists": [
+    "SOFI TUKKER",
+    "Gorgon City"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "5A",
+   "energy": 0.82,
+   "instrumental": 0.1,
+   "duration_s": 216
+  },
+  {
+   "n": 23,
+   "id": "7IOrgt34ORGDthqfeLXUdt",
+   "title": "Can You Feel It - New York Dub",
+   "artists": [
+    "Chez Damier"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "1B",
+   "energy": 0.82,
+   "instrumental": 0.67,
+   "duration_s": 331
+  },
+  {
+   "n": 24,
+   "id": "3YW8t09rHPmqPu3NxsSh7w",
+   "title": "Free Your Mind - Mixed",
+   "artists": [
+    "Eden Burns"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "12A",
+   "energy": 0.86,
+   "instrumental": 0.91,
+   "duration_s": 126
+  },
+  {
+   "n": 25,
+   "id": "2KIbSCzRykuqeb8LMiEovg",
+   "title": "Give It Up",
+   "artists": [
+    "Tough Love"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "5A",
+   "energy": 0.9,
+   "instrumental": 0.91,
+   "duration_s": 188
+  },
+  {
+   "n": 26,
+   "id": "1rt1whcFaJIXfOMiFL0GZG",
+   "title": "Share a Little Love (feat. LOWES)",
+   "artists": [
+    "KC Lights",
+    "LOWES"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "6A",
+   "energy": 0.92,
+   "instrumental": 0.01,
+   "duration_s": 211
+  },
+  {
+   "n": 27,
+   "id": "436vZoxz08hX7DoimX6ppv",
+   "title": "OFFAIAH REMIXED - Mat.Joe, C'mon, Otistic Remix",
+   "artists": [
+    "OFFAIAH",
+    "Mat.Joe",
+    "C'mon",
+    "OTISTIC"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "10A",
+   "energy": 0.62,
+   "instrumental": 0.78,
+   "duration_s": 205
+  },
+  {
+   "n": 28,
+   "id": "2CiM8qkhuBwtvmuI2VoC3u",
+   "title": "Somefunkydrum",
+   "artists": [
+    "Boom Generation"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "3B",
+   "energy": 0.69,
+   "instrumental": 0.91,
+   "duration_s": 271
+  },
+  {
+   "n": 29,
+   "id": "6jRwkbiqOfkNGty2fGTXzd",
+   "title": "Cold Light",
+   "artists": [
+    "KC Lights",
+    "Leo Stannard"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "4B",
+   "energy": 0.82,
+   "instrumental": 0.0,
+   "duration_s": 179
+  },
+  {
+   "n": 30,
+   "id": "79Eh42ZzWWKN1frXuun08m",
+   "title": "Never Really Liked You",
+   "artists": [
+    "Calippo"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "9A",
+   "energy": 0.84,
+   "instrumental": 0.01,
+   "duration_s": 226
+  },
+  {
+   "n": 31,
+   "id": "4Gnz8xgMWStsGMSU8ITxNS",
+   "title": "Feel It - Claptone Remix",
+   "artists": [
+    "Crooked Colours",
+    "Claptone"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "9A",
+   "energy": 0.86,
+   "instrumental": 0.17,
+   "duration_s": 201
+  },
+  {
+   "n": 32,
+   "id": "0iC9XG81a2UBscPBT6c2DS",
+   "title": "Shake Your Body (Club Mix)",
+   "artists": [
+    "Block & Crown"
+   ],
+   "genre": "Jackin House",
+   "bpm": 125,
+   "camelot": "8A",
+   "energy": 0.93,
+   "instrumental": 0.55,
+   "duration_s": 313
+  },
+  {
+   "n": 33,
+   "id": "1fpoxFf6E280RNpkSExWzY",
+   "title": "Flashbacks",
+   "artists": [
+    "Sonny Fodera",
+    "Sonickraft"
+   ],
+   "genre": "House",
+   "bpm": 126,
+   "camelot": "10A",
+   "energy": 0.81,
+   "instrumental": 0.09,
+   "duration_s": 179
+  },
+  {
+   "n": 34,
+   "id": "6w9hBIcFDUMb9Q0oSpVybl",
+   "title": "After Five",
+   "artists": [
+    "Luke Alessi"
+   ],
+   "genre": "House",
+   "bpm": 126,
+   "camelot": "11A",
+   "energy": 0.93,
+   "instrumental": 0.86,
+   "duration_s": 216
+  },
+  {
+   "n": 35,
+   "id": "4Sy1PMTQOUsTHguTmenrXR",
+   "title": "Looking at Your Pager - Chris Lake Remix",
+   "artists": [
+    "KH",
+    "Chris Lake"
+   ],
+   "genre": "House",
+   "bpm": 126,
+   "camelot": "10A",
+   "energy": 0.94,
+   "instrumental": 0.84,
+   "duration_s": 219
+  },
+  {
+   "n": 36,
+   "id": "1gMWCcpSpDsIvwX6OJEPza",
+   "title": "Big Love - Radio Edit",
+   "artists": [
+    "Pete Heller's Big Love"
+   ],
+   "genre": "Jackin House",
+   "bpm": 127,
+   "camelot": "11B",
+   "energy": 0.71,
+   "instrumental": 0.77,
+   "duration_s": 241
+  },
+  {
+   "n": 37,
+   "id": "70m0QxEfeSeeYlqDbZ1e6a",
+   "title": "You Got The Love (Mark Knight Remix) / One",
+   "artists": [
+    "Florence + The Machine",
+    "Swedish House Mafia",
+    "Mark Knight"
+   ],
+   "genre": "Jackin House",
+   "bpm": 127,
+   "camelot": "8B",
+   "energy": 0.87,
+   "instrumental": 0.03,
+   "duration_s": 265
+  },
+  {
+   "n": 38,
+   "id": "6oCXBuRXWr06sBcPHIHyvk",
+   "title": "C’mon - Extended Mix",
+   "artists": [
+    "Brokenears"
+   ],
+   "genre": "Jackin House",
+   "bpm": 127,
+   "camelot": "8A",
+   "energy": 0.87,
+   "instrumental": 0.72,
+   "duration_s": 350
+  },
+  {
+   "n": 39,
+   "id": "1SKbfzAHmGAPbEfOlitvFQ",
+   "title": "Berlin",
+   "artists": [
+    "orbit"
+   ],
+   "genre": "House",
+   "bpm": 128,
+   "camelot": "8B",
+   "energy": 0.61,
+   "instrumental": 0.78,
+   "duration_s": 202
+  },
+  {
+   "n": 40,
+   "id": "4ClCxriUzbSvgipHEpbYsd",
+   "title": "Come Tonight - Isaac Carter Remix",
+   "artists": [
+    "TEED",
+    "Isaac Carter"
+   ],
+   "genre": "House",
+   "bpm": 128,
+   "camelot": "10A",
+   "energy": 0.95,
+   "instrumental": 0.87,
+   "duration_s": 181
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,661 @@
+{
+ "date": "2026-12-15",
+ "weekday": 1,
+ "weekday_name": "Terça",
+ "title": "Terça · deep focus 🎧",
+ "description": "Minimal, deep tech e deep house instrumental. Notificações no mudo.",
+ "genres": [
+  "Minimal / Deep Tech",
+  "Deep House",
+  "Techno (Raw / Deep / Hypnotic)"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 259,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "0svk07HURwwPuoe0hGvyPj",
+   "title": "Hard To Find",
+   "artists": [
+    "Euføeni"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 118,
+   "camelot": "9B",
+   "energy": 0.64,
+   "instrumental": 0.79,
+   "duration_s": 260
+  },
+  {
+   "n": 2,
+   "id": "5oqlHevgKZscodPjh0WgR2",
+   "title": "Too Late",
+   "artists": [
+    "Gui Boratto"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 120,
+   "camelot": "2A",
+   "energy": 0.4,
+   "instrumental": 0.79,
+   "duration_s": 256
+  },
+  {
+   "n": 3,
+   "id": "4zSbFrERDuBdZ1Bio9uee4",
+   "title": "Looped",
+   "artists": [
+    "Kiasmos"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 120,
+   "camelot": "6A",
+   "energy": 0.4,
+   "instrumental": 0.85,
+   "duration_s": 361
+  },
+  {
+   "n": 4,
+   "id": "72uhYVWT9OIMpbs3IsQUMG",
+   "title": "Vargas",
+   "artists": [
+    "Giriu Dvasios"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "6A",
+   "energy": 0.45,
+   "instrumental": 0.93,
+   "duration_s": 242
+  },
+  {
+   "n": 5,
+   "id": "0n0OMecPuM3X62y31O3eqr",
+   "title": "I Wish I Knew",
+   "artists": [
+    "Soul Wun"
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "9A",
+   "energy": 0.5,
+   "instrumental": 0.66,
+   "duration_s": 309
+  },
+  {
+   "n": 6,
+   "id": "1l5Rc2VbNvzAXztjQ1ZP7n",
+   "title": "Youngblood",
+   "artists": [
+    "Claude VonStroke",
+    "Wyatt Marshall"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 120,
+   "camelot": "3B",
+   "energy": 0.59,
+   "instrumental": 0.72,
+   "duration_s": 462
+  },
+  {
+   "n": 7,
+   "id": "06mZfYgvDsv8khYi8LmLYh",
+   "title": "Reveil chromatique - Kirill Matveev Remix",
+   "artists": [
+    "Alex Humann",
+    "Kirill Matveev"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "3B",
+   "energy": 0.69,
+   "instrumental": 0.85,
+   "duration_s": 474
+  },
+  {
+   "n": 8,
+   "id": "36wQRUMPVWRgf23FSTWnU2",
+   "title": "Surrender - Gallivan Remix",
+   "artists": [
+    "PaulWetz",
+    "Gallivan"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 120,
+   "camelot": "9B",
+   "energy": 0.73,
+   "instrumental": 0.85,
+   "duration_s": 343
+  },
+  {
+   "n": 9,
+   "id": "4OzcCMQvS3ebCDbxqP9tco",
+   "title": "Love Lost",
+   "artists": [
+    "Linkwood"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 121,
+   "camelot": "9B",
+   "energy": 0.38,
+   "instrumental": 0.94,
+   "duration_s": 425
+  },
+  {
+   "n": 10,
+   "id": "2tQLr1hLxTPeT0FvS14VYM",
+   "title": "All I See Is Her",
+   "artists": [
+    "Laurence Guy"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "3B",
+   "energy": 0.39,
+   "instrumental": 0.92,
+   "duration_s": 413
+  },
+  {
+   "n": 11,
+   "id": "5esTnUp3cLgKsU2Etci2Ao",
+   "title": "Ordinary - Lake People's Circle Motive Remix",
+   "artists": [
+    "Kollektiv Turmstrasse"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 121,
+   "camelot": "10A",
+   "energy": 0.49,
+   "instrumental": 0.86,
+   "duration_s": 499
+  },
+  {
+   "n": 12,
+   "id": "031eVTZG0DoOt1AAQJ9490",
+   "title": "Changed feat. Ernesto - Original Mix",
+   "artists": [
+    "Mario & Vidis",
+    "Ernesto"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "9A",
+   "energy": 0.68,
+   "instrumental": 0.7,
+   "duration_s": 372
+  },
+  {
+   "n": 13,
+   "id": "1UpAkwEKkbwBb57NMo6EJ6",
+   "title": "Papsak",
+   "artists": [
+    "Dirty Doering"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 121,
+   "camelot": "10B",
+   "energy": 0.75,
+   "instrumental": 0.87,
+   "duration_s": 383
+  },
+  {
+   "n": 14,
+   "id": "2iWDyBEPFoiDeOKISWtKGl",
+   "title": "Clu",
+   "artists": [
+    "Oliver Schories"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "4B",
+   "energy": 0.63,
+   "instrumental": 0.84,
+   "duration_s": 264
+  },
+  {
+   "n": 15,
+   "id": "2uTHIf0cwwHP34P5TJr2JM",
+   "title": "With You - Jero Nougues Remix",
+   "artists": [
+    "Processing Vessel",
+    "Jero Nougues"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "9B",
+   "energy": 0.65,
+   "instrumental": 0.87,
+   "duration_s": 488
+  },
+  {
+   "n": 16,
+   "id": "0TKoRLzoh66ttw4r33REVa",
+   "title": "Lover",
+   "artists": [
+    "Howling",
+    "RY X",
+    "Frank Wiedemann"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "9A",
+   "energy": 0.67,
+   "instrumental": 0.86,
+   "duration_s": 409
+  },
+  {
+   "n": 17,
+   "id": "5TQZQRfWX4lRbklIxWB3kP",
+   "title": "Hurt Me - Mihai Popoviciu's Morning Dub Mix",
+   "artists": [
+    "Stephan Bazbaz"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 122,
+   "camelot": "1A",
+   "energy": 0.75,
+   "instrumental": 0.94,
+   "duration_s": 522
+  },
+  {
+   "n": 18,
+   "id": "4q8o1mdsOPqSrxSjeh8khq",
+   "title": "Barac",
+   "artists": [
+    "Oliver Schories"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "10B",
+   "energy": 0.47,
+   "instrumental": 0.86,
+   "duration_s": 376
+  },
+  {
+   "n": 19,
+   "id": "2DRUu07287iStPuhLVDWjt",
+   "title": "Lonely People",
+   "artists": [
+    "Leo Janeiro",
+    "Ossaim"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "8A",
+   "energy": 0.55,
+   "instrumental": 0.74,
+   "duration_s": 459
+  },
+  {
+   "n": 20,
+   "id": "4TtUQZooZvhh0fXk0fpeyW",
+   "title": "Taxifoli",
+   "artists": [
+    "Kousto"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "9A",
+   "energy": 0.63,
+   "instrumental": 0.91,
+   "duration_s": 209
+  },
+  {
+   "n": 21,
+   "id": "4qtpmug2ZdoHMKf8zYr1qO",
+   "title": "Sp. - Original mix",
+   "artists": [
+    "Dashdot"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "8A",
+   "energy": 0.68,
+   "instrumental": 0.92,
+   "duration_s": 392
+  },
+  {
+   "n": 22,
+   "id": "5iZQJggNpsUaOlQyiihlvy",
+   "title": "Timecode",
+   "artists": [
+    "Mara Lakour"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "8B",
+   "energy": 0.71,
+   "instrumental": 0.67,
+   "duration_s": 484
+  },
+  {
+   "n": 23,
+   "id": "5H0qRLMF3fByyQbBD18OLj",
+   "title": "The Howling - Ilias Katelanos Remix",
+   "artists": [
+    "Soulight"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 123,
+   "camelot": "3A",
+   "energy": 0.77,
+   "instrumental": 0.92,
+   "duration_s": 406
+  },
+  {
+   "n": 24,
+   "id": "1pv8qLntCowkgWgyNYqOap",
+   "title": "Md",
+   "artists": [
+    "Micronica"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 124,
+   "camelot": "10B",
+   "energy": 0.6,
+   "instrumental": 0.9,
+   "duration_s": 471
+  },
+  {
+   "n": 25,
+   "id": "0rmF2Dt8Es6Q084508PTrg",
+   "title": "Feuervogel - Guido Schneider Remix",
+   "artists": [
+    "Solomun & Stimming"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 124,
+   "camelot": "3B",
+   "energy": 0.65,
+   "instrumental": 0.96,
+   "duration_s": 477
+  },
+  {
+   "n": 26,
+   "id": "3NZz7DWeVQesSOn6mO39F7",
+   "title": "How It Feels",
+   "artists": [
+    "Barry Can't Swim"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "5A",
+   "energy": 0.68,
+   "instrumental": 0.62,
+   "duration_s": 139
+  },
+  {
+   "n": 27,
+   "id": "1qehFBxhmifPOY317VftQ6",
+   "title": "High Standards",
+   "artists": [
+    "Kevin Yost",
+    "Peter Funk"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "11A",
+   "energy": 0.68,
+   "instrumental": 0.84,
+   "duration_s": 495
+  },
+  {
+   "n": 28,
+   "id": "5MqGqlTaa3Il0iKBoQK3sl",
+   "title": "The Island",
+   "artists": [
+    "Martin Eyerer",
+    "Gui Boratto"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "4A",
+   "energy": 0.45,
+   "instrumental": 0.91,
+   "duration_s": 417
+  },
+  {
+   "n": 29,
+   "id": "0gSInzAVPHzEqvqoeq1M3P",
+   "title": "Music And Wine - Remix",
+   "artists": [
+    "Blue Six"
+   ],
+   "genre": "Deep House",
+   "bpm": 125,
+   "camelot": "1B",
+   "energy": 0.56,
+   "instrumental": 0.89,
+   "duration_s": 323
+  },
+  {
+   "n": 30,
+   "id": "7LViJJy0hW5Wu0vAZDRrcE",
+   "title": "Brownies",
+   "artists": [
+    "Artintech"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 125,
+   "camelot": "8B",
+   "energy": 0.64,
+   "instrumental": 0.91,
+   "duration_s": 376
+  },
+  {
+   "n": 31,
+   "id": "4R67HF7g2slCp0p5yOH9v1",
+   "title": "Arquipelago",
+   "artists": [
+    "Gui Boratto"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "1A",
+   "energy": 0.71,
+   "instrumental": 0.93,
+   "duration_s": 367
+  },
+  {
+   "n": 32,
+   "id": "2nBWNhMPq8yUXMePsq25Ki",
+   "title": "Bindweed",
+   "artists": [
+    "Dusky"
+   ],
+   "genre": "Deep House",
+   "bpm": 125,
+   "camelot": "4A",
+   "energy": 0.77,
+   "instrumental": 0.76,
+   "duration_s": 223
+  },
+  {
+   "n": 33,
+   "id": "6ddusoJf5Ai8VOqx05uQwV",
+   "title": "Confusion - Original",
+   "artists": [
+    "Popof"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "10B",
+   "energy": 0.78,
+   "instrumental": 0.92,
+   "duration_s": 440
+  },
+  {
+   "n": 34,
+   "id": "3v9O4gw9LXno44TIRFpnN1",
+   "title": "I Would - Marcus Meinhardt Remix",
+   "artists": [
+    "Dirty Doering"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "10B",
+   "energy": 0.63,
+   "instrumental": 0.88,
+   "duration_s": 462
+  },
+  {
+   "n": 35,
+   "id": "4pruuUCTcYxUYXCw4i8o27",
+   "title": "Dos Equis - Original Mix",
+   "artists": [
+    "Archie Hamilton"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "10B",
+   "energy": 0.64,
+   "instrumental": 0.91,
+   "duration_s": 462
+  },
+  {
+   "n": 36,
+   "id": "0GqjcVzWYyhrFSqcmdQqCS",
+   "title": "Babylon",
+   "artists": [
+    "Martin Eyerer",
+    "Oliver Klein"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "3A",
+   "energy": 0.68,
+   "instrumental": 0.76,
+   "duration_s": 489
+  },
+  {
+   "n": 37,
+   "id": "2vuPLPoBDR7T9WAnz4VQFw",
+   "title": "Heiligendamm",
+   "artists": [
+    "Kollektiv Turmstrasse"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 127,
+   "camelot": "10B",
+   "energy": 0.47,
+   "instrumental": 0.9,
+   "duration_s": 515
+  },
+  {
+   "n": 38,
+   "id": "0rDFOvlRhxRWFvTVLv5lRs",
+   "title": "The Darkest",
+   "artists": [
+    "Arapu"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 127,
+   "camelot": "3A",
+   "energy": 0.55,
+   "instrumental": 0.9,
+   "duration_s": 498
+  },
+  {
+   "n": 39,
+   "id": "3IfAVG5QEFJAiCKAx38juJ",
+   "title": "Humans",
+   "artists": [
+    "Corner",
+    "Killohertz"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 128,
+   "camelot": "9A",
+   "energy": 0.64,
+   "instrumental": 0.91,
+   "duration_s": 367
+  },
+  {
+   "n": 40,
+   "id": "7C0Q3Z8iImTFDClAMsZBFS",
+   "title": "Caso Serio",
+   "artists": [
+    "Kosaa",
+    "Qwenty"
+   ],
+   "genre": "Deep House",
+   "bpm": 128,
+   "camelot": "10A",
+   "energy": 0.69,
+   "instrumental": 0.67,
+   "duration_s": 221
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

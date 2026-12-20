@@ -1,0 +1,659 @@
+{
+ "date": "2026-12-20",
+ "weekday": 6,
+ "weekday_name": "Domingo",
+ "title": "Domingo · side project 🛠️",
+ "description": "Ambient, electronica e downtempo pro projeto pessoal.",
+ "genres": [
+  "Downtempo",
+  "Ambient"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 235,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "12WC6MUmETeDLzoQoVaCp5",
+   "title": "Blush",
+   "artists": [
+    "Wilson Tanner"
+   ],
+   "genre": "Ambient",
+   "bpm": 68,
+   "camelot": "11A",
+   "energy": 0.1,
+   "instrumental": 0.56,
+   "duration_s": 230
+  },
+  {
+   "n": 2,
+   "id": "4BvbdE4bpuQtt9M5EqW8je",
+   "title": "Phosphorescence",
+   "artists": [
+    "Neighborhood Libraries"
+   ],
+   "genre": "Ambient",
+   "bpm": 70,
+   "camelot": "7B",
+   "energy": 0.14,
+   "instrumental": 0.91,
+   "duration_s": 235
+  },
+  {
+   "n": 3,
+   "id": "2iX8JeAwhdElCOOXOBkmST",
+   "title": "Emergence",
+   "artists": [
+    "Oowets"
+   ],
+   "genre": "Ambient",
+   "bpm": 76,
+   "camelot": "11B",
+   "energy": 0.04,
+   "instrumental": 0.72,
+   "duration_s": 165
+  },
+  {
+   "n": 4,
+   "id": "26iHdLEmhqo2ZyW3CyCzWC",
+   "title": "Shimmering Lake",
+   "artists": [
+    "Koji Ishikura"
+   ],
+   "genre": "Ambient",
+   "bpm": 80,
+   "camelot": "10B",
+   "energy": 0.13,
+   "instrumental": 0.8,
+   "duration_s": 181
+  },
+  {
+   "n": 5,
+   "id": "2ylb7ruks50yKP8JXHPBQQ",
+   "title": "Swoon",
+   "artists": [
+    "Handbook"
+   ],
+   "genre": "Downtempo",
+   "bpm": 86,
+   "camelot": "6B",
+   "energy": 0.3,
+   "instrumental": 0.63,
+   "duration_s": 157
+  },
+  {
+   "n": 6,
+   "id": "1VQnRQwgoO2HldXOAsIf2v",
+   "title": "Rest In Space",
+   "artists": [
+    "islandman"
+   ],
+   "genre": "Downtempo",
+   "bpm": 90,
+   "camelot": "10B",
+   "energy": 0.32,
+   "instrumental": 0.8,
+   "duration_s": 306
+  },
+  {
+   "n": 7,
+   "id": "3ifiEHoc1sXSOdmxDhRFv4",
+   "title": "Ojos",
+   "artists": [
+    "Jati Div"
+   ],
+   "genre": "Downtempo",
+   "bpm": 90,
+   "camelot": "4B",
+   "energy": 0.41,
+   "instrumental": 0.73,
+   "duration_s": 453
+  },
+  {
+   "n": 8,
+   "id": "56PXbgeiXpmQDUfCfVRqGn",
+   "title": "Storytelling Frequencies",
+   "artists": [
+    "Seamoon"
+   ],
+   "genre": "Downtempo",
+   "bpm": 90,
+   "camelot": "4A",
+   "energy": 0.46,
+   "instrumental": 0.75,
+   "duration_s": 451
+  },
+  {
+   "n": 9,
+   "id": "2uib3gLDf0CKp78fCV0KWX",
+   "title": "Folha de Jurema - Xique-Xique's Dragonfruit Mix",
+   "artists": [
+    "Nicola Cruz",
+    "Salvador Araguaya",
+    "Spaniol",
+    "Artéria FM",
+    "Xique-Xique"
+   ],
+   "genre": "Downtempo",
+   "bpm": 90,
+   "camelot": "8A",
+   "energy": 0.48,
+   "instrumental": 0.68,
+   "duration_s": 509
+  },
+  {
+   "n": 10,
+   "id": "6DRJodBYtXRhomceUa2N4O",
+   "title": "Micro e Macro",
+   "artists": [
+    "Y E L A G U A"
+   ],
+   "genre": "Downtempo",
+   "bpm": 90,
+   "camelot": "11A",
+   "energy": 0.56,
+   "instrumental": 0.71,
+   "duration_s": 322
+  },
+  {
+   "n": 11,
+   "id": "2wU2HHY32z8nRWn6bT3ru1",
+   "title": "Sombra Selvatica",
+   "artists": [
+    "Da Iguana"
+   ],
+   "genre": "Downtempo",
+   "bpm": 92,
+   "camelot": "2B",
+   "energy": 0.57,
+   "instrumental": 0.77,
+   "duration_s": 297
+  },
+  {
+   "n": 12,
+   "id": "1g2rIcAx99AWrgxx1j5XPF",
+   "title": "371",
+   "artists": [
+    "Thor Rixon"
+   ],
+   "genre": "Downtempo",
+   "bpm": 93,
+   "camelot": "7A",
+   "energy": 0.27,
+   "instrumental": 0.91,
+   "duration_s": 332
+  },
+  {
+   "n": 13,
+   "id": "5znMgWIjislVx556FFWE0P",
+   "title": "Upaljač - Betelgeize Remix",
+   "artists": [
+    "Ankobo + Kaboo",
+    "Betelgeize"
+   ],
+   "genre": "Downtempo",
+   "bpm": 93,
+   "camelot": "10A",
+   "energy": 0.6,
+   "instrumental": 0.82,
+   "duration_s": 409
+  },
+  {
+   "n": 14,
+   "id": "6YShNhG2emvYQeh5nSMpiX",
+   "title": "Banda",
+   "artists": [
+    "Populous",
+    "Barda"
+   ],
+   "genre": "Downtempo",
+   "bpm": 94,
+   "camelot": "3A",
+   "energy": 0.47,
+   "instrumental": 0.91,
+   "duration_s": 198
+  },
+  {
+   "n": 15,
+   "id": "319Pecdcd4T278a4p1pRJK",
+   "title": "Ikyadarh",
+   "artists": [
+    "Satori"
+   ],
+   "genre": "Downtempo",
+   "bpm": 94,
+   "camelot": "7A",
+   "energy": 0.56,
+   "instrumental": 0.53,
+   "duration_s": 391
+  },
+  {
+   "n": 16,
+   "id": "64EfSAF5nxhIfUw1GbPPCC",
+   "title": "Les Nuits",
+   "artists": [
+    "Nightmares On Wax"
+   ],
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "4B",
+   "energy": 0.35,
+   "instrumental": 0.89,
+   "duration_s": 381
+  },
+  {
+   "n": 17,
+   "id": "3x1zjHKZ739qx3JBYJ6ppc",
+   "title": "Come Back for More - Apaj Remix",
+   "artists": [
+    "IV-IN",
+    "apaj"
+   ],
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "4A",
+   "energy": 0.49,
+   "instrumental": 0.9,
+   "duration_s": 456
+  },
+  {
+   "n": 18,
+   "id": "0JlTRAXzbgMmSLuOBy0C6j",
+   "title": "Cairo Dreaming - Theo Gramal Remix",
+   "artists": [
+    "SHASHA",
+    "Theo Gramal"
+   ],
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "10B",
+   "energy": 0.5,
+   "instrumental": 0.82,
+   "duration_s": 384
+  },
+  {
+   "n": 19,
+   "id": "7vVjs3N36G4OfMRdeNYnhR",
+   "title": "Luv Machine",
+   "artists": [
+    "Zoe Reijue"
+   ],
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "11A",
+   "energy": 0.56,
+   "instrumental": 0.89,
+   "duration_s": 372
+  },
+  {
+   "n": 20,
+   "id": "4aJnMRNeuDZSQN7FaSNGtM",
+   "title": "How Did I Get Here",
+   "artists": [
+    "ODESZA"
+   ],
+   "genre": "Downtempo",
+   "bpm": 96,
+   "camelot": "5A",
+   "energy": 0.58,
+   "instrumental": 0.72,
+   "duration_s": 131
+  },
+  {
+   "n": 21,
+   "id": "4hx8evnyIHFOFUWj4J0tp3",
+   "title": "Sea Surfaces",
+   "artists": [
+    "Martin Nonstatic"
+   ],
+   "genre": "Ambient",
+   "bpm": 98,
+   "camelot": "7A",
+   "energy": 0.39,
+   "instrumental": 0.94,
+   "duration_s": 402
+  },
+  {
+   "n": 22,
+   "id": "1DZ5alireHmDdsOYnwgrlG",
+   "title": "Niv",
+   "artists": [
+    "Geju"
+   ],
+   "genre": "Downtempo",
+   "bpm": 98,
+   "camelot": "8B",
+   "energy": 0.43,
+   "instrumental": 0.85,
+   "duration_s": 409
+  },
+  {
+   "n": 23,
+   "id": "21bJw0TvqosdshB9CwFcHp",
+   "title": "Voyage",
+   "artists": [
+    "Kalaman"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "8B",
+   "energy": 0.14,
+   "instrumental": 0.84,
+   "duration_s": 514
+  },
+  {
+   "n": 24,
+   "id": "1kPYuXNQ3m6kkERNdYvytO",
+   "title": "Sub & Conscience",
+   "artists": [
+    "luçïd (Paris)"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "8A",
+   "energy": 0.21,
+   "instrumental": 0.92,
+   "duration_s": 413
+  },
+  {
+   "n": 25,
+   "id": "4JhPFBnOcDSr2Muv2nFwNn",
+   "title": "The Helping Hand",
+   "artists": [
+    "Sadhu Sensi",
+    "Geplantes Nichtstun"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "6A",
+   "energy": 0.42,
+   "instrumental": 0.49,
+   "duration_s": 368
+  },
+  {
+   "n": 26,
+   "id": "6DBUE2R3M8y0ClPFb0IzLj",
+   "title": "Die Goldamsel",
+   "artists": [
+    "PHUEXE"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "10A",
+   "energy": 0.42,
+   "instrumental": 0.88,
+   "duration_s": 375
+  },
+  {
+   "n": 27,
+   "id": "43Mgum9KYTzd7JMW4HNlfR",
+   "title": "Tarlabasi",
+   "artists": [
+    "Oceanvs Orientalis"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "9B",
+   "energy": 0.45,
+   "instrumental": 0.94,
+   "duration_s": 542
+  },
+  {
+   "n": 28,
+   "id": "2qpHNRwBzStBLmwAXlDsMR",
+   "title": "Ikaro",
+   "artists": [
+    "PAAX (Tulum)"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "7A",
+   "energy": 0.53,
+   "instrumental": 0.79,
+   "duration_s": 202
+  },
+  {
+   "n": 29,
+   "id": "0HzJ4NeVzwWM4xGP3pZeDG",
+   "title": "Obscuria",
+   "artists": [
+    "Bassara"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "9A",
+   "energy": 0.56,
+   "instrumental": 0.89,
+   "duration_s": 514
+  },
+  {
+   "n": 30,
+   "id": "7BM6DcS66FsWisqvfXpJvB",
+   "title": "Hypnos",
+   "artists": [
+    "Acado"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "8A",
+   "energy": 0.62,
+   "instrumental": 0.69,
+   "duration_s": 359
+  },
+  {
+   "n": 31,
+   "id": "57t9GANYOweJISqL9FY7RV",
+   "title": "Aliens",
+   "artists": [
+    "Oceanvs Orientalis"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "9A",
+   "energy": 0.63,
+   "instrumental": 0.74,
+   "duration_s": 338
+  },
+  {
+   "n": 32,
+   "id": "5wkmx9Wr3jN4fMq7DUF5lA",
+   "title": "Hasme",
+   "artists": [
+    "Needze"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "3A",
+   "energy": 0.66,
+   "instrumental": 0.87,
+   "duration_s": 425
+  },
+  {
+   "n": 33,
+   "id": "7bbrCK2N6BrH4KOpF9lvzG",
+   "title": "Kalimera",
+   "artists": [
+    "Rodrigo Gallardo",
+    "Cafe De Anatolia"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "2B",
+   "energy": 0.38,
+   "instrumental": 0.87,
+   "duration_s": 394
+  },
+  {
+   "n": 34,
+   "id": "6KGQ0X9xWbkxtB2R1xNu1v",
+   "title": "Sirio",
+   "artists": [
+    "Lemurian",
+    "Janax Pacha"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "6B",
+   "energy": 0.49,
+   "instrumental": 0.87,
+   "duration_s": 376
+  },
+  {
+   "n": 35,
+   "id": "1RGmlw2QhXsc1Gf0Gb2Utt",
+   "title": "French 75",
+   "artists": [
+    "thea & schtu"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "1A",
+   "energy": 0.55,
+   "instrumental": 0.84,
+   "duration_s": 410
+  },
+  {
+   "n": 36,
+   "id": "4e9UIKY0dESrEdVGlxeVRW",
+   "title": "As Time Goes By",
+   "artists": [
+    "Zuma Dionys"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "10B",
+   "energy": 0.6,
+   "instrumental": 0.81,
+   "duration_s": 469
+  },
+  {
+   "n": 37,
+   "id": "0HM3s6hPsre655uuC8Vs8a",
+   "title": "Genesi",
+   "artists": [
+    "Soulstance",
+    "Lo Greco Bros"
+   ],
+   "genre": "Downtempo",
+   "bpm": 103,
+   "camelot": "3A",
+   "energy": 0.51,
+   "instrumental": 0.91,
+   "duration_s": 204
+  },
+  {
+   "n": 38,
+   "id": "4FEcEOyyGbPR1cnYMBTRfO",
+   "title": "Our Distance",
+   "artists": [
+    "Helios"
+   ],
+   "genre": "Ambient",
+   "bpm": 120,
+   "camelot": "8B",
+   "energy": 0.03,
+   "instrumental": 0.81,
+   "duration_s": 324
+  },
+  {
+   "n": 39,
+   "id": "0YuXLaFcDAbqHwEZNvqfVP",
+   "title": "Riverline",
+   "artists": [
+    "Tor"
+   ],
+   "genre": "Downtempo",
+   "bpm": 120,
+   "camelot": "5A",
+   "energy": 0.66,
+   "instrumental": 0.86,
+   "duration_s": 282
+  },
+  {
+   "n": 40,
+   "id": "4QHKR48C18rwlpSYW6rH7p",
+   "title": "Mi Mujer",
+   "artists": [
+    "Nicolas Jaar"
+   ],
+   "genre": "Downtempo",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.64,
+   "instrumental": 0.85,
+   "duration_s": 411
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

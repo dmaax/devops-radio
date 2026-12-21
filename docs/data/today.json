@@ -1,589 +1,604 @@
 {
- "date": "2026-12-20",
- "weekday": 6,
- "weekday_name": "Domingo",
- "title": "Domingo · side project 🛠️",
- "description": "Ambient, electronica e downtempo pro projeto pessoal.",
+ "date": "2026-12-21",
+ "weekday": 0,
+ "weekday_name": "Segunda",
+ "title": "Segunda · aquecendo a sprint ☕",
+ "description": "Organic house e downtempo pra abrir a semana sem susto.",
  "genres": [
-  "Downtempo",
-  "Ambient"
+  "Organic House"
  ],
  "playlist_name": "DevOps Radio",
  "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
  "repo_url": "github.com/dmaax/devops-radio",
- "duration_min": 235,
+ "duration_min": 275,
  "tracks": [
   {
    "n": 1,
-   "id": "12WC6MUmETeDLzoQoVaCp5",
-   "title": "Blush",
+   "id": "1J0RxzMwXhItGdTnb9fnmp",
+   "title": "shifted dreams",
    "artists": [
-    "Wilson Tanner"
+    "bonifas"
    ],
-   "genre": "Ambient",
-   "bpm": 68,
-   "camelot": "11A",
-   "energy": 0.1,
-   "instrumental": 0.56,
-   "duration_s": 230
+   "genre": "Organic House",
+   "bpm": 100,
+   "camelot": "8A",
+   "energy": 0.3,
+   "instrumental": 0.91,
+   "duration_s": 336
   },
   {
    "n": 2,
-   "id": "4BvbdE4bpuQtt9M5EqW8je",
-   "title": "Phosphorescence",
+   "id": "3B62DUR5leOfv6vhoQPqpD",
+   "title": "skyfall",
    "artists": [
-    "Neighborhood Libraries"
+    "bonifas"
    ],
-   "genre": "Ambient",
-   "bpm": 70,
-   "camelot": "7B",
-   "energy": 0.14,
-   "instrumental": 0.91,
-   "duration_s": 235
+   "genre": "Organic House",
+   "bpm": 100,
+   "camelot": "10B",
+   "energy": 0.4,
+   "instrumental": 0.88,
+   "duration_s": 310
   },
   {
    "n": 3,
-   "id": "2iX8JeAwhdElCOOXOBkmST",
-   "title": "Emergence",
+   "id": "2kQmAiPgeF0Nhlzt0U0MNU",
+   "title": "Shanti - Goldcap Remix",
    "artists": [
-    "Oowets"
+    "Rapossa",
+    "Goldcap"
    ],
-   "genre": "Ambient",
-   "bpm": 76,
-   "camelot": "11B",
-   "energy": 0.04,
-   "instrumental": 0.72,
-   "duration_s": 165
+   "genre": "Organic House",
+   "bpm": 103,
+   "camelot": "12B",
+   "energy": 0.55,
+   "instrumental": 0.85,
+   "duration_s": 473
   },
   {
    "n": 4,
-   "id": "26iHdLEmhqo2ZyW3CyCzWC",
-   "title": "Shimmering Lake",
+   "id": "6L7saXdoVPbZZeQsYbD0tV",
+   "title": "Den Grønne Katten",
    "artists": [
-    "Koji Ishikura"
+    "Landhouse",
+    "Raddantze"
    ],
-   "genre": "Ambient",
-   "bpm": 80,
-   "camelot": "10B",
-   "energy": 0.13,
-   "instrumental": 0.8,
-   "duration_s": 181
+   "genre": "Organic House",
+   "bpm": 104,
+   "camelot": "10A",
+   "energy": 0.38,
+   "instrumental": 0.88,
+   "duration_s": 414
   },
   {
    "n": 5,
-   "id": "2ylb7ruks50yKP8JXHPBQQ",
-   "title": "Swoon",
+   "id": "4MwxmSeeWfolWVnqSTTAUg",
+   "title": "Four White Feathers",
    "artists": [
-    "Handbook"
+    "Zazou",
+    "Landhouse"
    ],
-   "genre": "Downtempo",
-   "bpm": 86,
-   "camelot": "6B",
-   "energy": 0.3,
-   "instrumental": 0.63,
-   "duration_s": 157
+   "genre": "Organic House",
+   "bpm": 104,
+   "camelot": "3A",
+   "energy": 0.56,
+   "instrumental": 0.74,
+   "duration_s": 374
   },
   {
    "n": 6,
-   "id": "1VQnRQwgoO2HldXOAsIf2v",
-   "title": "Rest In Space",
+   "id": "2cBqpNwKZj8cgt3x79AHbZ",
+   "title": "Beware Of The Gods",
    "artists": [
-    "islandman"
+    "Ben & Vincent"
    ],
-   "genre": "Downtempo",
-   "bpm": 90,
-   "camelot": "10B",
-   "energy": 0.32,
-   "instrumental": 0.8,
-   "duration_s": 306
-  },
-  {
-   "n": 7,
-   "id": "3ifiEHoc1sXSOdmxDhRFv4",
-   "title": "Ojos",
-   "artists": [
-    "Jati Div"
-   ],
-   "genre": "Downtempo",
-   "bpm": 90,
-   "camelot": "4B",
-   "energy": 0.41,
-   "instrumental": 0.73,
-   "duration_s": 453
-  },
-  {
-   "n": 8,
-   "id": "56PXbgeiXpmQDUfCfVRqGn",
-   "title": "Storytelling Frequencies",
-   "artists": [
-    "Seamoon"
-   ],
-   "genre": "Downtempo",
-   "bpm": 90,
-   "camelot": "4A",
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "9A",
    "energy": 0.46,
-   "instrumental": 0.75,
-   "duration_s": 451
-  },
-  {
-   "n": 9,
-   "id": "2uib3gLDf0CKp78fCV0KWX",
-   "title": "Folha de Jurema - Xique-Xique's Dragonfruit Mix",
-   "artists": [
-    "Nicola Cruz",
-    "Salvador Araguaya",
-    "Spaniol",
-    "Artéria FM",
-    "Xique-Xique"
-   ],
-   "genre": "Downtempo",
-   "bpm": 90,
-   "camelot": "8A",
-   "energy": 0.48,
-   "instrumental": 0.68,
-   "duration_s": 509
-  },
-  {
-   "n": 10,
-   "id": "6DRJodBYtXRhomceUa2N4O",
-   "title": "Micro e Macro",
-   "artists": [
-    "Y E L A G U A"
-   ],
-   "genre": "Downtempo",
-   "bpm": 90,
-   "camelot": "11A",
-   "energy": 0.56,
-   "instrumental": 0.71,
-   "duration_s": 322
-  },
-  {
-   "n": 11,
-   "id": "2wU2HHY32z8nRWn6bT3ru1",
-   "title": "Sombra Selvatica",
-   "artists": [
-    "Da Iguana"
-   ],
-   "genre": "Downtempo",
-   "bpm": 92,
-   "camelot": "2B",
-   "energy": 0.57,
-   "instrumental": 0.77,
-   "duration_s": 297
-  },
-  {
-   "n": 12,
-   "id": "1g2rIcAx99AWrgxx1j5XPF",
-   "title": "371",
-   "artists": [
-    "Thor Rixon"
-   ],
-   "genre": "Downtempo",
-   "bpm": 93,
-   "camelot": "7A",
-   "energy": 0.27,
-   "instrumental": 0.91,
-   "duration_s": 332
-  },
-  {
-   "n": 13,
-   "id": "5znMgWIjislVx556FFWE0P",
-   "title": "Upaljač - Betelgeize Remix",
-   "artists": [
-    "Ankobo + Kaboo",
-    "Betelgeize"
-   ],
-   "genre": "Downtempo",
-   "bpm": 93,
-   "camelot": "10A",
-   "energy": 0.6,
-   "instrumental": 0.82,
-   "duration_s": 409
-  },
-  {
-   "n": 14,
-   "id": "6YShNhG2emvYQeh5nSMpiX",
-   "title": "Banda",
-   "artists": [
-    "Populous",
-    "Barda"
-   ],
-   "genre": "Downtempo",
-   "bpm": 94,
-   "camelot": "3A",
-   "energy": 0.47,
-   "instrumental": 0.91,
-   "duration_s": 198
-  },
-  {
-   "n": 15,
-   "id": "319Pecdcd4T278a4p1pRJK",
-   "title": "Ikyadarh",
-   "artists": [
-    "Satori"
-   ],
-   "genre": "Downtempo",
-   "bpm": 94,
-   "camelot": "7A",
-   "energy": 0.56,
-   "instrumental": 0.53,
-   "duration_s": 391
-  },
-  {
-   "n": 16,
-   "id": "64EfSAF5nxhIfUw1GbPPCC",
-   "title": "Les Nuits",
-   "artists": [
-    "Nightmares On Wax"
-   ],
-   "genre": "Downtempo",
-   "bpm": 95,
-   "camelot": "4B",
-   "energy": 0.35,
-   "instrumental": 0.89,
-   "duration_s": 381
-  },
-  {
-   "n": 17,
-   "id": "3x1zjHKZ739qx3JBYJ6ppc",
-   "title": "Come Back for More - Apaj Remix",
-   "artists": [
-    "IV-IN",
-    "apaj"
-   ],
-   "genre": "Downtempo",
-   "bpm": 95,
-   "camelot": "4A",
-   "energy": 0.49,
-   "instrumental": 0.9,
-   "duration_s": 456
-  },
-  {
-   "n": 18,
-   "id": "0JlTRAXzbgMmSLuOBy0C6j",
-   "title": "Cairo Dreaming - Theo Gramal Remix",
-   "artists": [
-    "SHASHA",
-    "Theo Gramal"
-   ],
-   "genre": "Downtempo",
-   "bpm": 95,
-   "camelot": "10B",
-   "energy": 0.5,
-   "instrumental": 0.82,
-   "duration_s": 384
-  },
-  {
-   "n": 19,
-   "id": "7vVjs3N36G4OfMRdeNYnhR",
-   "title": "Luv Machine",
-   "artists": [
-    "Zoe Reijue"
-   ],
-   "genre": "Downtempo",
-   "bpm": 95,
-   "camelot": "11A",
-   "energy": 0.56,
-   "instrumental": 0.89,
-   "duration_s": 372
-  },
-  {
-   "n": 20,
-   "id": "4aJnMRNeuDZSQN7FaSNGtM",
-   "title": "How Did I Get Here",
-   "artists": [
-    "ODESZA"
-   ],
-   "genre": "Downtempo",
-   "bpm": 96,
-   "camelot": "5A",
-   "energy": 0.58,
-   "instrumental": 0.72,
-   "duration_s": 131
-  },
-  {
-   "n": 21,
-   "id": "4hx8evnyIHFOFUWj4J0tp3",
-   "title": "Sea Surfaces",
-   "artists": [
-    "Martin Nonstatic"
-   ],
-   "genre": "Ambient",
-   "bpm": 98,
-   "camelot": "7A",
-   "energy": 0.39,
-   "instrumental": 0.94,
-   "duration_s": 402
-  },
-  {
-   "n": 22,
-   "id": "1DZ5alireHmDdsOYnwgrlG",
-   "title": "Niv",
-   "artists": [
-    "Geju"
-   ],
-   "genre": "Downtempo",
-   "bpm": 98,
-   "camelot": "8B",
-   "energy": 0.43,
-   "instrumental": 0.85,
-   "duration_s": 409
-  },
-  {
-   "n": 23,
-   "id": "21bJw0TvqosdshB9CwFcHp",
-   "title": "Voyage",
-   "artists": [
-    "Kalaman"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "8B",
-   "energy": 0.14,
-   "instrumental": 0.84,
-   "duration_s": 514
-  },
-  {
-   "n": 24,
-   "id": "1kPYuXNQ3m6kkERNdYvytO",
-   "title": "Sub & Conscience",
-   "artists": [
-    "luçïd (Paris)"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "8A",
-   "energy": 0.21,
-   "instrumental": 0.92,
-   "duration_s": 413
-  },
-  {
-   "n": 25,
-   "id": "4JhPFBnOcDSr2Muv2nFwNn",
-   "title": "The Helping Hand",
-   "artists": [
-    "Sadhu Sensi",
-    "Geplantes Nichtstun"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "6A",
-   "energy": 0.42,
-   "instrumental": 0.49,
-   "duration_s": 368
-  },
-  {
-   "n": 26,
-   "id": "6DBUE2R3M8y0ClPFb0IzLj",
-   "title": "Die Goldamsel",
-   "artists": [
-    "PHUEXE"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "10A",
-   "energy": 0.42,
    "instrumental": 0.88,
-   "duration_s": 375
-  },
-  {
-   "n": 27,
-   "id": "43Mgum9KYTzd7JMW4HNlfR",
-   "title": "Tarlabasi",
-   "artists": [
-    "Oceanvs Orientalis"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "9B",
-   "energy": 0.45,
-   "instrumental": 0.94,
-   "duration_s": 542
-  },
-  {
-   "n": 28,
-   "id": "2qpHNRwBzStBLmwAXlDsMR",
-   "title": "Ikaro",
-   "artists": [
-    "PAAX (Tulum)"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "7A",
-   "energy": 0.53,
-   "instrumental": 0.79,
-   "duration_s": 202
-  },
-  {
-   "n": 29,
-   "id": "0HzJ4NeVzwWM4xGP3pZeDG",
-   "title": "Obscuria",
-   "artists": [
-    "Bassara"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "9A",
-   "energy": 0.56,
-   "instrumental": 0.89,
-   "duration_s": 514
-  },
-  {
-   "n": 30,
-   "id": "7BM6DcS66FsWisqvfXpJvB",
-   "title": "Hypnos",
-   "artists": [
-    "Acado"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "8A",
-   "energy": 0.62,
-   "instrumental": 0.69,
-   "duration_s": 359
-  },
-  {
-   "n": 31,
-   "id": "57t9GANYOweJISqL9FY7RV",
-   "title": "Aliens",
-   "artists": [
-    "Oceanvs Orientalis"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "9A",
-   "energy": 0.63,
-   "instrumental": 0.74,
-   "duration_s": 338
-  },
-  {
-   "n": 32,
-   "id": "5wkmx9Wr3jN4fMq7DUF5lA",
-   "title": "Hasme",
-   "artists": [
-    "Needze"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "3A",
-   "energy": 0.66,
-   "instrumental": 0.87,
-   "duration_s": 425
-  },
-  {
-   "n": 33,
-   "id": "7bbrCK2N6BrH4KOpF9lvzG",
-   "title": "Kalimera",
-   "artists": [
-    "Rodrigo Gallardo",
-    "Cafe De Anatolia"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "2B",
-   "energy": 0.38,
-   "instrumental": 0.87,
-   "duration_s": 394
-  },
-  {
-   "n": 34,
-   "id": "6KGQ0X9xWbkxtB2R1xNu1v",
-   "title": "Sirio",
-   "artists": [
-    "Lemurian",
-    "Janax Pacha"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "6B",
-   "energy": 0.49,
-   "instrumental": 0.87,
-   "duration_s": 376
-  },
-  {
-   "n": 35,
-   "id": "1RGmlw2QhXsc1Gf0Gb2Utt",
-   "title": "French 75",
-   "artists": [
-    "thea & schtu"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "1A",
-   "energy": 0.55,
-   "instrumental": 0.84,
-   "duration_s": 410
-  },
-  {
-   "n": 36,
-   "id": "4e9UIKY0dESrEdVGlxeVRW",
-   "title": "As Time Goes By",
-   "artists": [
-    "Zuma Dionys"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "10B",
-   "energy": 0.6,
-   "instrumental": 0.81,
-   "duration_s": 469
-  },
-  {
-   "n": 37,
-   "id": "0HM3s6hPsre655uuC8Vs8a",
-   "title": "Genesi",
-   "artists": [
-    "Soulstance",
-    "Lo Greco Bros"
-   ],
-   "genre": "Downtempo",
-   "bpm": 103,
-   "camelot": "3A",
-   "energy": 0.51,
-   "instrumental": 0.91,
-   "duration_s": 204
-  },
-  {
-   "n": 38,
-   "id": "4FEcEOyyGbPR1cnYMBTRfO",
-   "title": "Our Distance",
-   "artists": [
-    "Helios"
-   ],
-   "genre": "Ambient",
-   "bpm": 120,
-   "camelot": "8B",
-   "energy": 0.03,
-   "instrumental": 0.81,
    "duration_s": 324
   },
   {
-   "n": 39,
-   "id": "0YuXLaFcDAbqHwEZNvqfVP",
-   "title": "Riverline",
+   "n": 7,
+   "id": "6nVYZbSq7rvYi65Hd8y0OZ",
+   "title": "Tristesse - Lukas Endhardt Remix",
    "artists": [
-    "Tor"
+    "Geplantes Nichtstun",
+    "Lukas Endhardt"
    ],
-   "genre": "Downtempo",
-   "bpm": 120,
-   "camelot": "5A",
-   "energy": 0.66,
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "9A",
+   "energy": 0.55,
+   "instrumental": 0.87,
+   "duration_s": 423
+  },
+  {
+   "n": 8,
+   "id": "45cdJU5CR7alG3IX7g13DJ",
+   "title": "Hope",
+   "artists": [
+    "Viken Arman"
+   ],
+   "genre": "Organic House",
+   "bpm": 105,
+   "camelot": "9B",
+   "energy": 0.56,
+   "instrumental": 0.82,
+   "duration_s": 607
+  },
+  {
+   "n": 9,
+   "id": "643JWq6RhA6ZRYELfqlP9R",
+   "title": "Clouds Arise - Original Mix",
+   "artists": [
+    "Ouhana"
+   ],
+   "genre": "Organic House",
+   "bpm": 106,
+   "camelot": "9A",
+   "energy": 0.37,
+   "instrumental": 0.74,
+   "duration_s": 333
+  },
+  {
+   "n": 10,
+   "id": "55puWU59WwyYBEs2q1OAHC",
+   "title": "Burning Sun - Just Emma's Just Take Me Back Mix",
+   "artists": [
+    "Monolink",
+    "Just Emma"
+   ],
+   "genre": "Organic House",
+   "bpm": 107,
+   "camelot": "8A",
+   "energy": 0.29,
+   "instrumental": 0.65,
+   "duration_s": 630
+  },
+  {
+   "n": 11,
+   "id": "1meQbXZnwmETZzwgHMj7dt",
+   "title": "Sabah",
+   "artists": [
+    "Shunus"
+   ],
+   "genre": "Organic House",
+   "bpm": 108,
+   "camelot": "10A",
+   "energy": 0.41,
+   "instrumental": 0.89,
+   "duration_s": 380
+  },
+  {
+   "n": 12,
+   "id": "1Ouj80E3mIXHYMNeAmFqsU",
+   "title": "Fire Dancer",
+   "artists": [
+    "Bob Zopp",
+    "Cafe De Anatolia",
+    "Cafe De Anatolia LOUNGE"
+   ],
+   "genre": "Organic House",
+   "bpm": 108,
+   "camelot": "3A",
+   "energy": 0.56,
    "instrumental": 0.86,
-   "duration_s": 282
+   "duration_s": 267
+  },
+  {
+   "n": 13,
+   "id": "0lqne2j3fFnJA9ECLTjMKO",
+   "title": "Falafel - Goldcap's Extra Tahini Remix",
+   "artists": [
+    "ITAI",
+    "Goldcap"
+   ],
+   "genre": "Organic House",
+   "bpm": 109,
+   "camelot": "9B",
+   "energy": 0.48,
+   "instrumental": 0.86,
+   "duration_s": 408
+  },
+  {
+   "n": 14,
+   "id": "4RYdVF1WzWAWT7mzk6MoBm",
+   "title": "Full Moon - Original Mix",
+   "artists": [
+    "Balint Boldizsar"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "9B",
+   "energy": 0.65,
+   "instrumental": 0.86,
+   "duration_s": 340
+  },
+  {
+   "n": 15,
+   "id": "3BbPqR5809voikEpy7gQQW",
+   "title": "White Rabbit (feat. Anita Alvarez de Toledo) [Mixed]",
+   "artists": [
+    "Mercurio",
+    "Anita Alvarez De Toledo"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "10A",
+   "energy": 0.65,
+   "instrumental": 0.42,
+   "duration_s": 593
+  },
+  {
+   "n": 16,
+   "id": "6bbuOGT3Fn4ypqem4XO5CU",
+   "title": "Byzantine Call - Slow Nomaden Remix",
+   "artists": [
+    "Dio S",
+    "Slow Nomaden"
+   ],
+   "genre": "Organic House",
+   "bpm": 110,
+   "camelot": "10B",
+   "energy": 0.65,
+   "instrumental": 0.84,
+   "duration_s": 351
+  },
+  {
+   "n": 17,
+   "id": "0oGcANtGDf36c563vThRJS",
+   "title": "Caravan - Hrag Mikkel Remix",
+   "artists": [
+    "Rapossa",
+    "Hrag Mikkel"
+   ],
+   "genre": "Organic House",
+   "bpm": 112,
+   "camelot": "3A",
+   "energy": 0.55,
+   "instrumental": 0.78,
+   "duration_s": 424
+  },
+  {
+   "n": 18,
+   "id": "3YhXAZeNQI1igWYIoM080I",
+   "title": "Acid Travel",
+   "artists": [
+    "Holed Coin"
+   ],
+   "genre": "Organic House",
+   "bpm": 112,
+   "camelot": "9A",
+   "energy": 0.63,
+   "instrumental": 0.87,
+   "duration_s": 417
+  },
+  {
+   "n": 19,
+   "id": "4Kc866imzqs0vRKC7gmwGQ",
+   "title": "Canvas - Just Emma & Urem Remix",
+   "artists": [
+    "Atric",
+    "Frida Darko",
+    "KataHaifisch",
+    "Just Emma",
+    "Urem"
+   ],
+   "genre": "Organic House",
+   "bpm": 114,
+   "camelot": "8A",
+   "energy": 0.42,
+   "instrumental": 0.57,
+   "duration_s": 411
+  },
+  {
+   "n": 20,
+   "id": "4e5JW1d3P6XIcgx3BF6ron",
+   "title": "The Third in Line",
+   "artists": [
+    "Dandara"
+   ],
+   "genre": "Organic House",
+   "bpm": 114,
+   "camelot": "3A",
+   "energy": 0.43,
+   "instrumental": 0.93,
+   "duration_s": 377
+  },
+  {
+   "n": 21,
+   "id": "1QrxggFof36TcpeREbDAXI",
+   "title": "Stone Flower - Original",
+   "artists": [
+    "Namito"
+   ],
+   "genre": "Organic House",
+   "bpm": 114,
+   "camelot": "9B",
+   "energy": 0.62,
+   "instrumental": 0.61,
+   "duration_s": 469
+  },
+  {
+   "n": 22,
+   "id": "54IsNGUrREY6llVaMfODKw",
+   "title": "Apuna (Acidcase)",
+   "artists": [
+    "Geju"
+   ],
+   "genre": "Organic House",
+   "bpm": 114,
+   "camelot": "11A",
+   "energy": 0.65,
+   "instrumental": 0.85,
+   "duration_s": 354
+  },
+  {
+   "n": 23,
+   "id": "5mbP34n4pUbcNVbFMYefHM",
+   "title": "Wahiba - Original",
+   "artists": [
+    "Kora (CA)",
+    "Nic Falardeau"
+   ],
+   "genre": "Organic House",
+   "bpm": 115,
+   "camelot": "10B",
+   "energy": 0.32,
+   "instrumental": 0.79,
+   "duration_s": 442
+  },
+  {
+   "n": 24,
+   "id": "7DJ26og5WNElWFKYTMf7gd",
+   "title": "Glogauer",
+   "artists": [
+    "Luca Musto",
+    "Florian Rietze"
+   ],
+   "genre": "Organic House",
+   "bpm": 115,
+   "camelot": "10A",
+   "energy": 0.45,
+   "instrumental": 0.86,
+   "duration_s": 443
+  },
+  {
+   "n": 25,
+   "id": "65sS5jQiUhQghbB4LI2rz0",
+   "title": "Golden Spree",
+   "artists": [
+    "Iorie"
+   ],
+   "genre": "Organic House",
+   "bpm": 115,
+   "camelot": "3A",
+   "energy": 0.49,
+   "instrumental": 0.77,
+   "duration_s": 421
+  },
+  {
+   "n": 26,
+   "id": "1emwEiFR8RpSWNvAsAaWUZ",
+   "title": "Bob Fossil",
+   "artists": [
+    "Gab Rhome",
+    "Mark Alow"
+   ],
+   "genre": "Organic House",
+   "bpm": 115,
+   "camelot": "8B",
+   "energy": 0.49,
+   "instrumental": 0.85,
+   "duration_s": 455
+  },
+  {
+   "n": 27,
+   "id": "4pl6jSbip4nb10NX2xAEnx",
+   "title": "Drop the Gun",
+   "artists": [
+    "Be Svendsen"
+   ],
+   "genre": "Organic House",
+   "bpm": 115,
+   "camelot": "3A",
+   "energy": 0.56,
+   "instrumental": 0.6,
+   "duration_s": 310
+  },
+  {
+   "n": 28,
+   "id": "6vFwDCi2TAWaKIOInvZevQ",
+   "title": "Klezmer - Acid Pauli Remix",
+   "artists": [
+    "Pizeta",
+    "Acid Pauli"
+   ],
+   "genre": "Organic House",
+   "bpm": 116,
+   "camelot": "5A",
+   "energy": 0.44,
+   "instrumental": 0.93,
+   "duration_s": 393
+  },
+  {
+   "n": 29,
+   "id": "5Ud4xPV3Bp9RrqLSHYa1fk",
+   "title": "My Music",
+   "artists": [
+    "Dandara"
+   ],
+   "genre": "Organic House",
+   "bpm": 116,
+   "camelot": "7B",
+   "energy": 0.5,
+   "instrumental": 0.84,
+   "duration_s": 401
+  },
+  {
+   "n": 30,
+   "id": "2WId1YWr5MC60ShUrE5dzl",
+   "title": "Neko (feat Kotoe)",
+   "artists": [
+    "Jacob Groening",
+    "Kotoe"
+   ],
+   "genre": "Organic House",
+   "bpm": 116,
+   "camelot": "9A",
+   "energy": 0.61,
+   "instrumental": 0.89,
+   "duration_s": 274
+  },
+  {
+   "n": 31,
+   "id": "4zsUh0NfbicCEi39C136Vr",
+   "title": "Hangover - Mira & Chris Schwarzwalder Remix",
+   "artists": [
+    "Jacob Groening"
+   ],
+   "genre": "Organic House",
+   "bpm": 118,
+   "camelot": "8A",
+   "energy": 0.32,
+   "instrumental": 0.86,
+   "duration_s": 472
+  },
+  {
+   "n": 32,
+   "id": "60cGDxDszGrXoWwRZSCKk8",
+   "title": "Blue Hour",
+   "artists": [
+    "Nico Stojan",
+    "JAW"
+   ],
+   "genre": "Organic House",
+   "bpm": 118,
+   "camelot": "4B",
+   "energy": 0.36,
+   "instrumental": 0.84,
+   "duration_s": 459
+  },
+  {
+   "n": 33,
+   "id": "5bAGi2Q55H5gHMX90dNe39",
+   "title": "Blue Hill feat. Sandeck - Pophop Remix",
+   "artists": [
+    "Zigan Aldi",
+    "Sandeck",
+    "Pophop"
+   ],
+   "genre": "Organic House",
+   "bpm": 118,
+   "camelot": "10B",
+   "energy": 0.41,
+   "instrumental": 0.91,
+   "duration_s": 424
+  },
+  {
+   "n": 34,
+   "id": "01vX6r5LSjgH7wWru9ymLx",
+   "title": "Sunam",
+   "artists": [
+    "Yıldız Tilbe",
+    "Anatolian Sessions",
+    "Serdar Ayyıldız"
+   ],
+   "genre": "Organic House",
+   "bpm": 118,
+   "camelot": "1B",
+   "energy": 0.51,
+   "instrumental": 0.56,
+   "duration_s": 279
+  },
+  {
+   "n": 35,
+   "id": "6C5KSqHQ96UlnLGlIRV4iP",
+   "title": "If - Dream Version",
+   "artists": [
+    "Maricha"
+   ],
+   "genre": "Organic House",
+   "bpm": 118,
+   "camelot": "9A",
+   "energy": 0.63,
+   "instrumental": 0.88,
+   "duration_s": 441
+  },
+  {
+   "n": 36,
+   "id": "2SCLswvRP8hAYdIKsrLV6h",
+   "title": "The Finishing",
+   "artists": [
+    "Stavroz"
+   ],
+   "genre": "Organic House",
+   "bpm": 120,
+   "camelot": "11B",
+   "energy": 0.38,
+   "instrumental": 0.83,
+   "duration_s": 483
+  },
+  {
+   "n": 37,
+   "id": "4cCjpzogJP4D3xrLA7g1mf",
+   "title": "Ardeo",
+   "artists": [
+    "M.O.S.",
+    "Bona Fide"
+   ],
+   "genre": "Organic House",
+   "bpm": 120,
+   "camelot": "10B",
+   "energy": 0.59,
+   "instrumental": 0.9,
+   "duration_s": 486
+  },
+  {
+   "n": 38,
+   "id": "1lCyYWV38tVAnm6m1iTlcb",
+   "title": "Aragatz",
+   "artists": [
+    "Viken Arman"
+   ],
+   "genre": "Organic House",
+   "bpm": 120,
+   "camelot": "9A",
+   "energy": 0.61,
+   "instrumental": 0.81,
+   "duration_s": 428
+  },
+  {
+   "n": 39,
+   "id": "5TrkFfJgrGa1PdAkJO5QAs",
+   "title": "Phara Oh",
+   "artists": [
+    "Dole & Kom"
+   ],
+   "genre": "Organic House",
+   "bpm": 120,
+   "camelot": "3B",
+   "energy": 0.62,
+   "instrumental": 0.86,
+   "duration_s": 527
   },
   {
    "n": 40,
-   "id": "4QHKR48C18rwlpSYW6rH7p",
-   "title": "Mi Mujer",
+   "id": "5kNsGd81RsY2zveNUNKy9p",
+   "title": "Yuma VICTHOR's Dub Revisited",
    "artists": [
-    "Nicolas Jaar"
+    "Christian Lepah",
+    "Alin Prandea",
+    "VICTHOR"
    ],
-   "genre": "Downtempo",
-   "bpm": 124,
-   "camelot": "3A",
+   "genre": "Organic House",
+   "bpm": 120,
+   "camelot": "10B",
    "energy": 0.64,
-   "instrumental": 0.85,
-   "duration_s": 411
+   "instrumental": 0.88,
+   "duration_s": 369
   }
  ],
  "week": [

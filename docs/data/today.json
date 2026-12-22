@@ -1,604 +1,589 @@
 {
- "date": "2026-12-21",
- "weekday": 0,
- "weekday_name": "Segunda",
- "title": "Segunda · aquecendo a sprint ☕",
- "description": "Organic house e downtempo pra abrir a semana sem susto.",
+ "date": "2026-12-22",
+ "weekday": 1,
+ "weekday_name": "Terça",
+ "title": "Terça · deep focus 🎧",
+ "description": "Minimal, deep tech e deep house instrumental. Notificações no mudo.",
  "genres": [
-  "Organic House"
+  "Minimal / Deep Tech",
+  "Deep House",
+  "Techno (Raw / Deep / Hypnotic)"
  ],
  "playlist_name": "DevOps Radio",
  "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
  "repo_url": "github.com/dmaax/devops-radio",
- "duration_min": 275,
+ "duration_min": 274,
  "tracks": [
   {
    "n": 1,
-   "id": "1J0RxzMwXhItGdTnb9fnmp",
-   "title": "shifted dreams",
+   "id": "0FXRcUaFhMIUGJ3oVkDB3e",
+   "title": "Matano Trumpet Jam",
    "artists": [
-    "bonifas"
+    "Jad & The"
    ],
-   "genre": "Organic House",
-   "bpm": 100,
-   "camelot": "8A",
-   "energy": 0.3,
-   "instrumental": 0.91,
-   "duration_s": 336
+   "genre": "Deep House",
+   "bpm": 118,
+   "camelot": "4A",
+   "energy": 0.51,
+   "instrumental": 0.92,
+   "duration_s": 456
   },
   {
    "n": 2,
-   "id": "3B62DUR5leOfv6vhoQPqpD",
-   "title": "skyfall",
+   "id": "5W3qYu2xFF6ByagLg8pXfC",
+   "title": "Theme From Star Child",
    "artists": [
-    "bonifas"
+    "Jeff Mills"
    ],
-   "genre": "Organic House",
-   "bpm": 100,
-   "camelot": "10B",
-   "energy": 0.4,
-   "instrumental": 0.88,
-   "duration_s": 310
+   "genre": "Minimal / Deep Tech",
+   "bpm": 119,
+   "camelot": "8A",
+   "energy": 0.75,
+   "instrumental": 0.92,
+   "duration_s": 512
   },
   {
    "n": 3,
-   "id": "2kQmAiPgeF0Nhlzt0U0MNU",
-   "title": "Shanti - Goldcap Remix",
+   "id": "1jslAZKLeY7K83H6m3Kcrn",
+   "title": "Captured",
    "artists": [
-    "Rapossa",
-    "Goldcap"
+    "Foog"
    ],
-   "genre": "Organic House",
-   "bpm": 103,
-   "camelot": "12B",
-   "energy": 0.55,
-   "instrumental": 0.85,
-   "duration_s": 473
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "6B",
+   "energy": 0.42,
+   "instrumental": 0.83,
+   "duration_s": 486
   },
   {
    "n": 4,
-   "id": "6L7saXdoVPbZZeQsYbD0tV",
-   "title": "Den Grønne Katten",
+   "id": "69mVTuqNH550ghdVL4sgGv",
+   "title": "Wet Basement - D.M.P Remix",
    "artists": [
-    "Landhouse",
-    "Raddantze"
+    "Matke"
    ],
-   "genre": "Organic House",
-   "bpm": 104,
-   "camelot": "10A",
-   "energy": 0.38,
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "1B",
+   "energy": 0.45,
    "instrumental": 0.88,
-   "duration_s": 414
+   "duration_s": 421
   },
   {
    "n": 5,
-   "id": "4MwxmSeeWfolWVnqSTTAUg",
-   "title": "Four White Feathers",
+   "id": "4J5q38uaQFUxdCHKuMKixs",
+   "title": "Cenote",
    "artists": [
-    "Zazou",
-    "Landhouse"
+    "Leafar Legov"
    ],
-   "genre": "Organic House",
-   "bpm": 104,
-   "camelot": "3A",
-   "energy": 0.56,
-   "instrumental": 0.74,
-   "duration_s": 374
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "7B",
+   "energy": 0.65,
+   "instrumental": 0.87,
+   "duration_s": 537
   },
   {
    "n": 6,
-   "id": "2cBqpNwKZj8cgt3x79AHbZ",
-   "title": "Beware Of The Gods",
+   "id": "4CfkxZ4w0qCNuSA0hMJPeH",
+   "title": "Rare Happiness",
    "artists": [
-    "Ben & Vincent"
+    "Hunee"
    ],
-   "genre": "Organic House",
-   "bpm": 105,
-   "camelot": "9A",
-   "energy": 0.46,
-   "instrumental": 0.88,
-   "duration_s": 324
-  },
-  {
-   "n": 7,
-   "id": "6nVYZbSq7rvYi65Hd8y0OZ",
-   "title": "Tristesse - Lukas Endhardt Remix",
-   "artists": [
-    "Geplantes Nichtstun",
-    "Lukas Endhardt"
-   ],
-   "genre": "Organic House",
-   "bpm": 105,
-   "camelot": "9A",
-   "energy": 0.55,
-   "instrumental": 0.87,
-   "duration_s": 423
-  },
-  {
-   "n": 8,
-   "id": "45cdJU5CR7alG3IX7g13DJ",
-   "title": "Hope",
-   "artists": [
-    "Viken Arman"
-   ],
-   "genre": "Organic House",
-   "bpm": 105,
+   "genre": "Deep House",
+   "bpm": 120,
    "camelot": "9B",
-   "energy": 0.56,
-   "instrumental": 0.82,
-   "duration_s": 607
-  },
-  {
-   "n": 9,
-   "id": "643JWq6RhA6ZRYELfqlP9R",
-   "title": "Clouds Arise - Original Mix",
-   "artists": [
-    "Ouhana"
-   ],
-   "genre": "Organic House",
-   "bpm": 106,
-   "camelot": "9A",
-   "energy": 0.37,
-   "instrumental": 0.74,
-   "duration_s": 333
-  },
-  {
-   "n": 10,
-   "id": "55puWU59WwyYBEs2q1OAHC",
-   "title": "Burning Sun - Just Emma's Just Take Me Back Mix",
-   "artists": [
-    "Monolink",
-    "Just Emma"
-   ],
-   "genre": "Organic House",
-   "bpm": 107,
-   "camelot": "8A",
-   "energy": 0.29,
-   "instrumental": 0.65,
-   "duration_s": 630
-  },
-  {
-   "n": 11,
-   "id": "1meQbXZnwmETZzwgHMj7dt",
-   "title": "Sabah",
-   "artists": [
-    "Shunus"
-   ],
-   "genre": "Organic House",
-   "bpm": 108,
-   "camelot": "10A",
-   "energy": 0.41,
+   "energy": 0.69,
    "instrumental": 0.89,
-   "duration_s": 380
-  },
-  {
-   "n": 12,
-   "id": "1Ouj80E3mIXHYMNeAmFqsU",
-   "title": "Fire Dancer",
-   "artists": [
-    "Bob Zopp",
-    "Cafe De Anatolia",
-    "Cafe De Anatolia LOUNGE"
-   ],
-   "genre": "Organic House",
-   "bpm": 108,
-   "camelot": "3A",
-   "energy": 0.56,
-   "instrumental": 0.86,
-   "duration_s": 267
-  },
-  {
-   "n": 13,
-   "id": "0lqne2j3fFnJA9ECLTjMKO",
-   "title": "Falafel - Goldcap's Extra Tahini Remix",
-   "artists": [
-    "ITAI",
-    "Goldcap"
-   ],
-   "genre": "Organic House",
-   "bpm": 109,
-   "camelot": "9B",
-   "energy": 0.48,
-   "instrumental": 0.86,
-   "duration_s": 408
-  },
-  {
-   "n": 14,
-   "id": "4RYdVF1WzWAWT7mzk6MoBm",
-   "title": "Full Moon - Original Mix",
-   "artists": [
-    "Balint Boldizsar"
-   ],
-   "genre": "Organic House",
-   "bpm": 110,
-   "camelot": "9B",
-   "energy": 0.65,
-   "instrumental": 0.86,
-   "duration_s": 340
-  },
-  {
-   "n": 15,
-   "id": "3BbPqR5809voikEpy7gQQW",
-   "title": "White Rabbit (feat. Anita Alvarez de Toledo) [Mixed]",
-   "artists": [
-    "Mercurio",
-    "Anita Alvarez De Toledo"
-   ],
-   "genre": "Organic House",
-   "bpm": 110,
-   "camelot": "10A",
-   "energy": 0.65,
-   "instrumental": 0.42,
-   "duration_s": 593
-  },
-  {
-   "n": 16,
-   "id": "6bbuOGT3Fn4ypqem4XO5CU",
-   "title": "Byzantine Call - Slow Nomaden Remix",
-   "artists": [
-    "Dio S",
-    "Slow Nomaden"
-   ],
-   "genre": "Organic House",
-   "bpm": 110,
-   "camelot": "10B",
-   "energy": 0.65,
-   "instrumental": 0.84,
    "duration_s": 351
   },
   {
-   "n": 17,
-   "id": "0oGcANtGDf36c563vThRJS",
-   "title": "Caravan - Hrag Mikkel Remix",
+   "n": 7,
+   "id": "6p4ynugpoLtQUq9w9YN3iH",
+   "title": "The Realist",
    "artists": [
-    "Rapossa",
-    "Hrag Mikkel"
+    "Soul Wun"
    ],
-   "genre": "Organic House",
-   "bpm": 112,
-   "camelot": "3A",
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "3B",
+   "energy": 0.72,
+   "instrumental": 0.81,
+   "duration_s": 308
+  },
+  {
+   "n": 8,
+   "id": "6yCo5zZuTj9JOXgiK5aGU3",
+   "title": "Sirens - Matthias Meyer & Patlac Remix",
+   "artists": [
+    "Motorcitysoul"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 121,
+   "camelot": "1A",
+   "energy": 0.42,
+   "instrumental": 0.89,
+   "duration_s": 496
+  },
+  {
+   "n": 9,
+   "id": "5kssalJZgnmKpMWB9HPgQP",
+   "title": "Villa",
+   "artists": [
+    "Finnebassen"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "10B",
+   "energy": 0.54,
+   "instrumental": 0.87,
+   "duration_s": 473
+  },
+  {
+   "n": 10,
+   "id": "0CI1tc9zoiundCvuLAxXeu",
+   "title": "I Love Ya - Mixed",
+   "artists": [
+    "Traumprinz"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 121,
+   "camelot": "8B",
    "energy": 0.55,
-   "instrumental": 0.78,
-   "duration_s": 424
+   "instrumental": 0.92,
+   "duration_s": 313
+  },
+  {
+   "n": 11,
+   "id": "3Qkz8KZY5Itsfza5zesnjm",
+   "title": "The Bay 6 - pt. 1",
+   "artists": [
+    "DAVI"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "10B",
+   "energy": 0.57,
+   "instrumental": 0.75,
+   "duration_s": 384
+  },
+  {
+   "n": 12,
+   "id": "3iq3rGUQXBvc5rCLHgP06Z",
+   "title": "Winter Moon",
+   "artists": [
+    "MARINI"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "6A",
+   "energy": 0.6,
+   "instrumental": 0.94,
+   "duration_s": 419
+  },
+  {
+   "n": 13,
+   "id": "2y7lv2n5z2AoMuNXy0XCCQ",
+   "title": "Low Blow - Bug vs. Hawtin",
+   "artists": [
+    "Steve Bug",
+    "Richie Hawtin"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 122,
+   "camelot": "3A",
+   "energy": 0.4,
+   "instrumental": 0.94,
+   "duration_s": 484
+  },
+  {
+   "n": 14,
+   "id": "77wU5fz1R4Gksmk6UnkGus",
+   "title": "So Long",
+   "artists": [
+    "Larse"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "9A",
+   "energy": 0.41,
+   "instrumental": 0.82,
+   "duration_s": 364
+  },
+  {
+   "n": 15,
+   "id": "7bmdyhoDqkN8OENd1etP4O",
+   "title": "Dance Obsession",
+   "artists": [
+    "Jarquin & Cano"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.47,
+   "instrumental": 0.76,
+   "duration_s": 401
+  },
+  {
+   "n": 16,
+   "id": "506V21bOulz9lZYkG54obK",
+   "title": "Alma",
+   "artists": [
+    "Chus & Ceballos"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.51,
+   "instrumental": 0.89,
+   "duration_s": 224
+  },
+  {
+   "n": 17,
+   "id": "43oauLMqLCUFKqqJLtszri",
+   "title": "Summertime - Mixed",
+   "artists": [
+    "Scibi"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 122,
+   "camelot": "6B",
+   "energy": 0.61,
+   "instrumental": 0.84,
+   "duration_s": 313
   },
   {
    "n": 18,
-   "id": "3YhXAZeNQI1igWYIoM080I",
-   "title": "Acid Travel",
+   "id": "2hjRuHZbXxv2uhosxqBiZA",
+   "title": "Still",
    "artists": [
-    "Holed Coin"
+    "Holo"
    ],
-   "genre": "Organic House",
-   "bpm": 112,
-   "camelot": "9A",
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "8A",
+   "energy": 0.71,
+   "instrumental": 0.87,
+   "duration_s": 296
+  },
+  {
+   "n": 19,
+   "id": "50YTapLY0Zt3sfK8nGtkPA",
+   "title": "Urartu - Erdi Irmak Remix",
+   "artists": [
+    "Anton Ishutin",
+    "Erdi Irmak"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "3A",
+   "energy": 0.72,
+   "instrumental": 0.88,
+   "duration_s": 401
+  },
+  {
+   "n": 20,
+   "id": "2a3P9XzrAktSYRYFt40kv9",
+   "title": "Deine Distanz - Original",
+   "artists": [
+    "Kollektiv Turmstrasse"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 123,
+   "camelot": "8A",
+   "energy": 0.31,
+   "instrumental": 0.84,
+   "duration_s": 359
+  },
+  {
+   "n": 21,
+   "id": "2dzB2O7IKt75FHEagNLqSW",
+   "title": "Cwejman's Tale",
+   "artists": [
+    "Stimming",
+    "Marcus Worgull"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 123,
+   "camelot": "7A",
+   "energy": 0.47,
+   "instrumental": 0.91,
+   "duration_s": 393
+  },
+  {
+   "n": 22,
+   "id": "4717JTfMcxjPqHuoZKyfEZ",
+   "title": "Till the End",
+   "artists": [
+    "Rowee",
+    "One of Vas"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "1A",
+   "energy": 0.57,
+   "instrumental": 0.83,
+   "duration_s": 422
+  },
+  {
+   "n": 23,
+   "id": "6h3DvZ5XYelvI2mv5AdGAY",
+   "title": "Windschatten - Original Mix",
+   "artists": [
+    "Extrawelt"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 123,
+   "camelot": "5B",
    "energy": 0.63,
+   "instrumental": 0.9,
+   "duration_s": 529
+  },
+  {
+   "n": 24,
+   "id": "0x29CeLQLR31LY4OtWkcPp",
+   "title": "Floating on Silence",
+   "artists": [
+    "Tour-Maubourg"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "10A",
+   "energy": 0.65,
+   "instrumental": 0.85,
+   "duration_s": 382
+  },
+  {
+   "n": 25,
+   "id": "5W8kzISEMHuw9ld9vqlc9a",
+   "title": "On The Move",
+   "artists": [
+    "NRMNT",
+    "STRNGE",
+    "M1NT"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "10A",
+   "energy": 0.22,
+   "instrumental": 0.91,
+   "duration_s": 252
+  },
+  {
+   "n": 26,
+   "id": "2B9QxJmsiZ5iJCDsX3y7at",
+   "title": "Noctua (feat. Notize)",
+   "artists": [
+    "Pete Oak",
+    "Notize"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.45,
+   "instrumental": 0.9,
+   "duration_s": 409
+  },
+  {
+   "n": 27,
+   "id": "2iM230SVsUrnebuuGeA60y",
+   "title": "M-One - Original Mix",
+   "artists": [
+    "Egostereo"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.61,
+   "instrumental": 0.9,
+   "duration_s": 389
+  },
+  {
+   "n": 28,
+   "id": "0NNLfnp4NXCmIWY0yQaPax",
+   "title": "Superfine - Kronol Remix",
+   "artists": [
+    "Kronol",
+    "Funk Fox"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "10A",
+   "energy": 0.79,
+   "instrumental": 0.89,
+   "duration_s": 237
+  },
+  {
+   "n": 29,
+   "id": "0OOdPWUpm9oXO37mucSqIG",
+   "title": "Split Minds",
+   "artists": [
+    "Cross"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 124,
+   "camelot": "3B",
+   "energy": 0.79,
+   "instrumental": 0.9,
+   "duration_s": 374
+  },
+  {
+   "n": 30,
+   "id": "2fKsIywC28Bsbcn4HfQH35",
+   "title": "Trills",
+   "artists": [
+    "Gui Boratto"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "5B",
+   "energy": 0.44,
+   "instrumental": 0.85,
+   "duration_s": 432
+  },
+  {
+   "n": 31,
+   "id": "5ZFLm9Ul9mhr8x1LD454dp",
+   "title": "Oberon",
+   "artists": [
+    "Marc Romboy",
+    "Stephan Bodzin"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "3B",
+   "energy": 0.51,
+   "instrumental": 0.95,
+   "duration_s": 399
+  },
+  {
+   "n": 32,
+   "id": "0LLO3mG3TB20nJCUnK7bke",
+   "title": "No Turning Back",
+   "artists": [
+    "Gui Boratto"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "7B",
+   "energy": 0.58,
+   "instrumental": 0.8,
+   "duration_s": 463
+  },
+  {
+   "n": 33,
+   "id": "6dyX5hmRBwp3g3A5zMAa3T",
+   "title": "All Eyes On You - Mathias Kaden's Eyes On The Groove Remix",
+   "artists": [
+    "Dapayk solo"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "1B",
+   "energy": 0.6,
+   "instrumental": 0.91,
+   "duration_s": 475
+  },
+  {
+   "n": 34,
+   "id": "74D1dmMEX6tAsspSMQQldK",
+   "title": "Free Fall",
+   "artists": [
+    "Anja Schneider"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "12A",
+   "energy": 0.73,
    "instrumental": 0.87,
    "duration_s": 417
   },
   {
-   "n": 19,
-   "id": "4Kc866imzqs0vRKC7gmwGQ",
-   "title": "Canvas - Just Emma & Urem Remix",
-   "artists": [
-    "Atric",
-    "Frida Darko",
-    "KataHaifisch",
-    "Just Emma",
-    "Urem"
-   ],
-   "genre": "Organic House",
-   "bpm": 114,
-   "camelot": "8A",
-   "energy": 0.42,
-   "instrumental": 0.57,
-   "duration_s": 411
-  },
-  {
-   "n": 20,
-   "id": "4e5JW1d3P6XIcgx3BF6ron",
-   "title": "The Third in Line",
-   "artists": [
-    "Dandara"
-   ],
-   "genre": "Organic House",
-   "bpm": 114,
-   "camelot": "3A",
-   "energy": 0.43,
-   "instrumental": 0.93,
-   "duration_s": 377
-  },
-  {
-   "n": 21,
-   "id": "1QrxggFof36TcpeREbDAXI",
-   "title": "Stone Flower - Original",
-   "artists": [
-    "Namito"
-   ],
-   "genre": "Organic House",
-   "bpm": 114,
-   "camelot": "9B",
-   "energy": 0.62,
-   "instrumental": 0.61,
-   "duration_s": 469
-  },
-  {
-   "n": 22,
-   "id": "54IsNGUrREY6llVaMfODKw",
-   "title": "Apuna (Acidcase)",
-   "artists": [
-    "Geju"
-   ],
-   "genre": "Organic House",
-   "bpm": 114,
-   "camelot": "11A",
-   "energy": 0.65,
-   "instrumental": 0.85,
-   "duration_s": 354
-  },
-  {
-   "n": 23,
-   "id": "5mbP34n4pUbcNVbFMYefHM",
-   "title": "Wahiba - Original",
-   "artists": [
-    "Kora (CA)",
-    "Nic Falardeau"
-   ],
-   "genre": "Organic House",
-   "bpm": 115,
-   "camelot": "10B",
-   "energy": 0.32,
-   "instrumental": 0.79,
-   "duration_s": 442
-  },
-  {
-   "n": 24,
-   "id": "7DJ26og5WNElWFKYTMf7gd",
-   "title": "Glogauer",
-   "artists": [
-    "Luca Musto",
-    "Florian Rietze"
-   ],
-   "genre": "Organic House",
-   "bpm": 115,
-   "camelot": "10A",
-   "energy": 0.45,
-   "instrumental": 0.86,
-   "duration_s": 443
-  },
-  {
-   "n": 25,
-   "id": "65sS5jQiUhQghbB4LI2rz0",
-   "title": "Golden Spree",
-   "artists": [
-    "Iorie"
-   ],
-   "genre": "Organic House",
-   "bpm": 115,
-   "camelot": "3A",
-   "energy": 0.49,
-   "instrumental": 0.77,
-   "duration_s": 421
-  },
-  {
-   "n": 26,
-   "id": "1emwEiFR8RpSWNvAsAaWUZ",
-   "title": "Bob Fossil",
-   "artists": [
-    "Gab Rhome",
-    "Mark Alow"
-   ],
-   "genre": "Organic House",
-   "bpm": 115,
-   "camelot": "8B",
-   "energy": 0.49,
-   "instrumental": 0.85,
-   "duration_s": 455
-  },
-  {
-   "n": 27,
-   "id": "4pl6jSbip4nb10NX2xAEnx",
-   "title": "Drop the Gun",
-   "artists": [
-    "Be Svendsen"
-   ],
-   "genre": "Organic House",
-   "bpm": 115,
-   "camelot": "3A",
-   "energy": 0.56,
-   "instrumental": 0.6,
-   "duration_s": 310
-  },
-  {
-   "n": 28,
-   "id": "6vFwDCi2TAWaKIOInvZevQ",
-   "title": "Klezmer - Acid Pauli Remix",
-   "artists": [
-    "Pizeta",
-    "Acid Pauli"
-   ],
-   "genre": "Organic House",
-   "bpm": 116,
-   "camelot": "5A",
-   "energy": 0.44,
-   "instrumental": 0.93,
-   "duration_s": 393
-  },
-  {
-   "n": 29,
-   "id": "5Ud4xPV3Bp9RrqLSHYa1fk",
-   "title": "My Music",
-   "artists": [
-    "Dandara"
-   ],
-   "genre": "Organic House",
-   "bpm": 116,
-   "camelot": "7B",
-   "energy": 0.5,
-   "instrumental": 0.84,
-   "duration_s": 401
-  },
-  {
-   "n": 30,
-   "id": "2WId1YWr5MC60ShUrE5dzl",
-   "title": "Neko (feat Kotoe)",
-   "artists": [
-    "Jacob Groening",
-    "Kotoe"
-   ],
-   "genre": "Organic House",
-   "bpm": 116,
-   "camelot": "9A",
-   "energy": 0.61,
-   "instrumental": 0.89,
-   "duration_s": 274
-  },
-  {
-   "n": 31,
-   "id": "4zsUh0NfbicCEi39C136Vr",
-   "title": "Hangover - Mira & Chris Schwarzwalder Remix",
-   "artists": [
-    "Jacob Groening"
-   ],
-   "genre": "Organic House",
-   "bpm": 118,
-   "camelot": "8A",
-   "energy": 0.32,
-   "instrumental": 0.86,
-   "duration_s": 472
-  },
-  {
-   "n": 32,
-   "id": "60cGDxDszGrXoWwRZSCKk8",
-   "title": "Blue Hour",
-   "artists": [
-    "Nico Stojan",
-    "JAW"
-   ],
-   "genre": "Organic House",
-   "bpm": 118,
-   "camelot": "4B",
-   "energy": 0.36,
-   "instrumental": 0.84,
-   "duration_s": 459
-  },
-  {
-   "n": 33,
-   "id": "5bAGi2Q55H5gHMX90dNe39",
-   "title": "Blue Hill feat. Sandeck - Pophop Remix",
-   "artists": [
-    "Zigan Aldi",
-    "Sandeck",
-    "Pophop"
-   ],
-   "genre": "Organic House",
-   "bpm": 118,
-   "camelot": "10B",
-   "energy": 0.41,
-   "instrumental": 0.91,
-   "duration_s": 424
-  },
-  {
-   "n": 34,
-   "id": "01vX6r5LSjgH7wWru9ymLx",
-   "title": "Sunam",
-   "artists": [
-    "Yıldız Tilbe",
-    "Anatolian Sessions",
-    "Serdar Ayyıldız"
-   ],
-   "genre": "Organic House",
-   "bpm": 118,
-   "camelot": "1B",
-   "energy": 0.51,
-   "instrumental": 0.56,
-   "duration_s": 279
-  },
-  {
    "n": 35,
-   "id": "6C5KSqHQ96UlnLGlIRV4iP",
-   "title": "If - Dream Version",
+   "id": "2pjoggxvKq6IQzEXqvRolC",
+   "title": "Autobahn (PM Mix)",
    "artists": [
-    "Maricha"
+    "JVA"
    ],
-   "genre": "Organic House",
-   "bpm": 118,
-   "camelot": "9A",
-   "energy": 0.63,
-   "instrumental": 0.88,
-   "duration_s": 441
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "8A",
+   "energy": 0.57,
+   "instrumental": 0.79,
+   "duration_s": 457
   },
   {
    "n": 36,
-   "id": "2SCLswvRP8hAYdIKsrLV6h",
-   "title": "The Finishing",
+   "id": "2KUcdsb8TLCtj4RtULT4Sw",
+   "title": "Meine",
    "artists": [
-    "Stavroz"
+    "Daso"
    ],
-   "genre": "Organic House",
-   "bpm": 120,
-   "camelot": "11B",
-   "energy": 0.38,
-   "instrumental": 0.83,
-   "duration_s": 483
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "10A",
+   "energy": 0.6,
+   "instrumental": 0.74,
+   "duration_s": 475
   },
   {
    "n": 37,
-   "id": "4cCjpzogJP4D3xrLA7g1mf",
-   "title": "Ardeo",
+   "id": "3cFRDZyFZfducU92UGX1Ij",
+   "title": "Take Control",
    "artists": [
-    "M.O.S.",
-    "Bona Fide"
+    "Meduzza"
    ],
-   "genre": "Organic House",
-   "bpm": 120,
-   "camelot": "10B",
-   "energy": 0.59,
-   "instrumental": 0.9,
-   "duration_s": 486
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "7B",
+   "energy": 0.64,
+   "instrumental": 0.92,
+   "duration_s": 465
   },
   {
    "n": 38,
-   "id": "1lCyYWV38tVAnm6m1iTlcb",
-   "title": "Aragatz",
+   "id": "5PHUafQgeZb3aNi2LL5dwh",
+   "title": "Vulcano - Original Mix",
    "artists": [
-    "Viken Arman"
+    "Matteo Poker"
    ],
-   "genre": "Organic House",
-   "bpm": 120,
-   "camelot": "9A",
-   "energy": 0.61,
-   "instrumental": 0.81,
-   "duration_s": 428
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "1B",
+   "energy": 0.75,
+   "instrumental": 0.85,
+   "duration_s": 416
   },
   {
    "n": 39,
-   "id": "5TrkFfJgrGa1PdAkJO5QAs",
-   "title": "Phara Oh",
+   "id": "7AROhC0kNlGXD0kPj2aRI7",
+   "title": "City Streets - (Kris B & Nosmo Remix)",
    "artists": [
-    "Dole & Kom"
+    "Ben Brown",
+    "Kris B",
+    "Nosmo"
    ],
-   "genre": "Organic House",
-   "bpm": 120,
-   "camelot": "3B",
-   "energy": 0.62,
-   "instrumental": 0.86,
-   "duration_s": 527
+   "genre": "Minimal / Deep Tech",
+   "bpm": 127,
+   "camelot": "10A",
+   "energy": 0.71,
+   "instrumental": 0.9,
+   "duration_s": 595
   },
   {
    "n": 40,
-   "id": "5kNsGd81RsY2zveNUNKy9p",
-   "title": "Yuma VICTHOR's Dub Revisited",
+   "id": "6QYxm1bB5Yw3Iex4ESBNEF",
+   "title": "Paperboy - D-Nox & Beckers Remix",
    "artists": [
-    "Christian Lepah",
-    "Alin Prandea",
-    "VICTHOR"
+    "Lützenkirchen"
    ],
-   "genre": "Organic House",
-   "bpm": 120,
-   "camelot": "10B",
-   "energy": 0.64,
-   "instrumental": 0.88,
-   "duration_s": 369
+   "genre": "Minimal / Deep Tech",
+   "bpm": 127,
+   "camelot": "9A",
+   "energy": 0.75,
+   "instrumental": 0.93,
+   "duration_s": 446
   }
  ],
  "week": [

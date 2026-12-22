@@ -1,0 +1,659 @@
+{
+ "date": "2026-12-22",
+ "weekday": 1,
+ "weekday_name": "Terça",
+ "title": "Terça · deep focus 🎧",
+ "description": "Minimal, deep tech e deep house instrumental. Notificações no mudo.",
+ "genres": [
+  "Minimal / Deep Tech",
+  "Deep House",
+  "Techno (Raw / Deep / Hypnotic)"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 274,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "0FXRcUaFhMIUGJ3oVkDB3e",
+   "title": "Matano Trumpet Jam",
+   "artists": [
+    "Jad & The"
+   ],
+   "genre": "Deep House",
+   "bpm": 118,
+   "camelot": "4A",
+   "energy": 0.51,
+   "instrumental": 0.92,
+   "duration_s": 456
+  },
+  {
+   "n": 2,
+   "id": "5W3qYu2xFF6ByagLg8pXfC",
+   "title": "Theme From Star Child",
+   "artists": [
+    "Jeff Mills"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 119,
+   "camelot": "8A",
+   "energy": 0.75,
+   "instrumental": 0.92,
+   "duration_s": 512
+  },
+  {
+   "n": 3,
+   "id": "1jslAZKLeY7K83H6m3Kcrn",
+   "title": "Captured",
+   "artists": [
+    "Foog"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "6B",
+   "energy": 0.42,
+   "instrumental": 0.83,
+   "duration_s": 486
+  },
+  {
+   "n": 4,
+   "id": "69mVTuqNH550ghdVL4sgGv",
+   "title": "Wet Basement - D.M.P Remix",
+   "artists": [
+    "Matke"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "1B",
+   "energy": 0.45,
+   "instrumental": 0.88,
+   "duration_s": 421
+  },
+  {
+   "n": 5,
+   "id": "4J5q38uaQFUxdCHKuMKixs",
+   "title": "Cenote",
+   "artists": [
+    "Leafar Legov"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 120,
+   "camelot": "7B",
+   "energy": 0.65,
+   "instrumental": 0.87,
+   "duration_s": 537
+  },
+  {
+   "n": 6,
+   "id": "4CfkxZ4w0qCNuSA0hMJPeH",
+   "title": "Rare Happiness",
+   "artists": [
+    "Hunee"
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "9B",
+   "energy": 0.69,
+   "instrumental": 0.89,
+   "duration_s": 351
+  },
+  {
+   "n": 7,
+   "id": "6p4ynugpoLtQUq9w9YN3iH",
+   "title": "The Realist",
+   "artists": [
+    "Soul Wun"
+   ],
+   "genre": "Deep House",
+   "bpm": 120,
+   "camelot": "3B",
+   "energy": 0.72,
+   "instrumental": 0.81,
+   "duration_s": 308
+  },
+  {
+   "n": 8,
+   "id": "6yCo5zZuTj9JOXgiK5aGU3",
+   "title": "Sirens - Matthias Meyer & Patlac Remix",
+   "artists": [
+    "Motorcitysoul"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 121,
+   "camelot": "1A",
+   "energy": 0.42,
+   "instrumental": 0.89,
+   "duration_s": 496
+  },
+  {
+   "n": 9,
+   "id": "5kssalJZgnmKpMWB9HPgQP",
+   "title": "Villa",
+   "artists": [
+    "Finnebassen"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "10B",
+   "energy": 0.54,
+   "instrumental": 0.87,
+   "duration_s": 473
+  },
+  {
+   "n": 10,
+   "id": "0CI1tc9zoiundCvuLAxXeu",
+   "title": "I Love Ya - Mixed",
+   "artists": [
+    "Traumprinz"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 121,
+   "camelot": "8B",
+   "energy": 0.55,
+   "instrumental": 0.92,
+   "duration_s": 313
+  },
+  {
+   "n": 11,
+   "id": "3Qkz8KZY5Itsfza5zesnjm",
+   "title": "The Bay 6 - pt. 1",
+   "artists": [
+    "DAVI"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "10B",
+   "energy": 0.57,
+   "instrumental": 0.75,
+   "duration_s": 384
+  },
+  {
+   "n": 12,
+   "id": "3iq3rGUQXBvc5rCLHgP06Z",
+   "title": "Winter Moon",
+   "artists": [
+    "MARINI"
+   ],
+   "genre": "Deep House",
+   "bpm": 121,
+   "camelot": "6A",
+   "energy": 0.6,
+   "instrumental": 0.94,
+   "duration_s": 419
+  },
+  {
+   "n": 13,
+   "id": "2y7lv2n5z2AoMuNXy0XCCQ",
+   "title": "Low Blow - Bug vs. Hawtin",
+   "artists": [
+    "Steve Bug",
+    "Richie Hawtin"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 122,
+   "camelot": "3A",
+   "energy": 0.4,
+   "instrumental": 0.94,
+   "duration_s": 484
+  },
+  {
+   "n": 14,
+   "id": "77wU5fz1R4Gksmk6UnkGus",
+   "title": "So Long",
+   "artists": [
+    "Larse"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "9A",
+   "energy": 0.41,
+   "instrumental": 0.82,
+   "duration_s": 364
+  },
+  {
+   "n": 15,
+   "id": "7bmdyhoDqkN8OENd1etP4O",
+   "title": "Dance Obsession",
+   "artists": [
+    "Jarquin & Cano"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.47,
+   "instrumental": 0.76,
+   "duration_s": 401
+  },
+  {
+   "n": 16,
+   "id": "506V21bOulz9lZYkG54obK",
+   "title": "Alma",
+   "artists": [
+    "Chus & Ceballos"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "3B",
+   "energy": 0.51,
+   "instrumental": 0.89,
+   "duration_s": 224
+  },
+  {
+   "n": 17,
+   "id": "43oauLMqLCUFKqqJLtszri",
+   "title": "Summertime - Mixed",
+   "artists": [
+    "Scibi"
+   ],
+   "genre": "Techno (Raw / Deep / Hypnotic)",
+   "bpm": 122,
+   "camelot": "6B",
+   "energy": 0.61,
+   "instrumental": 0.84,
+   "duration_s": 313
+  },
+  {
+   "n": 18,
+   "id": "2hjRuHZbXxv2uhosxqBiZA",
+   "title": "Still",
+   "artists": [
+    "Holo"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "8A",
+   "energy": 0.71,
+   "instrumental": 0.87,
+   "duration_s": 296
+  },
+  {
+   "n": 19,
+   "id": "50YTapLY0Zt3sfK8nGtkPA",
+   "title": "Urartu - Erdi Irmak Remix",
+   "artists": [
+    "Anton Ishutin",
+    "Erdi Irmak"
+   ],
+   "genre": "Deep House",
+   "bpm": 122,
+   "camelot": "3A",
+   "energy": 0.72,
+   "instrumental": 0.88,
+   "duration_s": 401
+  },
+  {
+   "n": 20,
+   "id": "2a3P9XzrAktSYRYFt40kv9",
+   "title": "Deine Distanz - Original",
+   "artists": [
+    "Kollektiv Turmstrasse"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 123,
+   "camelot": "8A",
+   "energy": 0.31,
+   "instrumental": 0.84,
+   "duration_s": 359
+  },
+  {
+   "n": 21,
+   "id": "2dzB2O7IKt75FHEagNLqSW",
+   "title": "Cwejman's Tale",
+   "artists": [
+    "Stimming",
+    "Marcus Worgull"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 123,
+   "camelot": "7A",
+   "energy": 0.47,
+   "instrumental": 0.91,
+   "duration_s": 393
+  },
+  {
+   "n": 22,
+   "id": "4717JTfMcxjPqHuoZKyfEZ",
+   "title": "Till the End",
+   "artists": [
+    "Rowee",
+    "One of Vas"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "1A",
+   "energy": 0.57,
+   "instrumental": 0.83,
+   "duration_s": 422
+  },
+  {
+   "n": 23,
+   "id": "6h3DvZ5XYelvI2mv5AdGAY",
+   "title": "Windschatten - Original Mix",
+   "artists": [
+    "Extrawelt"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 123,
+   "camelot": "5B",
+   "energy": 0.63,
+   "instrumental": 0.9,
+   "duration_s": 529
+  },
+  {
+   "n": 24,
+   "id": "0x29CeLQLR31LY4OtWkcPp",
+   "title": "Floating on Silence",
+   "artists": [
+    "Tour-Maubourg"
+   ],
+   "genre": "Deep House",
+   "bpm": 123,
+   "camelot": "10A",
+   "energy": 0.65,
+   "instrumental": 0.85,
+   "duration_s": 382
+  },
+  {
+   "n": 25,
+   "id": "5W8kzISEMHuw9ld9vqlc9a",
+   "title": "On The Move",
+   "artists": [
+    "NRMNT",
+    "STRNGE",
+    "M1NT"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "10A",
+   "energy": 0.22,
+   "instrumental": 0.91,
+   "duration_s": 252
+  },
+  {
+   "n": 26,
+   "id": "2B9QxJmsiZ5iJCDsX3y7at",
+   "title": "Noctua (feat. Notize)",
+   "artists": [
+    "Pete Oak",
+    "Notize"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.45,
+   "instrumental": 0.9,
+   "duration_s": 409
+  },
+  {
+   "n": 27,
+   "id": "2iM230SVsUrnebuuGeA60y",
+   "title": "M-One - Original Mix",
+   "artists": [
+    "Egostereo"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.61,
+   "instrumental": 0.9,
+   "duration_s": 389
+  },
+  {
+   "n": 28,
+   "id": "0NNLfnp4NXCmIWY0yQaPax",
+   "title": "Superfine - Kronol Remix",
+   "artists": [
+    "Kronol",
+    "Funk Fox"
+   ],
+   "genre": "Deep House",
+   "bpm": 124,
+   "camelot": "10A",
+   "energy": 0.79,
+   "instrumental": 0.89,
+   "duration_s": 237
+  },
+  {
+   "n": 29,
+   "id": "0OOdPWUpm9oXO37mucSqIG",
+   "title": "Split Minds",
+   "artists": [
+    "Cross"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 124,
+   "camelot": "3B",
+   "energy": 0.79,
+   "instrumental": 0.9,
+   "duration_s": 374
+  },
+  {
+   "n": 30,
+   "id": "2fKsIywC28Bsbcn4HfQH35",
+   "title": "Trills",
+   "artists": [
+    "Gui Boratto"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "5B",
+   "energy": 0.44,
+   "instrumental": 0.85,
+   "duration_s": 432
+  },
+  {
+   "n": 31,
+   "id": "5ZFLm9Ul9mhr8x1LD454dp",
+   "title": "Oberon",
+   "artists": [
+    "Marc Romboy",
+    "Stephan Bodzin"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "3B",
+   "energy": 0.51,
+   "instrumental": 0.95,
+   "duration_s": 399
+  },
+  {
+   "n": 32,
+   "id": "0LLO3mG3TB20nJCUnK7bke",
+   "title": "No Turning Back",
+   "artists": [
+    "Gui Boratto"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "7B",
+   "energy": 0.58,
+   "instrumental": 0.8,
+   "duration_s": 463
+  },
+  {
+   "n": 33,
+   "id": "6dyX5hmRBwp3g3A5zMAa3T",
+   "title": "All Eyes On You - Mathias Kaden's Eyes On The Groove Remix",
+   "artists": [
+    "Dapayk solo"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "1B",
+   "energy": 0.6,
+   "instrumental": 0.91,
+   "duration_s": 475
+  },
+  {
+   "n": 34,
+   "id": "74D1dmMEX6tAsspSMQQldK",
+   "title": "Free Fall",
+   "artists": [
+    "Anja Schneider"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 125,
+   "camelot": "12A",
+   "energy": 0.73,
+   "instrumental": 0.87,
+   "duration_s": 417
+  },
+  {
+   "n": 35,
+   "id": "2pjoggxvKq6IQzEXqvRolC",
+   "title": "Autobahn (PM Mix)",
+   "artists": [
+    "JVA"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "8A",
+   "energy": 0.57,
+   "instrumental": 0.79,
+   "duration_s": 457
+  },
+  {
+   "n": 36,
+   "id": "2KUcdsb8TLCtj4RtULT4Sw",
+   "title": "Meine",
+   "artists": [
+    "Daso"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "10A",
+   "energy": 0.6,
+   "instrumental": 0.74,
+   "duration_s": 475
+  },
+  {
+   "n": 37,
+   "id": "3cFRDZyFZfducU92UGX1Ij",
+   "title": "Take Control",
+   "artists": [
+    "Meduzza"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "7B",
+   "energy": 0.64,
+   "instrumental": 0.92,
+   "duration_s": 465
+  },
+  {
+   "n": 38,
+   "id": "5PHUafQgeZb3aNi2LL5dwh",
+   "title": "Vulcano - Original Mix",
+   "artists": [
+    "Matteo Poker"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 126,
+   "camelot": "1B",
+   "energy": 0.75,
+   "instrumental": 0.85,
+   "duration_s": 416
+  },
+  {
+   "n": 39,
+   "id": "7AROhC0kNlGXD0kPj2aRI7",
+   "title": "City Streets - (Kris B & Nosmo Remix)",
+   "artists": [
+    "Ben Brown",
+    "Kris B",
+    "Nosmo"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 127,
+   "camelot": "10A",
+   "energy": 0.71,
+   "instrumental": 0.9,
+   "duration_s": 595
+  },
+  {
+   "n": 40,
+   "id": "6QYxm1bB5Yw3Iex4ESBNEF",
+   "title": "Paperboy - D-Nox & Beckers Remix",
+   "artists": [
+    "Lützenkirchen"
+   ],
+   "genre": "Minimal / Deep Tech",
+   "bpm": 127,
+   "camelot": "9A",
+   "energy": 0.75,
+   "instrumental": 0.93,
+   "duration_s": 446
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

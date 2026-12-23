@@ -1,0 +1,663 @@
+{
+ "date": "2026-12-23",
+ "weekday": 2,
+ "weekday_name": "Quarta",
+ "title": "Quarta · on-call 🔥",
+ "description": "Techno peak time pra segurar o incidente. Pager ligado.",
+ "genres": [
+  "Techno (Peak Time / Driving)",
+  "Hard Techno"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 211,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "5XAXMT2anMeLC0nvVTiIHr",
+   "title": "The Dansant",
+   "artists": [
+    "ANNA"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 126,
+   "camelot": "1A",
+   "energy": 0.74,
+   "instrumental": 0.88,
+   "duration_s": 400
+  },
+  {
+   "n": 2,
+   "id": "7ABBPychvx5iulcR9GfE5H",
+   "title": "Nostromo - Jaceo & Vedic Dublin Remix",
+   "artists": [
+    "Pleasurekraft",
+    "Luigi Rocca",
+    "Jaceo",
+    "Vedic Dublin"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 126,
+   "camelot": "2B",
+   "energy": 0.81,
+   "instrumental": 0.7,
+   "duration_s": 442
+  },
+  {
+   "n": 3,
+   "id": "0VDPu1Ifhkw2dGOxBPOXdJ",
+   "title": "Soul Movement",
+   "artists": [
+    "Spektre"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 126,
+   "camelot": "6A",
+   "energy": 0.97,
+   "instrumental": 0.88,
+   "duration_s": 442
+  },
+  {
+   "n": 4,
+   "id": "5wiq0d7BXkdTrLmA2b2Xze",
+   "title": "Nikta",
+   "artists": [
+    "Ilija Djokovic"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 126,
+   "camelot": "9B",
+   "energy": 0.98,
+   "instrumental": 0.84,
+   "duration_s": 201
+  },
+  {
+   "n": 5,
+   "id": "1sKnTmH07e9bZ0Oyj4XAHp",
+   "title": "Tumbleweed",
+   "artists": [
+    "Victor Ruiz",
+    "Thomas Schumacher"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "9B",
+   "energy": 0.7,
+   "instrumental": 0.93,
+   "duration_s": 525
+  },
+  {
+   "n": 6,
+   "id": "2gauzJG2UlNCWiBP5ppcNc",
+   "title": "Cosmovision",
+   "artists": [
+    "ANNA",
+    "Ravid"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "3B",
+   "energy": 0.76,
+   "instrumental": 0.86,
+   "duration_s": 213
+  },
+  {
+   "n": 7,
+   "id": "1UZZnInmoLyrUGW5fHjWsa",
+   "title": "Change Of Perception - Remix",
+   "artists": [
+    "Monika Kruse"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "9A",
+   "energy": 0.78,
+   "instrumental": 0.92,
+   "duration_s": 504
+  },
+  {
+   "n": 8,
+   "id": "61zvjXCPzIvE8o8JqGh2Us",
+   "title": "Moondance",
+   "artists": [
+    "Ilija Djokovic"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "8B",
+   "energy": 0.81,
+   "instrumental": 0.89,
+   "duration_s": 439
+  },
+  {
+   "n": 9,
+   "id": "6pcdvHK6fhYcrz34LOCa4l",
+   "title": "Illusions",
+   "artists": [
+    "Victor Ruiz"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 129,
+   "camelot": "9B",
+   "energy": 0.79,
+   "instrumental": 0.87,
+   "duration_s": 577
+  },
+  {
+   "n": 10,
+   "id": "76H6wOKIZBFpDASsCGj2oI",
+   "title": "Anker",
+   "artists": [
+    "Thomas Schumacher"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 129,
+   "camelot": "2B",
+   "energy": 0.99,
+   "instrumental": 0.89,
+   "duration_s": 381
+  },
+  {
+   "n": 11,
+   "id": "5JaUpjfZfyZHGdbcleGzdF",
+   "title": "Dune - Wehbba Remix - Mixed",
+   "artists": [
+    "Wehbba",
+    "Stephan Bodzin"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 130,
+   "camelot": "10B",
+   "energy": 0.83,
+   "instrumental": 0.89,
+   "duration_s": 255
+  },
+  {
+   "n": 12,
+   "id": "5RNb3chY426IT0UAFtWJKC",
+   "title": "Indian Summer",
+   "artists": [
+    "Gaga",
+    "Mateo!"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 132,
+   "camelot": "12A",
+   "energy": 0.84,
+   "instrumental": 0.92,
+   "duration_s": 389
+  },
+  {
+   "n": 13,
+   "id": "63FxWnLTk9LcoPwOGdMgWv",
+   "title": "Someday",
+   "artists": [
+    "IDEMI"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 132,
+   "camelot": "4A",
+   "energy": 0.9,
+   "instrumental": 0.83,
+   "duration_s": 228
+  },
+  {
+   "n": 14,
+   "id": "2EHdG8AvxtuZGLk74YQUXt",
+   "title": "Gravity",
+   "artists": [
+    "Space 92"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 132,
+   "camelot": "9B",
+   "energy": 0.91,
+   "instrumental": 0.88,
+   "duration_s": 366
+  },
+  {
+   "n": 15,
+   "id": "2W8WB0WW0Jif7NUUjlFwzC",
+   "title": "Flying High",
+   "artists": [
+    "DJ Jock"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 133,
+   "camelot": "5A",
+   "energy": 0.89,
+   "instrumental": 0.91,
+   "duration_s": 382
+  },
+  {
+   "n": 16,
+   "id": "7qXbtOms03ADxgZTq2Dhzl",
+   "title": "CSE",
+   "artists": [
+    "Reinier Zonneveld",
+    "Andra6"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 133,
+   "camelot": "3B",
+   "energy": 0.93,
+   "instrumental": 0.77,
+   "duration_s": 193
+  },
+  {
+   "n": 17,
+   "id": "6ZftuMfXnFdw8FFcDzmb02",
+   "title": "Prediction",
+   "artists": [
+    "Paxtech"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 133,
+   "camelot": "11B",
+   "energy": 0.95,
+   "instrumental": 0.8,
+   "duration_s": 251
+  },
+  {
+   "n": 18,
+   "id": "54S3MKjVucKgZgG1lcsJg2",
+   "title": "Keep It Moving",
+   "artists": [
+    "Filip Grönlund"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 133,
+   "camelot": "1B",
+   "energy": 0.98,
+   "instrumental": 0.9,
+   "duration_s": 363
+  },
+  {
+   "n": 19,
+   "id": "6t1cMikvuIl8PEYMr5D11i",
+   "title": "Ready For Love",
+   "artists": [
+    "Airwolf Paradise",
+    "Loods"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 133,
+   "camelot": "8B",
+   "energy": 0.99,
+   "instrumental": 0.89,
+   "duration_s": 209
+  },
+  {
+   "n": 20,
+   "id": "6m9y6bdEEdNqJw3wz5CUUB",
+   "title": "Your Mind On Acid",
+   "artists": [
+    "Bart Skils",
+    "Deniz Koyu"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 133,
+   "camelot": "8B",
+   "energy": 0.99,
+   "instrumental": 0.85,
+   "duration_s": 202
+  },
+  {
+   "n": 21,
+   "id": "0y5TkOFhunmosY4krLbKP8",
+   "title": "The Summit",
+   "artists": [
+    "Aio"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 134,
+   "camelot": "8B",
+   "energy": 0.89,
+   "instrumental": 0.8,
+   "duration_s": 391
+  },
+  {
+   "n": 22,
+   "id": "7hNOKF4ddD4LgWMMaa7OTb",
+   "title": "Skin on Skin",
+   "artists": [
+    "Pan-Pot",
+    "Bjurman"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 134,
+   "camelot": "1A",
+   "energy": 0.95,
+   "instrumental": 0.64,
+   "duration_s": 405
+  },
+  {
+   "n": 23,
+   "id": "16ropzZXXah8siudis6WOT",
+   "title": "Dissolution 1",
+   "artists": [
+    "UFO95"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 135,
+   "camelot": "3A",
+   "energy": 0.77,
+   "instrumental": 0.87,
+   "duration_s": 350
+  },
+  {
+   "n": 24,
+   "id": "13YWp1iozoy7YACZsRqRnK",
+   "title": "Humans Love Me",
+   "artists": [
+    "T78"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 135,
+   "camelot": "11B",
+   "energy": 0.87,
+   "instrumental": 0.7,
+   "duration_s": 304
+  },
+  {
+   "n": 25,
+   "id": "1dznoQSE5C6FWSuQR3ULw6",
+   "title": "Prometheus",
+   "artists": [
+    "Thomas Schumacher",
+    "A.D.H.S."
+   ],
+   "genre": "Hard Techno",
+   "bpm": 135,
+   "camelot": "8B",
+   "energy": 0.89,
+   "instrumental": 0.92,
+   "duration_s": 250
+  },
+  {
+   "n": 26,
+   "id": "5NsKiFdhtj7zWTD3lRtS1l",
+   "title": "The Rave",
+   "artists": [
+    "Innervoix",
+    "Fade."
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 135,
+   "camelot": "10B",
+   "energy": 0.98,
+   "instrumental": 0.78,
+   "duration_s": 377
+  },
+  {
+   "n": 27,
+   "id": "3NXi26fG7SFo6v6ZkbxJki",
+   "title": "Ketasilie",
+   "artists": [
+    "Pan-Pot"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 136,
+   "camelot": "10B",
+   "energy": 0.86,
+   "instrumental": 0.9,
+   "duration_s": 251
+  },
+  {
+   "n": 28,
+   "id": "2mbRfE0uDMWBAG0x3I7VCJ",
+   "title": "My Fantasy",
+   "artists": [
+    "Lilly Palmer"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 137,
+   "camelot": "4B",
+   "energy": 0.98,
+   "instrumental": 0.72,
+   "duration_s": 179
+  },
+  {
+   "n": 29,
+   "id": "2OymQXQ7XzTQSQOzQyAbCV",
+   "title": "Soulful",
+   "artists": [
+    "Adam Beyer"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 138,
+   "camelot": "9B",
+   "energy": 0.91,
+   "instrumental": 0.84,
+   "duration_s": 243
+  },
+  {
+   "n": 30,
+   "id": "1blkk2EQrrZCbzEcv3Zg7Q",
+   "title": "Underground",
+   "artists": [
+    "Devid Dega"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 138,
+   "camelot": "9B",
+   "energy": 0.92,
+   "instrumental": 0.9,
+   "duration_s": 183
+  },
+  {
+   "n": 31,
+   "id": "63funfqspAgEvYvOv63BdS",
+   "title": "Dance4Life",
+   "artists": [
+    "Jay Lumen"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 138,
+   "camelot": "8A",
+   "energy": 0.95,
+   "instrumental": 0.89,
+   "duration_s": 252
+  },
+  {
+   "n": 32,
+   "id": "3pxXsEH9mV8bgC5LusaOlp",
+   "title": "Bass Pumpin",
+   "artists": [
+    "PETER PAHN"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 138,
+   "camelot": "3B",
+   "energy": 0.96,
+   "instrumental": 0.8,
+   "duration_s": 221
+  },
+  {
+   "n": 33,
+   "id": "4C5uTLeeH74iom5LMNsHHE",
+   "title": "Talk - Wehbba Remix",
+   "artists": [
+    "ADRIANNA",
+    "Wehbba"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 138,
+   "camelot": "9B",
+   "energy": 0.97,
+   "instrumental": 0.84,
+   "duration_s": 200
+  },
+  {
+   "n": 34,
+   "id": "4ygwPl8XkKgdcU330rowBf",
+   "title": "La Vida Loca",
+   "artists": [
+    "Karla Blum"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 138,
+   "camelot": "11A",
+   "energy": 0.99,
+   "instrumental": 0.82,
+   "duration_s": 183
+  },
+  {
+   "n": 35,
+   "id": "7cgtPKTOFpmr49u2QxRQWO",
+   "title": "Ahebb",
+   "artists": [
+    "Mark Dekoda"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 140,
+   "camelot": "11B",
+   "energy": 0.81,
+   "instrumental": 0.66,
+   "duration_s": 278
+  },
+  {
+   "n": 36,
+   "id": "4fsCl5UwrtxSifjxT4tdTz",
+   "title": "Fantasy",
+   "artists": [
+    "DYEN"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 140,
+   "camelot": "5A",
+   "energy": 0.83,
+   "instrumental": 0.92,
+   "duration_s": 386
+  },
+  {
+   "n": 37,
+   "id": "4UhxekskWFXSv9ik933yBv",
+   "title": "Amor (feat. CERES)",
+   "artists": [
+    "Charlotte de Witte",
+    "CERES"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 140,
+   "camelot": "3B",
+   "energy": 0.94,
+   "instrumental": 0.7,
+   "duration_s": 372
+  },
+  {
+   "n": 38,
+   "id": "0QY95Kx4R8mvsPhnZNhxJy",
+   "title": "Desert Moon",
+   "artists": [
+    "Relinquo",
+    "Alena Noctis"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 140,
+   "camelot": "9B",
+   "energy": 0.94,
+   "instrumental": 0.84,
+   "duration_s": 252
+  },
+  {
+   "n": 39,
+   "id": "7mXuQSgzTE9FIlrKGp3smG",
+   "title": "Tremor",
+   "artists": [
+    "Alan Fitzpatrick"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 140,
+   "camelot": "1B",
+   "energy": 0.97,
+   "instrumental": 0.94,
+   "duration_s": 290
+  },
+  {
+   "n": 40,
+   "id": "6Qo5oIhNTeV2XKLg0MWtvB",
+   "title": "Sakha",
+   "artists": [
+    "Rikhter"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 140,
+   "camelot": "4B",
+   "energy": 0.99,
+   "instrumental": 0.77,
+   "duration_s": 318
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

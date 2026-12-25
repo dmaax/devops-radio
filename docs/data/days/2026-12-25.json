@@ -1,0 +1,669 @@
+{
+ "date": "2026-12-25",
+ "weekday": 4,
+ "weekday_name": "Sexta",
+ "title": "Sexta · sem deploy hoje 🪩",
+ "description": "House, nu disco e indie dance. Ninguém faz deploy na sexta.",
+ "genres": [
+  "House",
+  "Indie Dance",
+  "Jackin House",
+  "Nu Disco / Disco"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 218,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "4aLdT05ippGP0BeEi0fUnp",
+   "title": "Strategien gegen die Endlichkeit (feat. Nils Hoffmann) - NINZE & OKAXY Remix",
+   "artists": [
+    "Kalipo",
+    "Nils Hoffmann",
+    "NINZE & OKAXY"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 112,
+   "camelot": "1A",
+   "energy": 0.54,
+   "instrumental": 0.9,
+   "duration_s": 430
+  },
+  {
+   "n": 2,
+   "id": "66W1rVTnEv86dIkFhoiElg",
+   "title": "Secrets",
+   "artists": [
+    "Regard",
+    "RAYE"
+   ],
+   "genre": "House",
+   "bpm": 119,
+   "camelot": "11A",
+   "energy": 0.77,
+   "instrumental": 0.0,
+   "duration_s": 177
+  },
+  {
+   "n": 3,
+   "id": "3plxwjwJXQ7dyRFzJEyQ9r",
+   "title": "The Sea",
+   "artists": [
+    "Romy"
+   ],
+   "genre": "House",
+   "bpm": 119,
+   "camelot": "9A",
+   "energy": 0.84,
+   "instrumental": 0.34,
+   "duration_s": 191
+  },
+  {
+   "n": 4,
+   "id": "7svWgq5DY2xWlvoQBxO3ng",
+   "title": "Feel Me - Mario Basanov Remix",
+   "artists": [
+    "Millok",
+    "Zigelli",
+    "Mario Basanov"
+   ],
+   "genre": "Nu Disco / Disco",
+   "bpm": 120,
+   "camelot": "4A",
+   "energy": 0.55,
+   "instrumental": 0.62,
+   "duration_s": 491
+  },
+  {
+   "n": 5,
+   "id": "7HxY0rifBb2SakarmZiuK0",
+   "title": "Inner Drum",
+   "artists": [
+    "2fox",
+    "Afronaut Zu",
+    "AMO"
+   ],
+   "genre": "House",
+   "bpm": 120,
+   "camelot": "3B",
+   "energy": 0.62,
+   "instrumental": 0.33,
+   "duration_s": 236
+  },
+  {
+   "n": 6,
+   "id": "6OcMjM58UpFfu9pq2AN9Md",
+   "title": "Blue Dome Escargot",
+   "artists": [
+    "Stereocalypse"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 120,
+   "camelot": "3B",
+   "energy": 0.65,
+   "instrumental": 0.83,
+   "duration_s": 384
+  },
+  {
+   "n": 7,
+   "id": "52eVXfjiqkYiJ9L4DREfGM",
+   "title": "Shut Your Eyes",
+   "artists": [
+    "Dennis Quin"
+   ],
+   "genre": "House",
+   "bpm": 120,
+   "camelot": "3A",
+   "energy": 0.74,
+   "instrumental": 0.84,
+   "duration_s": 304
+  },
+  {
+   "n": 8,
+   "id": "5IekD2T4tweswDLrqZ76K6",
+   "title": "Big Fun",
+   "artists": [
+    "Inner City"
+   ],
+   "genre": "House",
+   "bpm": 120,
+   "camelot": "1A",
+   "energy": 0.98,
+   "instrumental": 0.44,
+   "duration_s": 207
+  },
+  {
+   "n": 9,
+   "id": "6dUYiye3r7MjKJjb6wuwr6",
+   "title": "Changed - Original Mix",
+   "artists": [
+    "Mario & Vidis"
+   ],
+   "genre": "House",
+   "bpm": 121,
+   "camelot": "10B",
+   "energy": 0.71,
+   "instrumental": 0.78,
+   "duration_s": 368
+  },
+  {
+   "n": 10,
+   "id": "1AviIGLRJvvoFs8mOeWNph",
+   "title": "Wait For Love - Eli Escobar Remix",
+   "artists": [
+    "Shaun J. Wright",
+    "Alinka",
+    "Eli Escobar"
+   ],
+   "genre": "House",
+   "bpm": 121,
+   "camelot": "9A",
+   "energy": 0.79,
+   "instrumental": 0.8,
+   "duration_s": 372
+  },
+  {
+   "n": 11,
+   "id": "4idVClXOPTmpnpbAtZ5t3q",
+   "title": "Bedouin Ride - DJ T.'s An Arab Man In New York Remix",
+   "artists": [
+    "DJ T."
+   ],
+   "genre": "Indie Dance",
+   "bpm": 121,
+   "camelot": "4B",
+   "energy": 0.82,
+   "instrumental": 0.86,
+   "duration_s": 407
+  },
+  {
+   "n": 12,
+   "id": "4QVUWECCW3WPs4jZOYOYTQ",
+   "title": "Imagination",
+   "artists": [
+    "Gorgon City",
+    "Katy Menditta"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "5A",
+   "energy": 0.7,
+   "instrumental": 0.0,
+   "duration_s": 218
+  },
+  {
+   "n": 13,
+   "id": "4AHMisy3M4p8uSmUj4PDUZ",
+   "title": "Rust - Midland Remix",
+   "artists": [
+    "Midland",
+    "Akase"
+   ],
+   "genre": "Jackin House",
+   "bpm": 122,
+   "camelot": "1B",
+   "energy": 0.77,
+   "instrumental": 0.77,
+   "duration_s": 412
+  },
+  {
+   "n": 14,
+   "id": "1XW2xWWzIT4pi5GR3qDDJe",
+   "title": "Sacrifice (feat. Bicep)",
+   "artists": [
+    "Simian Mobile Disco"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 122,
+   "camelot": "6A",
+   "energy": 0.83,
+   "instrumental": 0.94,
+   "duration_s": 533
+  },
+  {
+   "n": 15,
+   "id": "5mc6og0DGxGBG5waYmQas7",
+   "title": "Absolute Zero - (Melodic Mix) [Mixed]",
+   "artists": [
+    "Of the Moon"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 122,
+   "camelot": "11B",
+   "energy": 0.88,
+   "instrumental": 0.84,
+   "duration_s": 134
+  },
+  {
+   "n": 16,
+   "id": "6bU5V5LKTHjFB9LvJaH0xH",
+   "title": "Relax Shiva",
+   "artists": [
+    "Red Axes"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 122,
+   "camelot": "7B",
+   "energy": 0.91,
+   "instrumental": 0.5,
+   "duration_s": 236
+  },
+  {
+   "n": 17,
+   "id": "5LEYjEjhJBGj6ohAsv2E3a",
+   "title": "Akroma",
+   "artists": [
+    "jjsojj",
+    "Eduardo Drumn"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 123,
+   "camelot": "11A",
+   "energy": 0.68,
+   "instrumental": 0.82,
+   "duration_s": 451
+  },
+  {
+   "n": 18,
+   "id": "5I3l2Hl7VaOpRGwiqDKDrh",
+   "title": "My Love My Kisses",
+   "artists": [
+    "Chevals"
+   ],
+   "genre": "Jackin House",
+   "bpm": 123,
+   "camelot": "12A",
+   "energy": 0.82,
+   "instrumental": 0.84,
+   "duration_s": 378
+  },
+  {
+   "n": 19,
+   "id": "3dcOinMNb3pbwQ2NfQg6rf",
+   "title": "No Price - Robosonic Remix",
+   "artists": [
+    "Slam Dunk'd",
+    "Chromeo",
+    "ALP"
+   ],
+   "genre": "Jackin House",
+   "bpm": 123,
+   "camelot": "5A",
+   "energy": 0.86,
+   "instrumental": 0.82,
+   "duration_s": 372
+  },
+  {
+   "n": 20,
+   "id": "2gYdkdRAy59oHjcVd2upUP",
+   "title": "Let Me Love You",
+   "artists": [
+    "WEISS"
+   ],
+   "genre": "House",
+   "bpm": 123,
+   "camelot": "8A",
+   "energy": 0.94,
+   "instrumental": 0.01,
+   "duration_s": 198
+  },
+  {
+   "n": 21,
+   "id": "6bswGGSy5ykx3QREsxfy6H",
+   "title": "Whatever Realm",
+   "artists": [
+    "Helsloot"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "3B",
+   "energy": 0.62,
+   "instrumental": 0.89,
+   "duration_s": 207
+  },
+  {
+   "n": 22,
+   "id": "0p1ZIzmiFz7BcdBFmS2wvp",
+   "title": "Dark in Paradise",
+   "artists": [
+    "M0B"
+   ],
+   "genre": "Jackin House",
+   "bpm": 124,
+   "camelot": "9A",
+   "energy": 0.63,
+   "instrumental": 0.52,
+   "duration_s": 420
+  },
+  {
+   "n": 23,
+   "id": "2shwZ0hZAJqTXV52Ojxflz",
+   "title": "Snug Descent - Oliver Koletzki Remix",
+   "artists": [
+    "Channel X"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "6A",
+   "energy": 0.7,
+   "instrumental": 0.21,
+   "duration_s": 439
+  },
+  {
+   "n": 24,
+   "id": "7mHWJZngjV9dNWqY7bSfrG",
+   "title": "HOUSE",
+   "artists": [
+    "Gettoblaster",
+    "Missy"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "9B",
+   "energy": 0.77,
+   "instrumental": 0.83,
+   "duration_s": 342
+  },
+  {
+   "n": 25,
+   "id": "5E69wuJAsNwEbpRDauonSe",
+   "title": "Escape",
+   "artists": [
+    "DT BEAT"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 124,
+   "camelot": "2B",
+   "energy": 0.84,
+   "instrumental": 0.86,
+   "duration_s": 356
+  },
+  {
+   "n": 26,
+   "id": "4nb03UoRNrFqc1T0lF8vW5",
+   "title": "Mambo",
+   "artists": [
+    "Helsloot"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "3A",
+   "energy": 0.9,
+   "instrumental": 0.89,
+   "duration_s": 237
+  },
+  {
+   "n": 27,
+   "id": "33kXRY2IXNhfxGlmUiECkp",
+   "title": "One Love - Nick Curly Remix [2023 Edit]",
+   "artists": [
+    "Monika Kruse",
+    "Robert Owens",
+    "Nick Curly"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "12A",
+   "energy": 0.57,
+   "instrumental": 0.6,
+   "duration_s": 228
+  },
+  {
+   "n": 28,
+   "id": "0h9xxCoXw2LkdJG9pR79RN",
+   "title": "Neutron Dance - Edit",
+   "artists": [
+    "Krystal Klear"
+   ],
+   "genre": "Nu Disco / Disco",
+   "bpm": 125,
+   "camelot": "9B",
+   "energy": 0.84,
+   "instrumental": 0.92,
+   "duration_s": 172
+  },
+  {
+   "n": 29,
+   "id": "0FqA7oKdlZYRcELRUNzCiW",
+   "title": "Thrill Me",
+   "artists": [
+    "Junior Jack"
+   ],
+   "genre": "Jackin House",
+   "bpm": 125,
+   "camelot": "10B",
+   "energy": 0.98,
+   "instrumental": 0.89,
+   "duration_s": 392
+  },
+  {
+   "n": 30,
+   "id": "0VafwV3c0OR8UtMIVYdVph",
+   "title": "2000000 Suns (Original)",
+   "artists": [
+    "King Unique"
+   ],
+   "genre": "Jackin House",
+   "bpm": 126,
+   "camelot": "9A",
+   "energy": 0.68,
+   "instrumental": 0.84,
+   "duration_s": 579
+  },
+  {
+   "n": 31,
+   "id": "00peJ3aD0e55lZKlJd7w91",
+   "title": "THE POWER",
+   "artists": [
+    "DEPARTAMENTO"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 126,
+   "camelot": "3B",
+   "energy": 0.77,
+   "instrumental": 0.91,
+   "duration_s": 187
+  },
+  {
+   "n": 32,
+   "id": "07vA7uS46XpKTYERsq1HBu",
+   "title": "Colombian Soul - Original",
+   "artists": [
+    "D. Ramirez",
+    "Mark Knight"
+   ],
+   "genre": "Jackin House",
+   "bpm": 126,
+   "camelot": "10A",
+   "energy": 0.82,
+   "instrumental": 0.93,
+   "duration_s": 484
+  },
+  {
+   "n": 33,
+   "id": "6X7c1SAvsDFaEEDvqVfsrv",
+   "title": "Reach Out - Radio Edit",
+   "artists": [
+    "The Cube Guys",
+    "Discoplex"
+   ],
+   "genre": "Jackin House",
+   "bpm": 126,
+   "camelot": "3B",
+   "energy": 0.88,
+   "instrumental": 0.71,
+   "duration_s": 202
+  },
+  {
+   "n": 34,
+   "id": "0UoEsEz4Nsr6VCl9Ts38sj",
+   "title": "Broken Mirror - Red Axes Remix, Mixed",
+   "artists": [
+    "Random Factor"
+   ],
+   "genre": "Jackin House",
+   "bpm": 126,
+   "camelot": "9B",
+   "energy": 0.89,
+   "instrumental": 0.59,
+   "duration_s": 434
+  },
+  {
+   "n": 35,
+   "id": "6ADckWSpZYX3g87XJHEib3",
+   "title": "Music All Night Long",
+   "artists": [
+    "Fran Bortolossi"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 126,
+   "camelot": "7B",
+   "energy": 0.95,
+   "instrumental": 0.85,
+   "duration_s": 227
+  },
+  {
+   "n": 36,
+   "id": "2S6Yp0oUifZH2vWkVoRDHJ",
+   "title": "Melted",
+   "artists": [
+    "Brunello"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 127,
+   "camelot": "12A",
+   "energy": 0.52,
+   "instrumental": 0.88,
+   "duration_s": 457
+  },
+  {
+   "n": 37,
+   "id": "6CbcQWMInAZQqJEsqzDn7y",
+   "title": "Deep in Space",
+   "artists": [
+    "Conor Harris",
+    "THEOS"
+   ],
+   "genre": "Jackin House",
+   "bpm": 127,
+   "camelot": "10A",
+   "energy": 0.95,
+   "instrumental": 0.8,
+   "duration_s": 228
+  },
+  {
+   "n": 38,
+   "id": "7h0zhR9KfWiwqQKYp0ikbp",
+   "title": "Altered Nuke",
+   "artists": [
+    "Mr. Ho"
+   ],
+   "genre": "House",
+   "bpm": 128,
+   "camelot": "1B",
+   "energy": 0.57,
+   "instrumental": 0.95,
+   "duration_s": 330
+  },
+  {
+   "n": 39,
+   "id": "0mlenQfjG0r8ZhMKtcaNQc",
+   "title": "La Banda 2022 - Hard Cubed Mix",
+   "artists": [
+    "The Cube Guys"
+   ],
+   "genre": "Jackin House",
+   "bpm": 128,
+   "camelot": "9B",
+   "energy": 0.65,
+   "instrumental": 0.92,
+   "duration_s": 305
+  },
+  {
+   "n": 40,
+   "id": "2qx25oHcOvFcV57gF6vGVz",
+   "title": "Ocean Panorama - 4 A​.​M. Mix",
+   "artists": [
+    "Breezy S"
+   ],
+   "genre": "House",
+   "bpm": 128,
+   "camelot": "6B",
+   "energy": 0.98,
+   "instrumental": 0.91,
+   "duration_s": 376
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}

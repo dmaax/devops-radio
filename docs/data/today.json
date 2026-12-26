@@ -1,599 +1,607 @@
 {
- "date": "2026-12-25",
- "weekday": 4,
- "weekday_name": "Sexta",
- "title": "Sexta · sem deploy hoje 🪩",
- "description": "House, nu disco e indie dance. Ninguém faz deploy na sexta.",
+ "date": "2026-12-26",
+ "weekday": 5,
+ "weekday_name": "Sábado",
+ "title": "Sábado · side project 🛠️",
+ "description": "Ambient, electronica e downtempo pro projeto pessoal.",
  "genres": [
-  "House",
-  "Indie Dance",
-  "Jackin House",
-  "Nu Disco / Disco"
+  "Downtempo",
+  "Ambient",
+  "Electronica"
  ],
  "playlist_name": "DevOps Radio",
  "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
  "repo_url": "github.com/dmaax/devops-radio",
- "duration_min": 218,
+ "duration_min": 268,
  "tracks": [
   {
    "n": 1,
-   "id": "4aLdT05ippGP0BeEi0fUnp",
-   "title": "Strategien gegen die Endlichkeit (feat. Nils Hoffmann) - NINZE & OKAXY Remix",
+   "id": "3xKrUVtiOEiSAtXoWrRzda",
+   "title": "Showing Up",
    "artists": [
-    "Kalipo",
-    "Nils Hoffmann",
-    "NINZE & OKAXY"
+    "marine eyes",
+    "sleep school"
    ],
-   "genre": "Indie Dance",
-   "bpm": 112,
-   "camelot": "1A",
-   "energy": 0.54,
-   "instrumental": 0.9,
-   "duration_s": 430
+   "genre": "Ambient",
+   "bpm": 67,
+   "camelot": "12B",
+   "energy": 0.07,
+   "instrumental": 0.96,
+   "duration_s": 193
   },
   {
    "n": 2,
-   "id": "66W1rVTnEv86dIkFhoiElg",
-   "title": "Secrets",
+   "id": "58ZNBQEy5XbMyGiARiRBQQ",
+   "title": "Where the Light Rests (for Chris)",
    "artists": [
-    "Regard",
-    "RAYE"
+    "inamomentimalive",
+    "Simon Wester",
+    "We Dream of Eden",
+    "Raphah"
    ],
-   "genre": "House",
-   "bpm": 119,
-   "camelot": "11A",
-   "energy": 0.77,
-   "instrumental": 0.0,
-   "duration_s": 177
+   "genre": "Ambient",
+   "bpm": 71,
+   "camelot": "10B",
+   "energy": 0.15,
+   "instrumental": 0.9,
+   "duration_s": 222
   },
   {
    "n": 3,
-   "id": "3plxwjwJXQ7dyRFzJEyQ9r",
-   "title": "The Sea",
+   "id": "25mGmkpFpSIV1LbS9vlPdr",
+   "title": "Will I Know",
    "artists": [
-    "Romy"
+    "Batu Boris"
    ],
-   "genre": "House",
-   "bpm": 119,
-   "camelot": "9A",
-   "energy": 0.84,
-   "instrumental": 0.34,
-   "duration_s": 191
+   "genre": "Downtempo",
+   "bpm": 77,
+   "camelot": "5A",
+   "energy": 0.35,
+   "instrumental": 0.36,
+   "duration_s": 220
   },
   {
    "n": 4,
-   "id": "7svWgq5DY2xWlvoQBxO3ng",
-   "title": "Feel Me - Mario Basanov Remix",
+   "id": "4Rurt1GAhFXxlgN2gKqlzl",
+   "title": "Forbidden Orchard",
    "artists": [
-    "Millok",
-    "Zigelli",
-    "Mario Basanov"
+    "Coss"
    ],
-   "genre": "Nu Disco / Disco",
-   "bpm": 120,
-   "camelot": "4A",
-   "energy": 0.55,
-   "instrumental": 0.62,
-   "duration_s": 491
+   "genre": "Downtempo",
+   "bpm": 89,
+   "camelot": "11A",
+   "energy": 0.51,
+   "instrumental": 0.77,
+   "duration_s": 475
   },
   {
    "n": 5,
-   "id": "7HxY0rifBb2SakarmZiuK0",
-   "title": "Inner Drum",
+   "id": "06ihxcHC90rPqkkColGWYk",
+   "title": "Old Chap - Billy Caso's Pineapple Remix",
    "artists": [
-    "2fox",
-    "Afronaut Zu",
-    "AMO"
+    "Ninze",
+    "BC"
    ],
-   "genre": "House",
-   "bpm": 120,
-   "camelot": "3B",
-   "energy": 0.62,
-   "instrumental": 0.33,
-   "duration_s": 236
+   "genre": "Downtempo",
+   "bpm": 90,
+   "camelot": "7B",
+   "energy": 0.64,
+   "instrumental": 0.74,
+   "duration_s": 427
   },
   {
    "n": 6,
-   "id": "6OcMjM58UpFfu9pq2AN9Md",
-   "title": "Blue Dome Escargot",
+   "id": "1BP5NDRTEVli6eTmyYXYTU",
+   "title": "Wichtig - Christopher Schwarzwalder Remix",
    "artists": [
-    "Stereocalypse"
+    "Niju",
+    "Ninze",
+    "Christopher Schwarzwälder",
+    "Ringo Chambre"
    ],
-   "genre": "Indie Dance",
-   "bpm": 120,
-   "camelot": "3B",
-   "energy": 0.65,
-   "instrumental": 0.83,
-   "duration_s": 384
+   "genre": "Downtempo",
+   "bpm": 91,
+   "camelot": "10A",
+   "energy": 0.58,
+   "instrumental": 0.82,
+   "duration_s": 327
   },
   {
    "n": 7,
-   "id": "52eVXfjiqkYiJ9L4DREfGM",
-   "title": "Shut Your Eyes",
+   "id": "6fFuIZQwGgPkOCMT4mDOP4",
+   "title": "Naichingeru - Landhouse Remix",
    "artists": [
-    "Dennis Quin"
+    "Malü",
+    "MinusStunden",
+    "Landhouse"
    ],
-   "genre": "House",
-   "bpm": 120,
-   "camelot": "3A",
-   "energy": 0.74,
-   "instrumental": 0.84,
-   "duration_s": 304
+   "genre": "Downtempo",
+   "bpm": 93,
+   "camelot": "8A",
+   "energy": 0.34,
+   "instrumental": 0.65,
+   "duration_s": 511
   },
   {
    "n": 8,
-   "id": "5IekD2T4tweswDLrqZ76K6",
-   "title": "Big Fun",
+   "id": "2HBngw4MJdqR1jBCtQ2Ocb",
+   "title": "Camino en Llamas - Steffen Kirchhoff Revision",
    "artists": [
-    "Inner City"
+    "Lagartijeando",
+    "Steffen Kirchhoff"
    ],
-   "genre": "House",
-   "bpm": 120,
-   "camelot": "1A",
-   "energy": 0.98,
-   "instrumental": 0.44,
-   "duration_s": 207
+   "genre": "Downtempo",
+   "bpm": 93,
+   "camelot": "9A",
+   "energy": 0.53,
+   "instrumental": 0.45,
+   "duration_s": 427
   },
   {
    "n": 9,
-   "id": "6dUYiye3r7MjKJjb6wuwr6",
-   "title": "Changed - Original Mix",
+   "id": "5g6rv2sHKufmiJZVlpsgxo",
+   "title": "Cosmic Sex",
    "artists": [
-    "Mario & Vidis"
+    "ÜNAM"
    ],
-   "genre": "House",
-   "bpm": 121,
-   "camelot": "10B",
-   "energy": 0.71,
-   "instrumental": 0.78,
-   "duration_s": 368
+   "genre": "Downtempo",
+   "bpm": 93,
+   "camelot": "6A",
+   "energy": 0.67,
+   "instrumental": 0.91,
+   "duration_s": 458
   },
   {
    "n": 10,
-   "id": "1AviIGLRJvvoFs8mOeWNph",
-   "title": "Wait For Love - Eli Escobar Remix",
+   "id": "7afB9uuN1t1UQArknKHaBh",
+   "title": "Night Wind",
    "artists": [
-    "Shaun J. Wright",
-    "Alinka",
-    "Eli Escobar"
+    "islandman"
    ],
-   "genre": "House",
-   "bpm": 121,
-   "camelot": "9A",
-   "energy": 0.79,
-   "instrumental": 0.8,
-   "duration_s": 372
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "5A",
+   "energy": 0.33,
+   "instrumental": 0.9,
+   "duration_s": 253
   },
   {
    "n": 11,
-   "id": "4idVClXOPTmpnpbAtZ5t3q",
-   "title": "Bedouin Ride - DJ T.'s An Arab Man In New York Remix",
+   "id": "6ePUm5MgNrKbfAP2F1eyvm",
+   "title": "Natare",
    "artists": [
-    "DJ T."
+    "Wide Awake"
    ],
-   "genre": "Indie Dance",
-   "bpm": 121,
-   "camelot": "4B",
-   "energy": 0.82,
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "9B",
+   "energy": 0.48,
    "instrumental": 0.86,
-   "duration_s": 407
+   "duration_s": 450
   },
   {
    "n": 12,
-   "id": "4QVUWECCW3WPs4jZOYOYTQ",
-   "title": "Imagination",
+   "id": "6IqByC2vpRlI3hPk0wNwCs",
+   "title": "Prometheus",
    "artists": [
-    "Gorgon City",
-    "Katy Menditta"
+    "Hvitling",
+    "Kapoor"
    ],
-   "genre": "House",
-   "bpm": 122,
-   "camelot": "5A",
-   "energy": 0.7,
-   "instrumental": 0.0,
-   "duration_s": 218
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "8A",
+   "energy": 0.56,
+   "instrumental": 0.81,
+   "duration_s": 531
   },
   {
    "n": 13,
-   "id": "4AHMisy3M4p8uSmUj4PDUZ",
-   "title": "Rust - Midland Remix",
+   "id": "2R5NHz3vDraelrvXilOu5E",
+   "title": "Some God Ruled It",
    "artists": [
-    "Midland",
-    "Akase"
+    "Omerar Nanda"
    ],
-   "genre": "Jackin House",
-   "bpm": 122,
-   "camelot": "1B",
-   "energy": 0.77,
-   "instrumental": 0.77,
-   "duration_s": 412
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "9B",
+   "energy": 0.67,
+   "instrumental": 0.51,
+   "duration_s": 440
   },
   {
    "n": 14,
-   "id": "1XW2xWWzIT4pi5GR3qDDJe",
-   "title": "Sacrifice (feat. Bicep)",
+   "id": "4ssNM8cQStlQn7U2ZdEk2D",
+   "title": "Hikâye",
    "artists": [
-    "Simian Mobile Disco"
+    "Santi & Tuğçe",
+    "Tuğçe Kurtiş"
    ],
-   "genre": "Indie Dance",
-   "bpm": 122,
-   "camelot": "6A",
-   "energy": 0.83,
-   "instrumental": 0.94,
-   "duration_s": 533
+   "genre": "Downtempo",
+   "bpm": 97,
+   "camelot": "3B",
+   "energy": 0.57,
+   "instrumental": 0.86,
+   "duration_s": 466
   },
   {
    "n": 15,
-   "id": "5mc6og0DGxGBG5waYmQas7",
-   "title": "Absolute Zero - (Melodic Mix) [Mixed]",
+   "id": "2adYTa8oRiMXaxkVKquYhq",
+   "title": "Paradize feat LaNó",
    "artists": [
-    "Of the Moon"
+    "Kleintierschaukel"
    ],
-   "genre": "Indie Dance",
-   "bpm": 122,
-   "camelot": "11B",
-   "energy": 0.88,
-   "instrumental": 0.84,
-   "duration_s": 134
+   "genre": "Downtempo",
+   "bpm": 99,
+   "camelot": "11A",
+   "energy": 0.42,
+   "instrumental": 0.69,
+   "duration_s": 443
   },
   {
    "n": 16,
-   "id": "6bU5V5LKTHjFB9LvJaH0xH",
-   "title": "Relax Shiva",
+   "id": "7HcR8bE0EMzloJg8K34I0i",
+   "title": "Shh",
    "artists": [
-    "Red Axes"
+    "Riyoon"
    ],
-   "genre": "Indie Dance",
-   "bpm": 122,
-   "camelot": "7B",
-   "energy": 0.91,
-   "instrumental": 0.5,
-   "duration_s": 236
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "3B",
+   "energy": 0.32,
+   "instrumental": 0.92,
+   "duration_s": 384
   },
   {
    "n": 17,
-   "id": "5LEYjEjhJBGj6ohAsv2E3a",
-   "title": "Akroma",
+   "id": "3x0QW4Oyqn4NRVrXAbhLeI",
+   "title": "A Clone Is a Clone",
    "artists": [
-    "jjsojj",
-    "Eduardo Drumn"
+    "Acid Pauli"
    ],
-   "genre": "Indie Dance",
-   "bpm": 123,
-   "camelot": "11A",
-   "energy": 0.68,
-   "instrumental": 0.82,
-   "duration_s": 451
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "10B",
+   "energy": 0.33,
+   "instrumental": 0.59,
+   "duration_s": 440
   },
   {
    "n": 18,
-   "id": "5I3l2Hl7VaOpRGwiqDKDrh",
-   "title": "My Love My Kisses",
+   "id": "2mVTTmAPXOK7O9qFoPnPdA",
+   "title": "My Love for You - Wanduta Remix - Mixed",
    "artists": [
-    "Chevals"
+    "Jiony",
+    "Wanduta"
    ],
-   "genre": "Jackin House",
-   "bpm": 123,
-   "camelot": "12A",
-   "energy": 0.82,
-   "instrumental": 0.84,
-   "duration_s": 378
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "5A",
+   "energy": 0.42,
+   "instrumental": 0.69,
+   "duration_s": 218
   },
   {
    "n": 19,
-   "id": "3dcOinMNb3pbwQ2NfQg6rf",
-   "title": "No Price - Robosonic Remix",
+   "id": "3RTDqBKNPNwCwbxXiTldtJ",
+   "title": "Inevitable Ending - Viken Arman & Goldcap Remix",
    "artists": [
-    "Slam Dunk'd",
-    "Chromeo",
-    "ALP"
+    "Armen Miran",
+    "Goldcap",
+    "Hraach",
+    "Viken Arman"
    ],
-   "genre": "Jackin House",
-   "bpm": 123,
-   "camelot": "5A",
-   "energy": 0.86,
-   "instrumental": 0.82,
-   "duration_s": 372
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "3A",
+   "energy": 0.48,
+   "instrumental": 0.83,
+   "duration_s": 861
   },
   {
    "n": 20,
-   "id": "2gYdkdRAy59oHjcVd2upUP",
-   "title": "Let Me Love You",
+   "id": "5g8TGKHq822qRCQ9FdAuNq",
+   "title": "Una Luna Para Dos - Coss & Iorie Crying for Shibuya Remix",
    "artists": [
-    "WEISS"
+    "Rapossa",
+    "Maricha",
+    "Coss",
+    "Iorie"
    ],
-   "genre": "House",
-   "bpm": 123,
-   "camelot": "8A",
-   "energy": 0.94,
-   "instrumental": 0.01,
-   "duration_s": 198
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "11A",
+   "energy": 0.53,
+   "instrumental": 0.83,
+   "duration_s": 600
   },
   {
    "n": 21,
-   "id": "6bswGGSy5ykx3QREsxfy6H",
-   "title": "Whatever Realm",
+   "id": "1wEkPH6QILKV5sN4omkeaH",
+   "title": "Breathing Fire",
    "artists": [
-    "Helsloot"
+    "The Oddness"
    ],
-   "genre": "House",
-   "bpm": 124,
-   "camelot": "3B",
-   "energy": 0.62,
-   "instrumental": 0.89,
-   "duration_s": 207
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "1B",
+   "energy": 0.55,
+   "instrumental": 0.87,
+   "duration_s": 478
   },
   {
    "n": 22,
-   "id": "0p1ZIzmiFz7BcdBFmS2wvp",
-   "title": "Dark in Paradise",
+   "id": "3Zd2ftk9ymlqsRXq6Ymb9R",
+   "title": "Corriente",
    "artists": [
-    "M0B"
+    "Kermesse"
    ],
-   "genre": "Jackin House",
-   "bpm": 124,
+   "genre": "Downtempo",
+   "bpm": 100,
    "camelot": "9A",
-   "energy": 0.63,
-   "instrumental": 0.52,
-   "duration_s": 420
+   "energy": 0.56,
+   "instrumental": 0.85,
+   "duration_s": 362
   },
   {
    "n": 23,
-   "id": "2shwZ0hZAJqTXV52Ojxflz",
-   "title": "Snug Descent - Oliver Koletzki Remix",
+   "id": "61nb5mXIZfiVK31cf4UfZ8",
+   "title": "Flames",
    "artists": [
-    "Channel X"
+    "Rapossa"
    ],
-   "genre": "House",
-   "bpm": 124,
-   "camelot": "6A",
-   "energy": 0.7,
-   "instrumental": 0.21,
-   "duration_s": 439
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "10A",
+   "energy": 0.59,
+   "instrumental": 0.87,
+   "duration_s": 413
   },
   {
    "n": 24,
-   "id": "7mHWJZngjV9dNWqY7bSfrG",
-   "title": "HOUSE",
+   "id": "7bdsGPtlKOzfm8GEzFvSQ7",
+   "title": "Humans",
    "artists": [
-    "Gettoblaster",
-    "Missy"
+    "Aykut Bilir"
    ],
-   "genre": "House",
-   "bpm": 124,
-   "camelot": "9B",
-   "energy": 0.77,
-   "instrumental": 0.83,
-   "duration_s": 342
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "3A",
+   "energy": 0.6,
+   "instrumental": 0.77,
+   "duration_s": 463
   },
   {
    "n": 25,
-   "id": "5E69wuJAsNwEbpRDauonSe",
-   "title": "Escape",
+   "id": "1gcqDR3H534SZtLzefRTq9",
+   "title": "Milonga",
    "artists": [
-    "DT BEAT"
+    "Ibu Selva"
    ],
-   "genre": "Indie Dance",
-   "bpm": 124,
-   "camelot": "2B",
-   "energy": 0.84,
-   "instrumental": 0.86,
-   "duration_s": 356
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "4A",
+   "energy": 0.6,
+   "instrumental": 0.84,
+   "duration_s": 419
   },
   {
    "n": 26,
-   "id": "4nb03UoRNrFqc1T0lF8vW5",
-   "title": "Mambo",
+   "id": "1gjluzeZAz7zguiuiv8Vug",
+   "title": "Our Mutual Friend",
    "artists": [
-    "Helsloot"
+    "Iorie",
+    "Coss",
+    "Xique-Xique"
    ],
-   "genre": "House",
-   "bpm": 124,
-   "camelot": "3A",
-   "energy": 0.9,
+   "genre": "Downtempo",
+   "bpm": 101,
+   "camelot": "9A",
+   "energy": 0.41,
    "instrumental": 0.89,
-   "duration_s": 237
+   "duration_s": 480
   },
   {
    "n": 27,
-   "id": "33kXRY2IXNhfxGlmUiECkp",
-   "title": "One Love - Nick Curly Remix [2023 Edit]",
+   "id": "7xD05fdhUb6LNfS2XIKnVl",
+   "title": "Jumanji - Discoshaman , Alvaro Suarez Remix",
    "artists": [
-    "Monika Kruse",
-    "Robert Owens",
-    "Nick Curly"
+    "Lemurian",
+    "Carlita",
+    "Alvaro Suarez",
+    "Discoshaman"
    ],
-   "genre": "House",
-   "bpm": 125,
-   "camelot": "12A",
-   "energy": 0.57,
-   "instrumental": 0.6,
-   "duration_s": 228
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "11A",
+   "energy": 0.33,
+   "instrumental": 0.69,
+   "duration_s": 518
   },
   {
    "n": 28,
-   "id": "0h9xxCoXw2LkdJG9pR79RN",
-   "title": "Neutron Dance - Edit",
+   "id": "4tRAIn1xK7LsCED0dU0qh3",
+   "title": "Path of Nuwa",
    "artists": [
-    "Krystal Klear"
+    "Trippin Jaguar"
    ],
-   "genre": "Nu Disco / Disco",
-   "bpm": 125,
-   "camelot": "9B",
-   "energy": 0.84,
-   "instrumental": 0.92,
-   "duration_s": 172
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "8A",
+   "energy": 0.44,
+   "instrumental": 0.9,
+   "duration_s": 384
   },
   {
    "n": 29,
-   "id": "0FqA7oKdlZYRcELRUNzCiW",
-   "title": "Thrill Me",
+   "id": "4Ba7QTBMUMYZMZUZery7X1",
+   "title": "Try Again",
    "artists": [
-    "Junior Jack"
+    "Lorikeet"
    ],
-   "genre": "Jackin House",
-   "bpm": 125,
-   "camelot": "10B",
-   "energy": 0.98,
-   "instrumental": 0.89,
-   "duration_s": 392
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "9B",
+   "energy": 0.46,
+   "instrumental": 0.93,
+   "duration_s": 365
   },
   {
    "n": 30,
-   "id": "0VafwV3c0OR8UtMIVYdVph",
-   "title": "2000000 Suns (Original)",
+   "id": "4ppf6LnU54wnSr5IvhDyB6",
+   "title": "Fake Animal",
    "artists": [
-    "King Unique"
+    "Ouhana"
    ],
-   "genre": "Jackin House",
-   "bpm": 126,
-   "camelot": "9A",
-   "energy": 0.68,
-   "instrumental": 0.84,
-   "duration_s": 579
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "6A",
+   "energy": 0.46,
+   "instrumental": 0.9,
+   "duration_s": 364
   },
   {
    "n": 31,
-   "id": "00peJ3aD0e55lZKlJd7w91",
-   "title": "THE POWER",
+   "id": "2B6wA8VlqHNX78BmwlxMiL",
+   "title": "Airdust",
    "artists": [
-    "DEPARTAMENTO"
+    "Latteo",
+    "Valeriya",
+    "Xande (IT)"
    ],
-   "genre": "Indie Dance",
-   "bpm": 126,
-   "camelot": "3B",
-   "energy": 0.77,
-   "instrumental": 0.91,
-   "duration_s": 187
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "7A",
+   "energy": 0.56,
+   "instrumental": 0.78,
+   "duration_s": 425
   },
   {
    "n": 32,
-   "id": "07vA7uS46XpKTYERsq1HBu",
-   "title": "Colombian Soul - Original",
+   "id": "1DxNiNCZOy3QqJHFwD7l4O",
+   "title": "TV Ende",
    "artists": [
-    "D. Ramirez",
-    "Mark Knight"
+    "Kleintierschaukel"
    ],
-   "genre": "Jackin House",
-   "bpm": 126,
-   "camelot": "10A",
-   "energy": 0.82,
-   "instrumental": 0.93,
-   "duration_s": 484
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "8A",
+   "energy": 0.56,
+   "instrumental": 0.84,
+   "duration_s": 414
   },
   {
    "n": 33,
-   "id": "6X7c1SAvsDFaEEDvqVfsrv",
-   "title": "Reach Out - Radio Edit",
+   "id": "6bUbYsviBSPJXRZLClY54A",
+   "title": "Bazaar",
    "artists": [
-    "The Cube Guys",
-    "Discoplex"
+    "Elfenberg"
    ],
-   "genre": "Jackin House",
-   "bpm": 126,
-   "camelot": "3B",
-   "energy": 0.88,
-   "instrumental": 0.71,
-   "duration_s": 202
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "4A",
+   "energy": 0.6,
+   "instrumental": 0.92,
+   "duration_s": 433
   },
   {
    "n": 34,
-   "id": "0UoEsEz4Nsr6VCl9Ts38sj",
-   "title": "Broken Mirror - Red Axes Remix, Mixed",
+   "id": "6h9hFUtByNVXbD9OS2xPRI",
+   "title": "Slovakia - Timboletti Remix",
    "artists": [
-    "Random Factor"
+    "Pophop",
+    "Timboletti"
    ],
-   "genre": "Jackin House",
-   "bpm": 126,
-   "camelot": "9B",
-   "energy": 0.89,
-   "instrumental": 0.59,
-   "duration_s": 434
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "11B",
+   "energy": 0.6,
+   "instrumental": 0.79,
+   "duration_s": 420
   },
   {
    "n": 35,
-   "id": "6ADckWSpZYX3g87XJHEib3",
-   "title": "Music All Night Long",
+   "id": "5mGLvB4tDi1zZMEjCzjcbj",
+   "title": "Spiralized",
    "artists": [
-    "Fran Bortolossi"
+    "Seamoon"
    ],
-   "genre": "Indie Dance",
-   "bpm": 126,
-   "camelot": "7B",
-   "energy": 0.95,
-   "instrumental": 0.85,
-   "duration_s": 227
+   "genre": "Downtempo",
+   "bpm": 104,
+   "camelot": "12A",
+   "energy": 0.65,
+   "instrumental": 0.87,
+   "duration_s": 511
   },
   {
    "n": 36,
-   "id": "2S6Yp0oUifZH2vWkVoRDHJ",
-   "title": "Melted",
+   "id": "3OiltpO4AcqtXGUpfcYho2",
+   "title": "Nothing It Can",
    "artists": [
-    "Brunello"
+    "Helios"
    ],
-   "genre": "Indie Dance",
-   "bpm": 127,
-   "camelot": "12A",
-   "energy": 0.52,
-   "instrumental": 0.88,
-   "duration_s": 457
+   "genre": "Ambient",
+   "bpm": 110,
+   "camelot": "3B",
+   "energy": 0.24,
+   "instrumental": 0.9,
+   "duration_s": 288
   },
   {
    "n": 37,
-   "id": "6CbcQWMInAZQqJEsqzDn7y",
-   "title": "Deep in Space",
+   "id": "6brTu7TkwXtFMjQgcxkMA4",
+   "title": "L",
    "artists": [
-    "Conor Harris",
-    "THEOS"
+    "Tycho"
    ],
-   "genre": "Jackin House",
-   "bpm": 127,
-   "camelot": "10A",
-   "energy": 0.95,
-   "instrumental": 0.8,
-   "duration_s": 228
+   "genre": "Downtempo",
+   "bpm": 114,
+   "camelot": "4A",
+   "energy": 0.66,
+   "instrumental": 0.89,
+   "duration_s": 278
   },
   {
    "n": 38,
-   "id": "7h0zhR9KfWiwqQKYp0ikbp",
-   "title": "Altered Nuke",
+   "id": "5cZva2sFzjPzbSs0x0FVXP",
+   "title": "Quixotic",
    "artists": [
-    "Mr. Ho"
+    "M|O|O|N"
    ],
-   "genre": "House",
-   "bpm": 128,
-   "camelot": "1B",
-   "energy": 0.57,
-   "instrumental": 0.95,
-   "duration_s": 330
+   "genre": "Electronica",
+   "bpm": 118,
+   "camelot": "8B",
+   "energy": 0.45,
+   "instrumental": 0.88,
+   "duration_s": 346
   },
   {
    "n": 39,
-   "id": "0mlenQfjG0r8ZhMKtcaNQc",
-   "title": "La Banda 2022 - Hard Cubed Mix",
+   "id": "0nPZ5ejTj3REuXNz4t8qCp",
+   "title": "Citra Talugmai",
    "artists": [
-    "The Cube Guys"
+    "Lofi Waifu"
    ],
-   "genre": "Jackin House",
-   "bpm": 128,
-   "camelot": "9B",
-   "energy": 0.65,
-   "instrumental": 0.92,
-   "duration_s": 305
+   "genre": "Electronica",
+   "bpm": 120,
+   "camelot": "8A",
+   "energy": 0.68,
+   "instrumental": 0.62,
+   "duration_s": 165
   },
   {
    "n": 40,
-   "id": "2qx25oHcOvFcV57gF6vGVz",
-   "title": "Ocean Panorama - 4 A​.​M. Mix",
+   "id": "58Hx7MF7XZ4oe8WTZUOA4Q",
+   "title": "Paris Is For Lovers (My Love) - Edit",
    "artists": [
-    "Breezy S"
+    "Terranova",
+    "Tomas Høffding"
    ],
-   "genre": "House",
-   "bpm": 128,
-   "camelot": "6B",
-   "energy": 0.98,
-   "instrumental": 0.91,
-   "duration_s": 376
+   "genre": "Downtempo",
+   "bpm": 123,
+   "camelot": "7A",
+   "energy": 0.59,
+   "instrumental": 0.59,
+   "duration_s": 205
   }
  ],
  "week": [

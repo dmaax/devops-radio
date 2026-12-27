@@ -1,607 +1,611 @@
 {
- "date": "2026-12-26",
- "weekday": 5,
- "weekday_name": "Sábado",
- "title": "Sábado · side project 🛠️",
+ "date": "2026-12-27",
+ "weekday": 6,
+ "weekday_name": "Domingo",
+ "title": "Domingo · side project 🛠️",
  "description": "Ambient, electronica e downtempo pro projeto pessoal.",
  "genres": [
   "Downtempo",
-  "Ambient",
-  "Electronica"
+  "Electronica",
+  "Ambient"
  ],
  "playlist_name": "DevOps Radio",
  "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
  "repo_url": "github.com/dmaax/devops-radio",
- "duration_min": 268,
+ "duration_min": 243,
  "tracks": [
   {
    "n": 1,
-   "id": "3xKrUVtiOEiSAtXoWrRzda",
-   "title": "Showing Up",
+   "id": "3LqQJYUqxRFpX3tnvIsGGh",
+   "title": "Parallel 7",
    "artists": [
-    "marine eyes",
-    "sleep school"
+    "Four Tet"
    ],
-   "genre": "Ambient",
-   "bpm": 67,
-   "camelot": "12B",
-   "energy": 0.07,
-   "instrumental": 0.96,
-   "duration_s": 193
+   "genre": "Electronica",
+   "bpm": 78,
+   "camelot": "3A",
+   "energy": 0.49,
+   "instrumental": 0.68,
+   "duration_s": 343
   },
   {
    "n": 2,
-   "id": "58ZNBQEy5XbMyGiARiRBQQ",
-   "title": "Where the Light Rests (for Chris)",
+   "id": "6FLwmdmW77N1Pxb1aWsZmO",
+   "title": "Only Time",
    "artists": [
-    "inamomentimalive",
-    "Simon Wester",
-    "We Dream of Eden",
-    "Raphah"
+    "Enya"
    ],
    "genre": "Ambient",
-   "bpm": 71,
-   "camelot": "10B",
-   "energy": 0.15,
-   "instrumental": 0.9,
-   "duration_s": 222
+   "bpm": 83,
+   "camelot": "5B",
+   "energy": 0.25,
+   "instrumental": 0.66,
+   "duration_s": 219
   },
   {
    "n": 3,
-   "id": "25mGmkpFpSIV1LbS9vlPdr",
-   "title": "Will I Know",
+   "id": "3OnCoE99NLRq5KAHG7Li7P",
+   "title": "Land Between the Rivers",
    "artists": [
-    "Batu Boris"
+    "Batu Ozer"
    ],
    "genre": "Downtempo",
-   "bpm": 77,
-   "camelot": "5A",
-   "energy": 0.35,
-   "instrumental": 0.36,
-   "duration_s": 220
+   "bpm": 83,
+   "camelot": "8A",
+   "energy": 0.59,
+   "instrumental": 0.89,
+   "duration_s": 645
   },
   {
    "n": 4,
-   "id": "4Rurt1GAhFXxlgN2gKqlzl",
-   "title": "Forbidden Orchard",
+   "id": "4VxaUj96W2jw9UOtKHu51p",
+   "title": "Goodbye",
    "artists": [
-    "Coss"
+    "Apparat",
+    "Soap&Skin"
    ],
-   "genre": "Downtempo",
-   "bpm": 89,
-   "camelot": "11A",
-   "energy": 0.51,
-   "instrumental": 0.77,
-   "duration_s": 475
+   "genre": "Electronica",
+   "bpm": 87,
+   "camelot": "12A",
+   "energy": 0.46,
+   "instrumental": 0.59,
+   "duration_s": 257
   },
   {
    "n": 5,
-   "id": "06ihxcHC90rPqkkColGWYk",
-   "title": "Old Chap - Billy Caso's Pineapple Remix",
+   "id": "1IApuzXhafsVkrijOUUhVt",
+   "title": "Ordel",
    "artists": [
-    "Ninze",
-    "BC"
+    "Parra for Cuva",
+    "Beau Diako",
+    "Kyson"
    ],
    "genre": "Downtempo",
    "bpm": 90,
-   "camelot": "7B",
-   "energy": 0.64,
-   "instrumental": 0.74,
-   "duration_s": 427
+   "camelot": "1B",
+   "energy": 0.57,
+   "instrumental": 0.86,
+   "duration_s": 259
   },
   {
    "n": 6,
-   "id": "1BP5NDRTEVli6eTmyYXYTU",
-   "title": "Wichtig - Christopher Schwarzwalder Remix",
+   "id": "2E5Rl8A8UexeWU7raWR3Sa",
+   "title": "Peace Green",
    "artists": [
-    "Niju",
-    "Ninze",
-    "Christopher Schwarzwälder",
-    "Ringo Chambre"
+    "thds"
    ],
    "genre": "Downtempo",
-   "bpm": 91,
-   "camelot": "10A",
-   "energy": 0.58,
-   "instrumental": 0.82,
-   "duration_s": 327
+   "bpm": 92,
+   "camelot": "9B",
+   "energy": 0.4,
+   "instrumental": 0.79,
+   "duration_s": 197
   },
   {
    "n": 7,
-   "id": "6fFuIZQwGgPkOCMT4mDOP4",
-   "title": "Naichingeru - Landhouse Remix",
+   "id": "74ZKBDhm9wJSZLs28hGTYu",
+   "title": "Introspective - Xique Xique Remix",
    "artists": [
-    "Malü",
-    "MinusStunden",
-    "Landhouse"
+    "Luca Musto",
+    "Xique-Xique"
    ],
    "genre": "Downtempo",
    "bpm": 93,
-   "camelot": "8A",
-   "energy": 0.34,
-   "instrumental": 0.65,
-   "duration_s": 511
+   "camelot": "9B",
+   "energy": 0.44,
+   "instrumental": 0.88,
+   "duration_s": 417
   },
   {
    "n": 8,
-   "id": "2HBngw4MJdqR1jBCtQ2Ocb",
-   "title": "Camino en Llamas - Steffen Kirchhoff Revision",
+   "id": "66Mb7Qdn5pq5jgkKC515ra",
+   "title": "Leaving in Tears - Deep Ändi Remix",
    "artists": [
-    "Lagartijeando",
-    "Steffen Kirchhoff"
-   ],
-   "genre": "Downtempo",
-   "bpm": 93,
-   "camelot": "9A",
-   "energy": 0.53,
-   "instrumental": 0.45,
-   "duration_s": 427
-  },
-  {
-   "n": 9,
-   "id": "5g6rv2sHKufmiJZVlpsgxo",
-   "title": "Cosmic Sex",
-   "artists": [
-    "ÜNAM"
+    "bīsu",
+    "Deep Ändi"
    ],
    "genre": "Downtempo",
    "bpm": 93,
    "camelot": "6A",
+   "energy": 0.64,
+   "instrumental": 0.87,
+   "duration_s": 451
+  },
+  {
+   "n": 9,
+   "id": "58DZFiLQ6D3O7GwmEl9NeD",
+   "title": "Friday Show",
+   "artists": [
+    "Rapossa"
+   ],
+   "genre": "Downtempo",
+   "bpm": 94,
+   "camelot": "10A",
    "energy": 0.67,
-   "instrumental": 0.91,
-   "duration_s": 458
+   "instrumental": 0.88,
+   "duration_s": 370
   },
   {
    "n": 10,
-   "id": "7afB9uuN1t1UQArknKHaBh",
-   "title": "Night Wind",
+   "id": "4U4eendFSdyLCFfbEipwnI",
+   "title": "Pacra - Apaj Remix",
    "artists": [
-    "islandman"
+    "Nada",
+    "AKASHA MX",
+    "apaj"
    ],
    "genre": "Downtempo",
    "bpm": 95,
-   "camelot": "5A",
-   "energy": 0.33,
-   "instrumental": 0.9,
-   "duration_s": 253
+   "camelot": "11B",
+   "energy": 0.2,
+   "instrumental": 0.41,
+   "duration_s": 405
   },
   {
    "n": 11,
-   "id": "6ePUm5MgNrKbfAP2F1eyvm",
-   "title": "Natare",
-   "artists": [
-    "Wide Awake"
-   ],
-   "genre": "Downtempo",
-   "bpm": 95,
-   "camelot": "9B",
-   "energy": 0.48,
-   "instrumental": 0.86,
-   "duration_s": 450
-  },
-  {
-   "n": 12,
-   "id": "6IqByC2vpRlI3hPk0wNwCs",
-   "title": "Prometheus",
-   "artists": [
-    "Hvitling",
-    "Kapoor"
-   ],
-   "genre": "Downtempo",
-   "bpm": 95,
-   "camelot": "8A",
-   "energy": 0.56,
-   "instrumental": 0.81,
-   "duration_s": 531
-  },
-  {
-   "n": 13,
-   "id": "2R5NHz3vDraelrvXilOu5E",
-   "title": "Some God Ruled It",
-   "artists": [
-    "Omerar Nanda"
-   ],
-   "genre": "Downtempo",
-   "bpm": 95,
-   "camelot": "9B",
-   "energy": 0.67,
-   "instrumental": 0.51,
-   "duration_s": 440
-  },
-  {
-   "n": 14,
-   "id": "4ssNM8cQStlQn7U2ZdEk2D",
-   "title": "Hikâye",
+   "id": "1f6piabXPAn2GH2rm7n9Fe",
+   "title": "Gelincik",
    "artists": [
     "Santi & Tuğçe",
     "Tuğçe Kurtiş"
    ],
    "genre": "Downtempo",
-   "bpm": 97,
-   "camelot": "3B",
-   "energy": 0.57,
+   "bpm": 95,
+   "camelot": "2B",
+   "energy": 0.46,
+   "instrumental": 0.8,
+   "duration_s": 426
+  },
+  {
+   "n": 12,
+   "id": "7sIbdmrVmFv66vqtPefBUt",
+   "title": "Stella",
+   "artists": [
+    "ulises"
+   ],
+   "genre": "Downtempo",
+   "bpm": 96,
+   "camelot": "1A",
+   "energy": 0.45,
    "instrumental": 0.86,
-   "duration_s": 466
+   "duration_s": 492
+  },
+  {
+   "n": 13,
+   "id": "0y5qFnl3NrRUrvICJsUW06",
+   "title": "Mu - Iorie Remix",
+   "artists": [
+    "Roderic",
+    "Iorie"
+   ],
+   "genre": "Downtempo",
+   "bpm": 97,
+   "camelot": "12A",
+   "energy": 0.52,
+   "instrumental": 0.88,
+   "duration_s": 441
+  },
+  {
+   "n": 14,
+   "id": "5jWXMkoKxn1NOvImfLqkP5",
+   "title": "Ritual Spirit",
+   "artists": [
+    "Massive Attack",
+    "Azekel"
+   ],
+   "genre": "Downtempo",
+   "bpm": 98,
+   "camelot": "9B",
+   "energy": 0.67,
+   "instrumental": 0.37,
+   "duration_s": 235
   },
   {
    "n": 15,
-   "id": "2adYTa8oRiMXaxkVKquYhq",
-   "title": "Paradize feat LaNó",
+   "id": "3zgvEWXtMktNhkVXyNCz1H",
+   "title": "Laïka (Hannes Fischer Remix)",
    "artists": [
-    "Kleintierschaukel"
+    "Camel Power Club",
+    "Hannes Fischer"
    ],
    "genre": "Downtempo",
-   "bpm": 99,
-   "camelot": "11A",
-   "energy": 0.42,
-   "instrumental": 0.69,
-   "duration_s": 443
+   "bpm": 100,
+   "camelot": "1A",
+   "energy": 0.26,
+   "instrumental": 0.86,
+   "duration_s": 292
   },
   {
    "n": 16,
-   "id": "7HcR8bE0EMzloJg8K34I0i",
-   "title": "Shh",
+   "id": "6CLa45W7UeKOm6lkrL5Uqg",
+   "title": "Prelúdio",
    "artists": [
-    "Riyoon"
+    "Xique-Xique"
    ],
    "genre": "Downtempo",
    "bpm": 100,
-   "camelot": "3B",
-   "energy": 0.32,
-   "instrumental": 0.92,
-   "duration_s": 384
+   "camelot": "9A",
+   "energy": 0.41,
+   "instrumental": 0.9,
+   "duration_s": 219
   },
   {
    "n": 17,
-   "id": "3x0QW4Oyqn4NRVrXAbhLeI",
-   "title": "A Clone Is a Clone",
+   "id": "4ulS6SOHABpA5F8EEUDiwv",
+   "title": "Moda'da Gece",
    "artists": [
-    "Acid Pauli"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "10B",
-   "energy": 0.33,
-   "instrumental": 0.59,
-   "duration_s": 440
-  },
-  {
-   "n": 18,
-   "id": "2mVTTmAPXOK7O9qFoPnPdA",
-   "title": "My Love for You - Wanduta Remix - Mixed",
-   "artists": [
-    "Jiony",
-    "Wanduta"
+    "Xique-Xique",
+    "VRuno"
    ],
    "genre": "Downtempo",
    "bpm": 100,
    "camelot": "5A",
-   "energy": 0.42,
-   "instrumental": 0.69,
-   "duration_s": 218
+   "energy": 0.43,
+   "instrumental": 0.88,
+   "duration_s": 271
   },
   {
-   "n": 19,
-   "id": "3RTDqBKNPNwCwbxXiTldtJ",
-   "title": "Inevitable Ending - Viken Arman & Goldcap Remix",
+   "n": 18,
+   "id": "0Tqhkj5vTrHixGCQl7xE2l",
+   "title": "Sanctuary - Mula (FR) Remix",
    "artists": [
-    "Armen Miran",
-    "Goldcap",
-    "Hraach",
-    "Viken Arman"
+    "Juliano Gomez",
+    "Mula (FR)"
    ],
    "genre": "Downtempo",
    "bpm": 100,
    "camelot": "3A",
-   "energy": 0.48,
-   "instrumental": 0.83,
-   "duration_s": 861
+   "energy": 0.52,
+   "instrumental": 0.87,
+   "duration_s": 404
+  },
+  {
+   "n": 19,
+   "id": "4YzBeZHo8l7eFGN8iZEqZv",
+   "title": "Atitlán",
+   "artists": [
+    "Landhouse",
+    "Yuul Kin"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "7B",
+   "energy": 0.55,
+   "instrumental": 0.75,
+   "duration_s": 406
   },
   {
    "n": 20,
-   "id": "5g8TGKHq822qRCQ9FdAuNq",
-   "title": "Una Luna Para Dos - Coss & Iorie Crying for Shibuya Remix",
+   "id": "7z08xzgHCSpbhZycnjeDxl",
+   "title": "Gazel",
    "artists": [
-    "Rapossa",
-    "Maricha",
-    "Coss",
-    "Iorie"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "11A",
-   "energy": 0.53,
-   "instrumental": 0.83,
-   "duration_s": 600
-  },
-  {
-   "n": 21,
-   "id": "1wEkPH6QILKV5sN4omkeaH",
-   "title": "Breathing Fire",
-   "artists": [
-    "The Oddness"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "1B",
-   "energy": 0.55,
-   "instrumental": 0.87,
-   "duration_s": 478
-  },
-  {
-   "n": 22,
-   "id": "3Zd2ftk9ymlqsRXq6Ymb9R",
-   "title": "Corriente",
-   "artists": [
-    "Kermesse"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "9A",
-   "energy": 0.56,
-   "instrumental": 0.85,
-   "duration_s": 362
-  },
-  {
-   "n": 23,
-   "id": "61nb5mXIZfiVK31cf4UfZ8",
-   "title": "Flames",
-   "artists": [
-    "Rapossa"
+    "Zuma Dionys"
    ],
    "genre": "Downtempo",
    "bpm": 100,
    "camelot": "10A",
-   "energy": 0.59,
-   "instrumental": 0.87,
-   "duration_s": 413
+   "energy": 0.61,
+   "instrumental": 0.78,
+   "duration_s": 454
   },
   {
-   "n": 24,
-   "id": "7bdsGPtlKOzfm8GEzFvSQ7",
-   "title": "Humans",
+   "n": 21,
+   "id": "0RVXmahRFNgaXtfg6umPde",
+   "title": "Yuddhapot",
    "artists": [
-    "Aykut Bilir"
+    "Zuma Dionys"
    ],
    "genre": "Downtempo",
    "bpm": 100,
-   "camelot": "3A",
-   "energy": 0.6,
-   "instrumental": 0.77,
-   "duration_s": 463
+   "camelot": "7A",
+   "energy": 0.66,
+   "instrumental": 0.93,
+   "duration_s": 471
   },
   {
-   "n": 25,
-   "id": "1gcqDR3H534SZtLzefRTq9",
-   "title": "Milonga",
+   "n": 22,
+   "id": "59Wj27YHfFDZQ94OHFTgy3",
+   "title": "Atacama",
    "artists": [
-    "Ibu Selva"
-   ],
-   "genre": "Downtempo",
-   "bpm": 100,
-   "camelot": "4A",
-   "energy": 0.6,
-   "instrumental": 0.84,
-   "duration_s": 419
-  },
-  {
-   "n": 26,
-   "id": "1gjluzeZAz7zguiuiv8Vug",
-   "title": "Our Mutual Friend",
-   "artists": [
-    "Iorie",
-    "Coss",
-    "Xique-Xique"
+    "PAAX (Tulum)"
    ],
    "genre": "Downtempo",
    "bpm": 101,
-   "camelot": "9A",
-   "energy": 0.41,
-   "instrumental": 0.89,
-   "duration_s": 480
+   "camelot": "10A",
+   "energy": 0.52,
+   "instrumental": 0.84,
+   "duration_s": 447
   },
   {
-   "n": 27,
-   "id": "7xD05fdhUb6LNfS2XIKnVl",
-   "title": "Jumanji - Discoshaman , Alvaro Suarez Remix",
+   "n": 23,
+   "id": "4NnGvxM2UEvUkr8aNeCoEu",
+   "title": "Sleep is Holy - Bassara ReVox",
    "artists": [
-    "Lemurian",
-    "Carlita",
-    "Alvaro Suarez",
-    "Discoshaman"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "11A",
-   "energy": 0.33,
-   "instrumental": 0.69,
-   "duration_s": 518
-  },
-  {
-   "n": 28,
-   "id": "4tRAIn1xK7LsCED0dU0qh3",
-   "title": "Path of Nuwa",
-   "artists": [
-    "Trippin Jaguar"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "8A",
-   "energy": 0.44,
-   "instrumental": 0.9,
-   "duration_s": 384
-  },
-  {
-   "n": 29,
-   "id": "4Ba7QTBMUMYZMZUZery7X1",
-   "title": "Try Again",
-   "artists": [
-    "Lorikeet"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "9B",
-   "energy": 0.46,
-   "instrumental": 0.93,
-   "duration_s": 365
-  },
-  {
-   "n": 30,
-   "id": "4ppf6LnU54wnSr5IvhDyB6",
-   "title": "Fake Animal",
-   "artists": [
-    "Ouhana"
+    "Landhouse",
+    "David Rausch",
+    "Bassara"
    ],
    "genre": "Downtempo",
    "bpm": 102,
    "camelot": "6A",
-   "energy": 0.46,
-   "instrumental": 0.9,
-   "duration_s": 364
+   "energy": 0.48,
+   "instrumental": 0.88,
+   "duration_s": 499
+  },
+  {
+   "n": 24,
+   "id": "07NfBanmm9hWM6ZxFh42wi",
+   "title": "Tassavur - Depart Remix",
+   "artists": [
+    "Hiss-i Elektro",
+    "Cafe De Anatolia",
+    "Depart"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "6B",
+   "energy": 0.62,
+   "instrumental": 0.93,
+   "duration_s": 424
+  },
+  {
+   "n": 25,
+   "id": "2TX73di3or9JfYFrC4VxMw",
+   "title": "Gentle Movement (Lost Tapes)",
+   "artists": [
+    "Röyksopp"
+   ],
+   "genre": "Downtempo",
+   "bpm": 102,
+   "camelot": "4B",
+   "energy": 0.64,
+   "instrumental": 0.85,
+   "duration_s": 371
+  },
+  {
+   "n": 26,
+   "id": "2RX78UT0aJTySpKdyRT0IY",
+   "title": "Ghajar",
+   "artists": [
+    "Stavroz"
+   ],
+   "genre": "Downtempo",
+   "bpm": 103,
+   "camelot": "6A",
+   "energy": 0.34,
+   "instrumental": 0.45,
+   "duration_s": 300
+  },
+  {
+   "n": 27,
+   "id": "7GqMTWXnrPMaSEnhFtFkgb",
+   "title": "Intentions",
+   "artists": [
+    "Terrace Martin Presents The Pollyseeds",
+    "Chachi"
+   ],
+   "genre": "Downtempo",
+   "bpm": 103,
+   "camelot": "4A",
+   "energy": 0.42,
+   "instrumental": 0.46,
+   "duration_s": 240
+  },
+  {
+   "n": 28,
+   "id": "19vWDttuR4ZVBzUfQFsfPS",
+   "title": "Pastoral",
+   "artists": [
+    "Christian Löffler"
+   ],
+   "genre": "Downtempo",
+   "bpm": 105,
+   "camelot": "6B",
+   "energy": 0.19,
+   "instrumental": 0.96,
+   "duration_s": 221
+  },
+  {
+   "n": 29,
+   "id": "18A466MlSop487yHiEI25h",
+   "title": "Paradise",
+   "artists": [
+    "DJ Center",
+    "Sly5thAve",
+    "Thalma De Freitas"
+   ],
+   "genre": "Downtempo",
+   "bpm": 105,
+   "camelot": "9B",
+   "energy": 0.55,
+   "instrumental": 0.78,
+   "duration_s": 220
+  },
+  {
+   "n": 30,
+   "id": "3CKstYFeiGJMGgRpHWbUGE",
+   "title": "Monsters Theme",
+   "artists": [
+    "Jon Hopkins"
+   ],
+   "genre": "Electronica",
+   "bpm": 109,
+   "camelot": "2A",
+   "energy": 0.3,
+   "instrumental": 0.92,
+   "duration_s": 296
   },
   {
    "n": 31,
-   "id": "2B6wA8VlqHNX78BmwlxMiL",
-   "title": "Airdust",
+   "id": "24mCtp8VWK4E4oGA37bA96",
+   "title": "Becoming One",
    "artists": [
-    "Latteo",
-    "Valeriya",
-    "Xande (IT)"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "7A",
-   "energy": 0.56,
-   "instrumental": 0.78,
-   "duration_s": 425
-  },
-  {
-   "n": 32,
-   "id": "1DxNiNCZOy3QqJHFwD7l4O",
-   "title": "TV Ende",
-   "artists": [
-    "Kleintierschaukel"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "8A",
-   "energy": 0.56,
-   "instrumental": 0.84,
-   "duration_s": 414
-  },
-  {
-   "n": 33,
-   "id": "6bUbYsviBSPJXRZLClY54A",
-   "title": "Bazaar",
-   "artists": [
-    "Elfenberg"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "4A",
-   "energy": 0.6,
-   "instrumental": 0.92,
-   "duration_s": 433
-  },
-  {
-   "n": 34,
-   "id": "6h9hFUtByNVXbD9OS2xPRI",
-   "title": "Slovakia - Timboletti Remix",
-   "artists": [
-    "Pophop",
-    "Timboletti"
-   ],
-   "genre": "Downtempo",
-   "bpm": 102,
-   "camelot": "11B",
-   "energy": 0.6,
-   "instrumental": 0.79,
-   "duration_s": 420
-  },
-  {
-   "n": 35,
-   "id": "5mGLvB4tDi1zZMEjCzjcbj",
-   "title": "Spiralized",
-   "artists": [
-    "Seamoon"
-   ],
-   "genre": "Downtempo",
-   "bpm": 104,
-   "camelot": "12A",
-   "energy": 0.65,
-   "instrumental": 0.87,
-   "duration_s": 511
-  },
-  {
-   "n": 36,
-   "id": "3OiltpO4AcqtXGUpfcYho2",
-   "title": "Nothing It Can",
-   "artists": [
-    "Helios"
+    "Endel",
+    "ANNA"
    ],
    "genre": "Ambient",
    "bpm": 110,
-   "camelot": "3B",
-   "energy": 0.24,
+   "camelot": "8B",
+   "energy": 0.09,
+   "instrumental": 0.97,
+   "duration_s": 672
+  },
+  {
+   "n": 32,
+   "id": "5pZHQdchwwjrYumeRkExr1",
+   "title": "Because It Makes Me",
+   "artists": [
+    "Tsewer Beta"
+   ],
+   "genre": "Electronica",
+   "bpm": 110,
+   "camelot": "2B",
+   "energy": 0.48,
+   "instrumental": 0.93,
+   "duration_s": 316
+  },
+  {
+   "n": 33,
+   "id": "0ZymsnSNfDv9DR3ZsdYELy",
+   "title": "Night Over Eridu - Dandara & Arutani Remix",
+   "artists": [
+    "Trippin Jaguar",
+    "Dandara",
+    "Arutani"
+   ],
+   "genre": "Downtempo",
+   "bpm": 110,
+   "camelot": "10A",
+   "energy": 0.51,
+   "instrumental": 0.79,
+   "duration_s": 404
+  },
+  {
+   "n": 34,
+   "id": "0DYCw5AZIX3S11QQUiPiqN",
+   "title": "Love On A Real Train - From 'Risky Business' Original Motion Picture Soundtrack",
+   "artists": [
+    "Tangerine Dream"
+   ],
+   "genre": "Ambient",
+   "bpm": 111,
+   "camelot": "4A",
+   "energy": 0.34,
+   "instrumental": 0.95,
+   "duration_s": 239
+  },
+  {
+   "n": 35,
+   "id": "6xIoTyFvqpswNNiLPpfLvz",
+   "title": "Roman",
+   "artists": [
+    "Christian Löffler"
+   ],
+   "genre": "Downtempo",
+   "bpm": 113,
+   "camelot": "10A",
+   "energy": 0.55,
    "instrumental": 0.9,
-   "duration_s": 288
+   "duration_s": 449
+  },
+  {
+   "n": 36,
+   "id": "0IqJyZCHwfjHNYmxn6mQKl",
+   "title": "Ishmael",
+   "artists": [
+    "Nicolas Jaar",
+    "Will Epstein",
+    "Dave Harrington",
+    "Ian Sims"
+   ],
+   "genre": "Downtempo",
+   "bpm": 117,
+   "camelot": "4A",
+   "energy": 0.32,
+   "instrumental": 0.87,
+   "duration_s": 350
   },
   {
    "n": 37,
-   "id": "6brTu7TkwXtFMjQgcxkMA4",
-   "title": "L",
+   "id": "23nz1t7HznkDRBX2evaoNy",
+   "title": "It Hurts - Tone Depth Radio Edit",
    "artists": [
-    "Tycho"
+    "Télépopmusik",
+    "Jo Wedin",
+    "Tone Depth"
    ],
    "genre": "Downtempo",
-   "bpm": 114,
-   "camelot": "4A",
+   "bpm": 124,
+   "camelot": "11B",
    "energy": 0.66,
-   "instrumental": 0.89,
-   "duration_s": 278
+   "instrumental": 0.79,
+   "duration_s": 236
   },
   {
    "n": 38,
-   "id": "5cZva2sFzjPzbSs0x0FVXP",
-   "title": "Quixotic",
+   "id": "4g37eTOZlZfCOcimV6fWdW",
+   "title": "My Only Love - Tale of Us & Anyma Remix",
    "artists": [
-    "M|O|O|N"
+    "Moby",
+    "Tale Of Us",
+    "Anyma"
    ],
-   "genre": "Electronica",
-   "bpm": 118,
-   "camelot": "8B",
-   "energy": 0.45,
-   "instrumental": 0.88,
-   "duration_s": 346
+   "genre": "Downtempo",
+   "bpm": 125,
+   "camelot": "10B",
+   "energy": 0.55,
+   "instrumental": 0.8,
+   "duration_s": 349
   },
   {
    "n": 39,
-   "id": "0nPZ5ejTj3REuXNz4t8qCp",
-   "title": "Citra Talugmai",
+   "id": "3lL2t62m8sd8yr8l9F5L4E",
+   "title": "By Night",
    "artists": [
-    "Lofi Waifu"
+    "Louie Austen"
    ],
-   "genre": "Electronica",
-   "bpm": 120,
-   "camelot": "8A",
-   "energy": 0.68,
-   "instrumental": 0.62,
-   "duration_s": 165
+   "genre": "Downtempo",
+   "bpm": 125,
+   "camelot": "5A",
+   "energy": 0.63,
+   "instrumental": 0.68,
+   "duration_s": 292
   },
   {
    "n": 40,
-   "id": "58Hx7MF7XZ4oe8WTZUOA4Q",
-   "title": "Paris Is For Lovers (My Love) - Edit",
+   "id": "1Bl44VDv5LvJUOwyFFyMT3",
+   "title": "Tides - C's Movement #1 - Carl Craig Remix",
    "artists": [
-    "Terranova",
-    "Tomas Høffding"
+    "Beanfield",
+    "Bajka",
+    "Carl Craig"
    ],
    "genre": "Downtempo",
-   "bpm": 123,
-   "camelot": "7A",
-   "energy": 0.59,
-   "instrumental": 0.59,
-   "duration_s": 205
+   "bpm": 125,
+   "camelot": "11B",
+   "energy": 0.63,
+   "instrumental": 0.62,
+   "duration_s": 596
   }
  ],
  "week": [

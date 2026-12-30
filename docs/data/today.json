@@ -1,587 +1,587 @@
 {
- "date": "2026-12-29",
- "weekday": 1,
- "weekday_name": "Terça",
- "title": "Terça · deep focus 🎧",
- "description": "Minimal, deep tech e deep house instrumental. Notificações no mudo.",
+ "date": "2026-12-30",
+ "weekday": 2,
+ "weekday_name": "Quarta",
+ "title": "Quarta · on-call 🔥",
+ "description": "Techno peak time pra segurar o incidente. Pager ligado.",
  "genres": [
-  "Minimal / Deep Tech",
-  "Deep House",
-  "Techno (Raw / Deep / Hypnotic)"
+  "Techno (Peak Time / Driving)",
+  "Hard Techno"
  ],
  "playlist_name": "DevOps Radio",
  "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
  "repo_url": "github.com/dmaax/devops-radio",
- "duration_min": 265,
+ "duration_min": 226,
  "tracks": [
   {
    "n": 1,
-   "id": "1G66yNyzlAU4U7tjWYZONL",
-   "title": "When Dark Becomes Light",
+   "id": "2xFdQJaZWhuJt7CQCShqdA",
+   "title": "One By One",
    "artists": [
-    "Karmon"
+    "Tiger Stripes"
    ],
-   "genre": "Deep House",
-   "bpm": 118,
-   "camelot": "2B",
-   "energy": 0.39,
-   "instrumental": 0.81,
-   "duration_s": 490
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 125,
+   "camelot": "8A",
+   "energy": 0.82,
+   "instrumental": 0.89,
+   "duration_s": 372
   },
   {
    "n": 2,
-   "id": "5QCvtNbEqsCurW4zH1qaFd",
-   "title": "Acrostico",
+   "id": "29Ksd8bjiqjLdFlIyhYoDc",
+   "title": "Acid Facial",
    "artists": [
-    "Gui Boratto"
+    "JOVE"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 118,
-   "camelot": "7B",
-   "energy": 0.43,
-   "instrumental": 0.88,
-   "duration_s": 265
+   "genre": "Hard Techno",
+   "bpm": 125,
+   "camelot": "9B",
+   "energy": 0.87,
+   "instrumental": 0.7,
+   "duration_s": 219
   },
   {
    "n": 3,
-   "id": "1Fs3DEJsYoT1jsK9sNGRaK",
-   "title": "Lydia",
+   "id": "1sVdOozyeJfZ8kBbdlXi4Z",
+   "title": "A Pinch Of Spice",
    "artists": [
-    "Dauwd"
+    "Loco & Jam"
    ],
-   "genre": "Deep House",
-   "bpm": 118,
-   "camelot": "3B",
-   "energy": 0.56,
-   "instrumental": 0.89,
-   "duration_s": 348
-  },
-  {
-   "n": 4,
-   "id": "5rxq7jpa0dgJjPrIIw9eNa",
-   "title": "Hello",
-   "artists": [
-    "Axel Boman"
-   ],
-   "genre": "Deep House",
-   "bpm": 118,
-   "camelot": "7A",
-   "energy": 0.73,
-   "instrumental": 0.85,
-   "duration_s": 519
-  },
-  {
-   "n": 5,
-   "id": "2kZdKCN82ds6hIhBRtmHox",
-   "title": "Alone - Paradise",
-   "artists": [
-    "Don Carlos"
-   ],
-   "genre": "Deep House",
-   "bpm": 119,
-   "camelot": "6A",
-   "energy": 0.68,
-   "instrumental": 0.85,
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 125,
+   "camelot": "9B",
+   "energy": 0.87,
+   "instrumental": 0.88,
    "duration_s": 406
   },
   {
-   "n": 6,
-   "id": "0fnltwxHo7Q41sNqAejKCt",
-   "title": "Rock Your Duby",
+   "n": 4,
+   "id": "7IEEGzIQPidYujSduMuEBa",
+   "title": "Hidden Beauties",
    "artists": [
-    "Kalabrese"
+    "ANNA"
    ],
-   "genre": "Deep House",
-   "bpm": 120,
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 125,
    "camelot": "8B",
-   "energy": 0.41,
-   "instrumental": 0.78,
-   "duration_s": 324
+   "energy": 0.99,
+   "instrumental": 0.95,
+   "duration_s": 436
+  },
+  {
+   "n": 5,
+   "id": "261xchspxFgcYfQvYWu7s9",
+   "title": "IN THE REDS",
+   "artists": [
+    "Cirez D"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 126,
+   "camelot": "9B",
+   "energy": 0.81,
+   "instrumental": 0.91,
+   "duration_s": 543
+  },
+  {
+   "n": 6,
+   "id": "2qGvgsRsmrB0Y7Y4MmuP1M",
+   "title": "We Do What We Want - Edit",
+   "artists": [
+    "Alan Fitzpatrick"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 126,
+   "camelot": "3B",
+   "energy": 0.95,
+   "instrumental": 0.9,
+   "duration_s": 188
   },
   {
    "n": 7,
-   "id": "2OkNypyv6c02Vfj9De2BrN",
-   "title": "Something for Myself",
+   "id": "4CQTHh9mXYzIXTWKKApetQ",
+   "title": "Who You Are - Edit",
    "artists": [
-    "Delano Smith"
+    "Spartaque"
    ],
-   "genre": "Techno (Raw / Deep / Hypnotic)",
-   "bpm": 120,
-   "camelot": "9A",
-   "energy": 0.5,
-   "instrumental": 0.92,
-   "duration_s": 368
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 126,
+   "camelot": "11A",
+   "energy": 0.96,
+   "instrumental": 0.86,
+   "duration_s": 255
   },
   {
    "n": 8,
-   "id": "4RYmmMjtP3XsG3s4gWwHqE",
-   "title": "I'm Gonna Get You - Original Mix",
+   "id": "6QJxpkuHn0LEtKNxYpO0o0",
+   "title": "Process",
    "artists": [
-    "Nina Kraviz"
+    "Wehbba"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 120,
-   "camelot": "9A",
-   "energy": 0.52,
-   "instrumental": 0.65,
-   "duration_s": 598
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 127,
+   "camelot": "3A",
+   "energy": 0.72,
+   "instrumental": 0.79,
+   "duration_s": 398
   },
   {
    "n": 9,
-   "id": "5Db1jVIMJfjVQiZGoebsgw",
-   "title": "Depended",
+   "id": "5gvB06B3rbPJUutGgm0cOT",
+   "title": "Hang Around",
    "artists": [
-    "Nubah"
+    "Djebali",
+    "Hipp-E"
    ],
-   "genre": "Deep House",
-   "bpm": 120,
-   "camelot": "2A",
-   "energy": 0.52,
-   "instrumental": 0.88,
-   "duration_s": 344
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 127,
+   "camelot": "2B",
+   "energy": 0.81,
+   "instrumental": 0.58,
+   "duration_s": 398
   },
   {
    "n": 10,
-   "id": "6FeQj2EtNRMzTC191IwAWp",
-   "title": "Dantze, Girl",
+   "id": "6r5nIBluHC3ejMR2VmJuck",
+   "title": "Cold Cuz - Original Mix",
    "artists": [
-    "Niconé",
-    "Philip Bader",
-    "Sascha Braemer"
+    "Mark Dekoda"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 120,
-   "camelot": "5B",
-   "energy": 0.55,
-   "instrumental": 0.81,
-   "duration_s": 472
-  },
-  {
-   "n": 11,
-   "id": "4u5073p9qQ3EdBUuh7Qp05",
-   "title": "Lunar",
-   "artists": [
-    "M1NT",
-    "blnkspc_"
-   ],
-   "genre": "Deep House",
-   "bpm": 120,
-   "camelot": "9A",
-   "energy": 0.57,
-   "instrumental": 0.92,
-   "duration_s": 194
-  },
-  {
-   "n": 12,
-   "id": "4MrvmNBjyqLAUvqW94G7iU",
-   "title": "Karma Sunsets",
-   "artists": [
-    "Dave Mayer"
-   ],
-   "genre": "Deep House",
-   "bpm": 120,
-   "camelot": "6B",
-   "energy": 0.6,
-   "instrumental": 0.82,
-   "duration_s": 292
-  },
-  {
-   "n": 13,
-   "id": "4WioIdutSBOKc4AaSew7rw",
-   "title": "Hamburg Is for Lovers",
-   "artists": [
-    "David August"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 120,
-   "camelot": "9A",
-   "energy": 0.64,
-   "instrumental": 0.92,
-   "duration_s": 485
-  },
-  {
-   "n": 14,
-   "id": "5jNg4yCoG4YLvyI9TQ5dew",
-   "title": "Sixth Sense",
-   "artists": [
-    "Sascha Braemer"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 120,
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 127,
    "camelot": "11B",
-   "energy": 0.72,
-   "instrumental": 0.84,
-   "duration_s": 450
-  },
-  {
-   "n": 15,
-   "id": "1Fjt2qzntJQN3yuuzF4iZK",
-   "title": "Monogamy",
-   "artists": [
-    "Sascha Braemer"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 121,
-   "camelot": "10B",
-   "energy": 0.71,
-   "instrumental": 0.89,
-   "duration_s": 371
-  },
-  {
-   "n": 16,
-   "id": "0M2qa9uXyL6dzejgseuszY",
-   "title": "Freydies",
-   "artists": [
-    "Yuvèe"
-   ],
-   "genre": "Deep House",
-   "bpm": 122,
-   "camelot": "1A",
-   "energy": 0.67,
-   "instrumental": 0.84,
-   "duration_s": 233
-  },
-  {
-   "n": 17,
-   "id": "1n5G7ShOa6hAJCkXV4YO0P",
-   "title": "New Again - Karmon Remix",
-   "artists": [
-    "Yeah But No",
-    "Karmon"
-   ],
-   "genre": "Deep House",
-   "bpm": 122,
-   "camelot": "7B",
-   "energy": 0.68,
-   "instrumental": 0.93,
-   "duration_s": 537
-  },
-  {
-   "n": 18,
-   "id": "52qaF7irJC3blUnYLpR8Hz",
-   "title": "Ventura",
-   "artists": [
-    "MARINI"
-   ],
-   "genre": "Deep House",
-   "bpm": 122,
-   "camelot": "8A",
-   "energy": 0.69,
+   "energy": 0.87,
    "instrumental": 0.91,
-   "duration_s": 275
-  },
-  {
-   "n": 19,
-   "id": "041aWuHDMNtMScvTq94j8n",
-   "title": "I Get This Feeling",
-   "artists": [
-    "Dave Pad"
-   ],
-   "genre": "Techno (Raw / Deep / Hypnotic)",
-   "bpm": 123,
-   "camelot": "10A",
-   "energy": 0.64,
-   "instrumental": 0.86,
    "duration_s": 367
   },
   {
-   "n": 20,
-   "id": "6LtH2JQSZymmUsvB21FWJV",
-   "title": "Thursday Night, Friday Morning",
+   "n": 11,
+   "id": "1IkRYy3g3Nz0PVc0Uj47rx",
+   "title": "Namaka",
    "artists": [
-    "Rocco Rodamaal"
+    "Kaiserdisco",
+    "Karotte"
    ],
-   "genre": "Deep House",
-   "bpm": 123,
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 127,
+   "camelot": "6A",
+   "energy": 0.94,
+   "instrumental": 0.91,
+   "duration_s": 410
+  },
+  {
+   "n": 12,
+   "id": "0pfHfnJi02jIFkTqHUclv9",
+   "title": "Last Weekend - Piero Pirupa Remix",
+   "artists": [
+    "Frankie Watch"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 127,
+   "camelot": "2B",
+   "energy": 0.98,
+   "instrumental": 0.6,
+   "duration_s": 353
+  },
+  {
+   "n": 13,
+   "id": "403bnz0bPB8zA5ZRsmvp0I",
+   "title": "Catarse",
+   "artists": [
+    "Wehbba"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "9A",
+   "energy": 0.8,
+   "instrumental": 0.82,
+   "duration_s": 364
+  },
+  {
+   "n": 14,
+   "id": "5LUQvjQlixLWlBSZHSVLkk",
+   "title": "Glow",
+   "artists": [
+    "Cirez D"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "5B",
+   "energy": 0.84,
+   "instrumental": 0.88,
+   "duration_s": 558
+  },
+  {
+   "n": 15,
+   "id": "0irQRf0rsfuQTTkGXB2csl",
+   "title": "Our Destiny",
+   "artists": [
+    "Klanglos"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
    "camelot": "10A",
-   "energy": 0.72,
+   "energy": 0.85,
    "instrumental": 0.84,
-   "duration_s": 490
+   "duration_s": 480
+  },
+  {
+   "n": 16,
+   "id": "2Xg4bsCoRI7Ey7eIy6tmvV",
+   "title": "Back Into Consciousness - Original Mix",
+   "artists": [
+    "Spektre"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "8A",
+   "energy": 0.86,
+   "instrumental": 0.89,
+   "duration_s": 418
+  },
+  {
+   "n": 17,
+   "id": "3BDAVPuwcj8ArXtXDV7lxP",
+   "title": "Wonder - Edit",
+   "artists": [
+    "Victor Ruiz",
+    "Thomas Schumacher"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "8A",
+   "energy": 0.91,
+   "instrumental": 0.92,
+   "duration_s": 247
+  },
+  {
+   "n": 18,
+   "id": "3WQjYanzfPpuj38qZ2lKCQ",
+   "title": "Don't Touch The Pool",
+   "artists": [
+    "FOVOS"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "9A",
+   "energy": 0.93,
+   "instrumental": 0.77,
+   "duration_s": 227
+  },
+  {
+   "n": 19,
+   "id": "7ez7Ld3pAXLa7QWgnr5a1e",
+   "title": "Don't Hurt Me Baby",
+   "artists": [
+    "Airwolf Paradise"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 128,
+   "camelot": "3A",
+   "energy": 0.95,
+   "instrumental": 0.89,
+   "duration_s": 144
+  },
+  {
+   "n": 20,
+   "id": "1C7fiHE5eBoaBF8WwQ5oXP",
+   "title": "Prophecy",
+   "artists": [
+    "Veerus"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 128,
+   "camelot": "7B",
+   "energy": 0.95,
+   "instrumental": 0.95,
+   "duration_s": 435
   },
   {
    "n": 21,
-   "id": "0R3bWo0bWJ3soYT4UgLpv9",
-   "title": "Smack Back - Mixed",
+   "id": "4XYMXM0swmIehCu79rEgAV",
+   "title": "Rabbit Hole",
    "artists": [
-    "Martin Buttrich",
-    "Mousse T."
+    "Layton Giordani",
+    "HI-LO",
+    "Oliver Heldens"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 124,
-   "camelot": "10A",
-   "energy": 0.64,
-   "instrumental": 0.93,
-   "duration_s": 302
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 129,
+   "camelot": "9B",
+   "energy": 0.91,
+   "instrumental": 0.66,
+   "duration_s": 239
   },
   {
    "n": 22,
-   "id": "72g08nB68PvptBYjH5m5HQ",
-   "title": "Paused - Stimming Remix",
+   "id": "7x0vlvjNJwV9FGnBA5Tol3",
+   "title": "Acceptance",
    "artists": [
-    "Kiasmos",
-    "Stimming"
+    "Nastia Reigel"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 124,
-   "camelot": "10B",
-   "energy": 0.65,
-   "instrumental": 0.83,
-   "duration_s": 431
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 130,
+   "camelot": "9B",
+   "energy": 0.79,
+   "instrumental": 0.91,
+   "duration_s": 392
   },
   {
    "n": 23,
-   "id": "1YDnTUuf9IW10Xv1YXm9yw",
-   "title": "Moons and Flowers",
+   "id": "5CN10OPaHJ3UwgKKSR9rIv",
+   "title": "Trinity",
    "artists": [
-    "Session Victim"
+    "Seventh Sea"
    ],
-   "genre": "Deep House",
-   "bpm": 124,
-   "camelot": "3B",
-   "energy": 0.66,
-   "instrumental": 0.92,
-   "duration_s": 395
+   "genre": "Hard Techno",
+   "bpm": 130,
+   "camelot": "9A",
+   "energy": 0.86,
+   "instrumental": 0.83,
+   "duration_s": 484
   },
   {
    "n": 24,
-   "id": "7edXzWL0NdmKOpGe6NKHyO",
-   "title": "Pacer",
+   "id": "2mKSqsC50JQPjqqCjs4HLn",
+   "title": "My Love For You",
    "artists": [
-    "Jesper Ryom"
+    "DANNY AVILA"
    ],
-   "genre": "Deep House",
-   "bpm": 124,
-   "camelot": "4B",
-   "energy": 0.69,
-   "instrumental": 0.89,
-   "duration_s": 459
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 131,
+   "camelot": "3A",
+   "energy": 0.95,
+   "instrumental": 0.9,
+   "duration_s": 174
   },
   {
    "n": 25,
-   "id": "0zjVhbiXLnf2AbW7QoId1U",
-   "title": "Haze",
+   "id": "1wKvdhEdWatU04C5yM7trX",
+   "title": "Acid Lick",
    "artists": [
-    "Bootie Grove"
+    "T78",
+    "ROBPM"
    ],
-   "genre": "Deep House",
-   "bpm": 124,
-   "camelot": "7A",
-   "energy": 0.74,
-   "instrumental": 0.93,
-   "duration_s": 222
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 132,
+   "camelot": "6B",
+   "energy": 0.91,
+   "instrumental": 0.83,
+   "duration_s": 277
   },
   {
    "n": 26,
-   "id": "6yc4v3pUY3apSOysgpBxU6",
-   "title": "Maraboutage",
+   "id": "56Oyajufk49phvZHXne2pH",
+   "title": "Barah",
    "artists": [
-    "Shonky"
+    "Amotik"
    ],
-   "genre": "Techno (Raw / Deep / Hypnotic)",
-   "bpm": 124,
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 134,
    "camelot": "3B",
-   "energy": 0.75,
-   "instrumental": 0.91,
-   "duration_s": 445
+   "energy": 0.83,
+   "instrumental": 0.87,
+   "duration_s": 379
   },
   {
    "n": 27,
-   "id": "4J9GmE9JJnQ4lp9e426bLx",
-   "title": "Flaschenpost",
+   "id": "6bZXZpSbdGfYEn6BE6rvaY",
+   "title": "sorry babe, full send",
    "artists": [
-    "Kollektiv Turmstrasse"
+    "La La"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 125,
-   "camelot": "3A",
-   "energy": 0.49,
-   "instrumental": 0.9,
-   "duration_s": 563
+   "genre": "Hard Techno",
+   "bpm": 134,
+   "camelot": "12A",
+   "energy": 0.84,
+   "instrumental": 0.91,
+   "duration_s": 334
   },
   {
    "n": 28,
-   "id": "0gpuiel8P13JnhelTCfkkR",
-   "title": "Bleeding Heart",
+   "id": "3pIlfrbQlVkpOU0a1fJQrU",
+   "title": "Rave With Me - Mixed",
    "artists": [
-    "Boris Brejcha"
+    "Nur Jabber"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 125,
-   "camelot": "9B",
-   "energy": 0.57,
-   "instrumental": 0.87,
-   "duration_s": 501
-  },
-  {
-   "n": 29,
-   "id": "1GH7q92lVBY4VbzCgphQgZ",
-   "title": "Cryptochrome",
-   "artists": [
-    "John Tejada"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 125,
-   "camelot": "3B",
-   "energy": 0.65,
-   "instrumental": 0.9,
-   "duration_s": 342
-  },
-  {
-   "n": 30,
-   "id": "2qixirnoevRr8ylL9i0VX4",
-   "title": "State Of The Nation",
-   "artists": [
-    "Michael Mayer",
-    "Gui Boratto"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 125,
-   "camelot": "8B",
-   "energy": 0.71,
-   "instrumental": 0.87,
-   "duration_s": 361
-  },
-  {
-   "n": 31,
-   "id": "2LdPxnUCtgErMC5Mn8DlL8",
-   "title": "Egoland",
-   "artists": [
-    "Vlad Arapasu"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 125,
-   "camelot": "3A",
-   "energy": 0.75,
-   "instrumental": 0.94,
-   "duration_s": 461
-  },
-  {
-   "n": 32,
-   "id": "6MtYMlVG8n2X3tjHONu1Ba",
-   "title": "Spinning the Roulette",
-   "artists": [
-    "Marcin Czubala"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 125,
-   "camelot": "1A",
-   "energy": 0.79,
-   "instrumental": 0.8,
-   "duration_s": 453
-  },
-  {
-   "n": 33,
-   "id": "2J6EJYhIFBna5pkMhO00rJ",
-   "title": "Trumping Lies - Original Mix",
-   "artists": [
-    "Leevey"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 127,
-   "camelot": "11B",
-   "energy": 0.43,
-   "instrumental": 0.89,
-   "duration_s": 531
-  },
-  {
-   "n": 34,
-   "id": "5qRlkkGbgUOJqAOS1XEtQC",
-   "title": "Im Garten Von Eben (Max Cooper \"Tensor\" mix)",
-   "artists": [
-    "Extrawelt"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 127,
+   "genre": "Hard Techno",
+   "bpm": 134,
    "camelot": "9A",
-   "energy": 0.6,
-   "instrumental": 0.92,
-   "duration_s": 446
-  },
-  {
-   "n": 35,
-   "id": "01JhRTReJZFt2qPsp7nUJP",
-   "title": "Panorama X-Press",
-   "artists": [
-    "Gui Boratto"
-   ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 127,
-   "camelot": "9B",
-   "energy": 0.63,
-   "instrumental": 0.91,
-   "duration_s": 325
-  },
-  {
-   "n": 36,
-   "id": "37SD5XfpvFPcXXYS4U1ZQ0",
-   "title": "Mini Drive",
-   "artists": [
-    "Rioleval"
-   ],
-   "genre": "Deep House",
-   "bpm": 127,
-   "camelot": "1A",
-   "energy": 0.64,
-   "instrumental": 0.84,
+   "energy": 0.93,
+   "instrumental": 0.89,
    "duration_s": 218
   },
   {
-   "n": 37,
-   "id": "5bDG3QOPeXfiXSJz9OGweG",
-   "title": "Antistatic - Original Mix",
+   "n": 29,
+   "id": "3KcNOurIrZIqpX30tT0zHf",
+   "title": "What Now - Radio Mix",
    "artists": [
-    "Bosphore"
+    "Rory Marshall"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 127,
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 134,
    "camelot": "8B",
-   "energy": 0.68,
-   "instrumental": 0.95,
-   "duration_s": 427
+   "energy": 0.96,
+   "instrumental": 0.92,
+   "duration_s": 221
+  },
+  {
+   "n": 30,
+   "id": "4EFktfRptjqB0ATgVXSFSu",
+   "title": "Swamp Dancer",
+   "artists": [
+    "Rene Wise"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 135,
+   "camelot": "9B",
+   "energy": 0.88,
+   "instrumental": 0.93,
+   "duration_s": 332
+  },
+  {
+   "n": 31,
+   "id": "6BaQEqUuo6R1RISio9U5T3",
+   "title": "Touch The Darkness",
+   "artists": [
+    "Victor Ruiz"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 135,
+   "camelot": "9B",
+   "energy": 0.99,
+   "instrumental": 0.92,
+   "duration_s": 453
+  },
+  {
+   "n": 32,
+   "id": "1YwVViUNAuTj28raL6bnF4",
+   "title": "Step into the Unknown - Original Mix",
+   "artists": [
+    "Innervoix"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 136,
+   "camelot": "10B",
+   "energy": 0.84,
+   "instrumental": 0.85,
+   "duration_s": 363
+  },
+  {
+   "n": 33,
+   "id": "1RDztnkk0CyIxN29qUzLRL",
+   "title": "Pretty Poison",
+   "artists": [
+    "Cleric"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 136,
+   "camelot": "3B",
+   "energy": 0.9,
+   "instrumental": 0.93,
+   "duration_s": 371
+  },
+  {
+   "n": 34,
+   "id": "2TWZTDNAdPK1weeI5L4pfo",
+   "title": "I Need Acid Line",
+   "artists": [
+    "Samuel Well"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 136,
+   "camelot": "3A",
+   "energy": 1.0,
+   "instrumental": 0.81,
+   "duration_s": 236
+  },
+  {
+   "n": 35,
+   "id": "6tNTkvxxlEi6ehYDjchLNM",
+   "title": "Transmission",
+   "artists": [
+    "Nelayan",
+    "Romain Say"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 138,
+   "camelot": "2B",
+   "energy": 0.96,
+   "instrumental": 0.71,
+   "duration_s": 223
+  },
+  {
+   "n": 36,
+   "id": "1YQ8y1WiYa5vP7KzkeNALd",
+   "title": "Teufelswerk",
+   "artists": [
+    "Thomas P. Heckmann"
+   ],
+   "genre": "Techno (Peak Time / Driving)",
+   "bpm": 138,
+   "camelot": "4B",
+   "energy": 0.99,
+   "instrumental": 0.84,
+   "duration_s": 366
+  },
+  {
+   "n": 37,
+   "id": "0dTFKKXYfy1grbYRZxFj9v",
+   "title": "Killer Ginger",
+   "artists": [
+    "TreuHand"
+   ],
+   "genre": "Hard Techno",
+   "bpm": 138,
+   "camelot": "7B",
+   "energy": 1.0,
+   "instrumental": 0.87,
+   "duration_s": 398
   },
   {
    "n": 38,
-   "id": "2BJox6L7seHnTgywyq4V6U",
-   "title": "Hype Is Not",
+   "id": "4chszkryjq53utQ1IWhOqF",
+   "title": "You Got The Power",
    "artists": [
-    "Niconé",
-    "Janés"
+    "DJ Mischkonsum",
+    "PHIL"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 127,
-   "camelot": "9B",
-   "energy": 0.7,
-   "instrumental": 0.61,
-   "duration_s": 208
+   "genre": "Hard Techno",
+   "bpm": 140,
+   "camelot": "1A",
+   "energy": 0.85,
+   "instrumental": 0.52,
+   "duration_s": 315
   },
   {
    "n": 39,
-   "id": "2iIJapmtRa2DNXItgnisjL",
-   "title": "Some Polyphony",
+   "id": "6dyfsauAoa5qN0tj9JKamE",
+   "title": "My Gasoline",
    "artists": [
-    "Petter"
+    "Maddix",
+    "Fēlēs"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 128,
-   "camelot": "3B",
-   "energy": 0.5,
-   "instrumental": 0.87,
-   "duration_s": 478
+   "genre": "Hard Techno",
+   "bpm": 140,
+   "camelot": "9B",
+   "energy": 0.98,
+   "instrumental": 0.68,
+   "duration_s": 237
   },
   {
    "n": 40,
-   "id": "3vp2HlI9SqRj3efKciRmvj",
-   "title": "One Vodka For the Girl - Micro Beat Remix",
+   "id": "6l0wk8kERMkuXvF2mzM9ij",
+   "title": "Die Verurteilten",
    "artists": [
-    "Angelo Dore",
-    "Micro Beat"
+    "SHDW & Obscure Shape",
+    "SHDW"
    ],
-   "genre": "Minimal / Deep Tech",
-   "bpm": 128,
-   "camelot": "11A",
-   "energy": 0.71,
-   "instrumental": 0.93,
-   "duration_s": 480
+   "genre": "Hard Techno",
+   "bpm": 140,
+   "camelot": "3A",
+   "energy": 1.0,
+   "instrumental": 0.9,
+   "duration_s": 312
   }
  ],
  "week": [

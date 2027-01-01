@@ -1,595 +1,611 @@
 {
- "date": "2026-12-31",
- "weekday": 3,
- "weekday_name": "Quinta",
- "title": "Quinta · flow state 🌊",
- "description": "Melodic house & techno e progressive pra entrar no flow.",
+ "date": "2027-01-01",
+ "weekday": 4,
+ "weekday_name": "Sexta",
+ "title": "Sexta · sem deploy hoje 🪩",
+ "description": "House, nu disco e indie dance. Ninguém faz deploy na sexta.",
  "genres": [
-  "Melodic House & Techno",
-  "Progressive House"
+  "House",
+  "Jackin House",
+  "Indie Dance",
+  "Nu Disco / Disco"
  ],
  "playlist_name": "DevOps Radio",
  "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
  "repo_url": "github.com/dmaax/devops-radio",
- "duration_min": 262,
+ "duration_min": 181,
  "tracks": [
   {
    "n": 1,
-   "id": "7ws4KZuSTF3djBUsyqOVAJ",
-   "title": "Ripple Effect",
+   "id": "3c8iiZGfEammKJuWTErE5x",
+   "title": "Ain't Nobody (Loves Me Better) (feat. Jasmine Thompson)",
    "artists": [
-    "BLANCAh"
+    "felix jaehn",
+    "Jasmine Thompson"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 120,
-   "camelot": "9B",
-   "energy": 0.84,
-   "instrumental": 0.65,
-   "duration_s": 426
+   "genre": "House",
+   "bpm": 118,
+   "camelot": "7A",
+   "energy": 0.57,
+   "instrumental": 0.0,
+   "duration_s": 186
   },
   {
    "n": 2,
-   "id": "6DdGPbxUhVUQLd3iTHbesX",
-   "title": "One More Love",
+   "id": "3dXl4Tiea3VLlacmKr5o3n",
+   "title": "Good to You",
    "artists": [
-    "Riigs",
-    "Skenna"
+    "Claptone"
    ],
-   "genre": "Progressive House",
-   "bpm": 121,
-   "camelot": "9A",
+   "genre": "House",
+   "bpm": 118,
+   "camelot": "9B",
    "energy": 0.59,
-   "instrumental": 0.84,
-   "duration_s": 418
+   "instrumental": 0.49,
+   "duration_s": 394
   },
   {
    "n": 3,
-   "id": "33y3KCpigCohhxeC9OrIhi",
-   "title": "Serak",
+   "id": "5kDHdEIVGkp9krZoUa1tWg",
+   "title": "What If",
    "artists": [
-    "Recondite"
+    "NUAH",
+    "Josie Malou"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 122,
-   "camelot": "10A",
-   "energy": 0.36,
-   "instrumental": 0.85,
-   "duration_s": 448
+   "genre": "Indie Dance",
+   "bpm": 119,
+   "camelot": "11A",
+   "energy": 0.53,
+   "instrumental": 0.81,
+   "duration_s": 372
   },
   {
    "n": 4,
-   "id": "6zOmQKCITH6rUFHmaiGUV1",
-   "title": "Sonder",
+   "id": "64nKx64x8kb5fuoW3YPB4K",
+   "title": "United",
    "artists": [
-    "Anyma"
+    "Claptone"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 122,
-   "camelot": "6A",
-   "energy": 0.55,
-   "instrumental": 0.91,
-   "duration_s": 332
+   "genre": "House",
+   "bpm": 120,
+   "camelot": "2A",
+   "energy": 0.64,
+   "instrumental": 0.82,
+   "duration_s": 416
   },
   {
    "n": 5,
-   "id": "2Nt3XVDAw05WLzxzckPRTx",
-   "title": "Unit",
+   "id": "2KujkzHNOoby4xFCazAMWK",
+   "title": "Koniokola - (Fred Everything Re-Dub) [Mixed]",
    "artists": [
-    "Marcus Meinhardt"
+    "Art of Tones",
+    "Fred Everything"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 122,
+   "genre": "Jackin House",
+   "bpm": 120,
    "camelot": "10B",
-   "energy": 0.56,
-   "instrumental": 0.88,
-   "duration_s": 368
+   "energy": 0.7,
+   "instrumental": 0.87,
+   "duration_s": 256
   },
   {
    "n": 6,
-   "id": "0XJevsXGkIWPy3AOOQH4HM",
-   "title": "The Ground - Joris Voorn Remix",
+   "id": "7opQkDhvgNdbVdVdswx4fg",
+   "title": "What's A Girl To Do (Yuvèe Remix)",
    "artists": [
-    "Florian Kruse",
-    "Hendrik Burkhard",
-    "Joris Voorn"
+    "Luvstruck",
+    "Yuvèe"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 122,
-   "camelot": "1B",
-   "energy": 0.72,
-   "instrumental": 0.8,
-   "duration_s": 408
+   "genre": "Indie Dance",
+   "bpm": 120,
+   "camelot": "4B",
+   "energy": 0.7,
+   "instrumental": 0.85,
+   "duration_s": 174
   },
   {
    "n": 7,
-   "id": "68KfvhFoaHLQd0wwxIBy28",
-   "title": "Symbiosis",
+   "id": "361qfHQnencHq21PRqagtM",
+   "title": "Black Paradise",
    "artists": [
-    "Brigado Crew"
+    "Lowheads",
+    "PillowTalk"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 122,
-   "camelot": "10B",
-   "energy": 0.86,
-   "instrumental": 0.49,
-   "duration_s": 507
+   "genre": "Nu Disco / Disco",
+   "bpm": 120,
+   "camelot": "1B",
+   "energy": 0.77,
+   "instrumental": 0.56,
+   "duration_s": 330
   },
   {
    "n": 8,
-   "id": "4otX54r0wgQTPMn2k1ayjK",
-   "title": "Children With No Name",
+   "id": "0Y7jYT21EajziOCTyovfLT",
+   "title": "Otic",
    "artists": [
-    "Khen",
-    "Guy Mantzur",
-    "Kamila"
+    "Alex Metric",
+    "Ten Ven"
    ],
-   "genre": "Progressive House",
-   "bpm": 122,
-   "camelot": "3B",
-   "energy": 0.92,
-   "instrumental": 0.75,
-   "duration_s": 591
+   "genre": "House",
+   "bpm": 120,
+   "camelot": "5A",
+   "energy": 0.87,
+   "instrumental": 0.95,
+   "duration_s": 272
   },
   {
    "n": 9,
-   "id": "43FHTY91eZIbIIiCQ55EBv",
-   "title": "Rainbow",
+   "id": "1uJo0C81btzyfgSdErLqtA",
+   "title": "Mess Around - Jelico Radio Edit",
    "artists": [
-    "8Kays"
+    "Liam Mockridge",
+    "Lowheads",
+    "Johnny Kulo",
+    "Jelico"
    ],
-   "genre": "Melodic House & Techno",
+   "genre": "Nu Disco / Disco",
+   "bpm": 121,
+   "camelot": "9B",
+   "energy": 0.72,
+   "instrumental": 0.82,
+   "duration_s": 286
+  },
+  {
+   "n": 10,
+   "id": "56KsERBdQjIXDoBz6G49oV",
+   "title": "He Is - Jimpster Remix",
+   "artists": [
+    "The Sunburst Band",
+    "Dave 'Love' Lee",
+    "Jimpster"
+   ],
+   "genre": "Jackin House",
+   "bpm": 121,
+   "camelot": "8A",
+   "energy": 0.86,
+   "instrumental": 0.67,
+   "duration_s": 442
+  },
+  {
+   "n": 11,
+   "id": "4CViQXvOXnebFLCSC582hU",
+   "title": "Colors - Radio Mix",
+   "artists": [
+    "Phil Fuldner",
+    "Dan Dinsing"
+   ],
+   "genre": "Jackin House",
+   "bpm": 121,
+   "camelot": "11A",
+   "energy": 0.92,
+   "instrumental": 0.86,
+   "duration_s": 177
+  },
+  {
+   "n": 12,
+   "id": "6JjvOQ9fzmltytSQS14PHg",
+   "title": "To Love (feat. Shannon Saunders)",
+   "artists": [
+    "Sonny Fodera",
+    "Shannon Saunders"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "9A",
+   "energy": 0.53,
+   "instrumental": 0.0,
+   "duration_s": 260
+  },
+  {
+   "n": 13,
+   "id": "7dUfaWVIypVV2qQ1CVNR4h",
+   "title": "Coco",
+   "artists": [
+    "Zoo Brazil"
+   ],
+   "genre": "Jackin House",
+   "bpm": 122,
+   "camelot": "9B",
+   "energy": 0.54,
+   "instrumental": 0.85,
+   "duration_s": 412
+  },
+  {
+   "n": 14,
+   "id": "2N0f64E8GxEVgQbOBOXZby",
+   "title": "EMBRACER",
+   "artists": [
+    "Mild Minds"
+   ],
+   "genre": "House",
+   "bpm": 122,
+   "camelot": "8A",
+   "energy": 0.72,
+   "instrumental": 0.64,
+   "duration_s": 326
+  },
+  {
+   "n": 15,
+   "id": "3mRDa6qhyYBm1IpDeEpX9p",
+   "title": "Tropico - (Mixed)",
+   "artists": [
+    "Mordisco"
+   ],
+   "genre": "Indie Dance",
    "bpm": 122,
    "camelot": "1B",
-   "energy": 0.93,
+   "energy": 0.91,
+   "instrumental": 0.63,
+   "duration_s": 110
+  },
+  {
+   "n": 16,
+   "id": "7p455SnKhlKKvDsqLd7Q0p",
+   "title": "Skyfall",
+   "artists": [
+    "ZARO"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 123,
+   "camelot": "6A",
+   "energy": 0.87,
+   "instrumental": 0.72,
+   "duration_s": 164
+  },
+  {
+   "n": 17,
+   "id": "56Xc1D6IMkf59o0NN05cn7",
+   "title": "Patci",
+   "artists": [
+    "DJ T."
+   ],
+   "genre": "Indie Dance",
+   "bpm": 123,
+   "camelot": "1A",
+   "energy": 0.91,
+   "instrumental": 0.9,
+   "duration_s": 302
+  },
+  {
+   "n": 18,
+   "id": "4LOqcs8ReGtiznibQpKquA",
+   "title": "Bittersweet",
+   "artists": [
+    "Block & Crown",
+    "Soulvation",
+    "Col Jones"
+   ],
+   "genre": "Jackin House",
+   "bpm": 123,
+   "camelot": "12B",
+   "energy": 0.96,
+   "instrumental": 0.14,
+   "duration_s": 316
+  },
+  {
+   "n": 19,
+   "id": "3FE7p1PHTklq2n2xeEb3CG",
+   "title": "Running - Pezzner's Body Language Mix",
+   "artists": [
+    "A.Treasure",
+    "Dawn Pemberton",
+    "Pezzner"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 124,
+   "camelot": "9B",
+   "energy": 0.54,
+   "instrumental": 0.79,
+   "duration_s": 465
+  },
+  {
+   "n": 20,
+   "id": "7q0vM8woumdTUt30GasolR",
+   "title": "Summer Lovin' - Edit",
+   "artists": [
+    "Cerrone",
+    "Purple Disco Machine"
+   ],
+   "genre": "Nu Disco / Disco",
+   "bpm": 124,
+   "camelot": "7A",
+   "energy": 0.71,
+   "instrumental": 0.86,
+   "duration_s": 189
+  },
+  {
+   "n": 21,
+   "id": "6qLbhDQaerJfb8q9AdoP70",
+   "title": "Fixity - Original Mix",
+   "artists": [
+    "Mau Maioli"
+   ],
+   "genre": "Indie Dance",
+   "bpm": 124,
+   "camelot": "9B",
+   "energy": 0.84,
+   "instrumental": 0.91,
+   "duration_s": 311
+  },
+  {
+   "n": 22,
+   "id": "26nk5yitFV8ZE0SzABth7t",
+   "title": "True - Mattei & Omich Club Mix",
+   "artists": [
+    "Mattei & Omich",
+    "Re-Tide"
+   ],
+   "genre": "Jackin House",
+   "bpm": 124,
+   "camelot": "10A",
+   "energy": 0.85,
+   "instrumental": 0.48,
+   "duration_s": 383
+  },
+  {
+   "n": 23,
+   "id": "1rJCBWYDCZNIhk5eeDR4hg",
+   "title": "Be Strong",
+   "artists": [
+    "Helsloot"
+   ],
+   "genre": "House",
+   "bpm": 124,
+   "camelot": "8B",
+   "energy": 0.88,
+   "instrumental": 0.57,
+   "duration_s": 239
+  },
+  {
+   "n": 24,
+   "id": "7730PSuJMcj9spFaKdiNHX",
+   "title": "Spark It Up",
+   "artists": [
+    "Saison",
+    "Miss Patty"
+   ],
+   "genre": "Jackin House",
+   "bpm": 125,
+   "camelot": "10A",
+   "energy": 0.67,
+   "instrumental": 0.01,
+   "duration_s": 196
+  },
+  {
+   "n": 25,
+   "id": "3fvsxmytTns1ApIWBqfANZ",
+   "title": "Temptation (feat. Poppy Baskcomb)",
+   "artists": [
+    "Jess Bays",
+    "Poppy Baskcomb"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "2A",
+   "energy": 0.7,
+   "instrumental": 0.0,
+   "duration_s": 172
+  },
+  {
+   "n": 26,
+   "id": "1eDW38uiHvC5b5G0yCvLIt",
+   "title": "Menergy - Purple Disco Machine Remix",
+   "artists": [
+    "Patrick Cowley",
+    "Sylvester",
+    "Purple Disco Machine"
+   ],
+   "genre": "Nu Disco / Disco",
+   "bpm": 125,
+   "camelot": "4A",
+   "energy": 0.88,
+   "instrumental": 0.0,
+   "duration_s": 249
+  },
+  {
+   "n": 27,
+   "id": "6w3FOTmvR4q7qSUAngGKDE",
+   "title": "House Nation",
+   "artists": [
+    "Farley \"Jackmaster\" Funk"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "2B",
+   "energy": 0.92,
+   "instrumental": 0.86,
+   "duration_s": 299
+  },
+  {
+   "n": 28,
+   "id": "4nw0UJNsLOyUMA76q1e7HZ",
+   "title": "Unity",
+   "artists": [
+    "Yolanda Be Cool"
+   ],
+   "genre": "Jackin House",
+   "bpm": 125,
+   "camelot": "1A",
+   "energy": 0.92,
+   "instrumental": 0.91,
+   "duration_s": 345
+  },
+  {
+   "n": 29,
+   "id": "1zwFMk78PdZvl7ARj14yn6",
+   "title": "Power of Bass",
+   "artists": [
+    "Armand Van Helden",
+    "Solardo",
+    "Hervé"
+   ],
+   "genre": "House",
+   "bpm": 125,
+   "camelot": "11B",
+   "energy": 0.96,
+   "instrumental": 0.71,
+   "duration_s": 169
+  },
+  {
+   "n": 30,
+   "id": "4qgJ03K0RfdDMH9ZQ90ulJ",
+   "title": "The North",
+   "artists": [
+    "Zoo Brazil"
+   ],
+   "genre": "Jackin House",
+   "bpm": 126,
+   "camelot": "1A",
+   "energy": 0.53,
    "instrumental": 0.94,
    "duration_s": 369
   },
   {
-   "n": 10,
-   "id": "52oCn9Ekkq9oPhEMl5u7rO",
-   "title": "Supernova",
-   "artists": [
-    "Stan Kolev",
-    "Matan Caspi"
-   ],
-   "genre": "Progressive House",
-   "bpm": 123,
-   "camelot": "11A",
-   "energy": 0.45,
-   "instrumental": 0.86,
-   "duration_s": 449
-  },
-  {
-   "n": 11,
-   "id": "2pKWgTMo1pz1GhTxuMXTLi",
-   "title": "Express",
-   "artists": [
-    "HOSH",
-    "Tone Depth"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 123,
-   "camelot": "9B",
-   "energy": 0.58,
-   "instrumental": 0.89,
-   "duration_s": 450
-  },
-  {
-   "n": 12,
-   "id": "3KGh0aBKXeOM3QBnPmRXcF",
-   "title": "Veil - Edit",
-   "artists": [
-    "biskuwi"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 123,
-   "camelot": "3B",
-   "energy": 0.59,
-   "instrumental": 0.84,
-   "duration_s": 199
-  },
-  {
-   "n": 13,
-   "id": "1zo215Zu0fgCJ6xwVznHht",
-   "title": "Walking",
-   "artists": [
-    "Anyma"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 123,
-   "camelot": "10B",
-   "energy": 0.66,
-   "instrumental": 0.8,
-   "duration_s": 304
-  },
-  {
-   "n": 14,
-   "id": "5BbafbYWCjtiwVbBJg4PH5",
-   "title": "Love Inc",
-   "artists": [
-    "Booka Shade"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 123,
-   "camelot": "4A",
-   "energy": 0.74,
-   "instrumental": 0.85,
-   "duration_s": 361
-  },
-  {
-   "n": 15,
-   "id": "3hsr2duw6MTKZBAp9Veq82",
-   "title": "Saigon",
-   "artists": [
-    "Jeremy Olander"
-   ],
-   "genre": "Progressive House",
-   "bpm": 123,
-   "camelot": "12A",
-   "energy": 0.75,
-   "instrumental": 0.93,
-   "duration_s": 401
-  },
-  {
-   "n": 16,
-   "id": "3tQnp8Um9RRSGuk7ylhZKU",
-   "title": "Deep in the Dark (feat. LENN V) [Fur Coat Remix]",
-   "artists": [
-    "D-Nox",
-    "Beckers",
-    "LENN V",
-    "Fur Coat"
-   ],
-   "genre": "Progressive House",
-   "bpm": 123,
-   "camelot": "1A",
-   "energy": 0.76,
-   "instrumental": 0.87,
-   "duration_s": 439
-  },
-  {
-   "n": 17,
-   "id": "6pxGh4VRJmkswOKKpmepbs",
-   "title": "All The Little Things - Undercatt Remix",
-   "artists": [
-    "Giorgia Angiuli",
-    "Undercatt"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 123,
-   "camelot": "10B",
-   "energy": 0.77,
-   "instrumental": 0.86,
-   "duration_s": 414
-  },
-  {
-   "n": 18,
-   "id": "0FINAWav6l4FyMdBpRM7GE",
-   "title": "Aura",
-   "artists": [
-    "Avoure"
-   ],
-   "genre": "Progressive House",
-   "bpm": 123,
-   "camelot": "12A",
-   "energy": 0.8,
-   "instrumental": 0.9,
-   "duration_s": 198
-  },
-  {
-   "n": 19,
-   "id": "4zpaEHlbSB981cnB6LVqeV",
-   "title": "Mental Scanning - Rework 2019",
-   "artists": [
-    "Paulo Foltz"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 123,
-   "camelot": "10A",
-   "energy": 0.84,
-   "instrumental": 0.89,
-   "duration_s": 485
-  },
-  {
-   "n": 20,
-   "id": "5cWtZM21FH4YL0aWq3Syfv",
-   "title": "Roar - Adana Twins Remix",
-   "artists": [
-    "Patrice Bäumel",
-    "Adana Twins"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 123,
-   "camelot": "1A",
-   "energy": 0.87,
-   "instrumental": 0.81,
-   "duration_s": 494
-  },
-  {
-   "n": 21,
-   "id": "76sBrPErgHi903y21LW0Iu",
-   "title": "Starbuster",
-   "artists": [
-    "Edu Imbernon"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 123,
-   "camelot": "10B",
-   "energy": 0.87,
-   "instrumental": 0.91,
-   "duration_s": 515
-  },
-  {
-   "n": 22,
-   "id": "03LQOmnsYfIL6j7BZStZsB",
-   "title": "Talkin Bout",
-   "artists": [
-    "Mees Dierdorp"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "11A",
-   "energy": 0.49,
-   "instrumental": 0.65,
-   "duration_s": 375
-  },
-  {
-   "n": 23,
-   "id": "5ehRGTe0TWpurd9V9r9Uzf",
-   "title": "Inhibition",
-   "artists": [
-    "Stephan Jolk"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "3A",
-   "energy": 0.53,
-   "instrumental": 0.89,
-   "duration_s": 423
-  },
-  {
-   "n": 24,
-   "id": "5XWtnEDX7CJC9yK6F7KeK6",
-   "title": "Boavista",
-   "artists": [
-    "Stephan Bodzin"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "4B",
-   "energy": 0.63,
-   "instrumental": 0.92,
-   "duration_s": 458
-  },
-  {
-   "n": 25,
-   "id": "3nnMrqKqb7iA56XVrgvep3",
-   "title": "Planet Earth",
-   "artists": [
-    "Solee"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "12A",
-   "energy": 0.73,
-   "instrumental": 0.9,
-   "duration_s": 402
-  },
-  {
-   "n": 26,
-   "id": "6fgmNIMwDdLQrNzu4U8pcU",
-   "title": "Eating Hooks - Siriusmo Remix - Solomun Edit",
-   "artists": [
-    "Moderat",
-    "Siriusmo",
-    "Solomun"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "4B",
-   "energy": 0.73,
-   "instrumental": 0.65,
-   "duration_s": 422
-  },
-  {
-   "n": 27,
-   "id": "0VsCw4IqlcJ2GeYnQbV5zx",
-   "title": "Waiting For Too Long",
-   "artists": [
-    "Vakabular"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "10B",
-   "energy": 0.78,
-   "instrumental": 0.86,
-   "duration_s": 271
-  },
-  {
-   "n": 28,
-   "id": "7z7H5ErcdLEkq4TZTAcx6M",
-   "title": "Air",
-   "artists": [
-    "Matador"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "4A",
-   "energy": 0.82,
-   "instrumental": 0.92,
-   "duration_s": 447
-  },
-  {
-   "n": 29,
-   "id": "6ziqWx82jgkQYhyIALoraH",
-   "title": "Transmission - Joris Voorn Remix",
-   "artists": [
-    "Eelke Kleijn",
-    "Joris Voorn"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "10B",
-   "energy": 0.84,
-   "instrumental": 0.93,
-   "duration_s": 224
-  },
-  {
-   "n": 30,
-   "id": "6U493mNsh07EBe8JqSdkTi",
-   "title": "De Orde Van De Nacht (Part 2)",
-   "artists": [
-    "Eelke Kleijn"
-   ],
-   "genre": "Melodic House & Techno",
-   "bpm": 124,
-   "camelot": "12A",
-   "energy": 0.93,
-   "instrumental": 0.63,
-   "duration_s": 272
-  },
-  {
    "n": 31,
-   "id": "2Pc744GTIafPnZrNGNdPUJ",
-   "title": "Nova Two",
+   "id": "0N4WxsIzTQg5NvoHjOmYZL",
+   "title": "Set Free - Edit",
    "artists": [
-    "Tale Of Us"
+    "AndMe & Bastian",
+    "Robert Owens"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 125,
-   "camelot": "9A",
-   "energy": 0.49,
-   "instrumental": 0.89,
-   "duration_s": 326
+   "genre": "House",
+   "bpm": 126,
+   "camelot": "9B",
+   "energy": 0.81,
+   "instrumental": 0.56,
+   "duration_s": 191
   },
   {
    "n": 32,
-   "id": "4Tf01ZfpAzRmTfyFcyiZFC",
-   "title": "Housewife on Crystal - Rework",
+   "id": "5XFktAerFHxM4tp7EhzTrh",
+   "title": "Lost",
    "artists": [
-    "M.A.N.D.Y."
+    "RSCL",
+    "it's murph",
+    "Twin Diplomacy",
+    "Jack August"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 125,
-   "camelot": "10B",
-   "energy": 0.61,
-   "instrumental": 0.92,
-   "duration_s": 373
+   "genre": "House",
+   "bpm": 126,
+   "camelot": "10A",
+   "energy": 0.87,
+   "instrumental": 0.49,
+   "duration_s": 153
   },
   {
    "n": 33,
-   "id": "7lGiY5GZbObk9pdSjWFZs0",
-   "title": "The Age Of Innocence",
+   "id": "56BxlyQbuS5QGc1QZ9WgfQ",
+   "title": "Clocks",
    "artists": [
-    "Rob Hes"
+    "Ian Storm",
+    "Ron van den Beuken"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 125,
-   "camelot": "9B",
-   "energy": 0.63,
-   "instrumental": 0.87,
-   "duration_s": 403
+   "genre": "House",
+   "bpm": 126,
+   "camelot": "4A",
+   "energy": 0.94,
+   "instrumental": 0.39,
+   "duration_s": 179
   },
   {
    "n": 34,
-   "id": "1hKOeHFbeGBadMDIeT3NT0",
-   "title": "The Kid and the Planes",
+   "id": "2eZGW2Zqv8W0jjRZ3mGB01",
+   "title": "You Got Me",
    "artists": [
-    "NTO"
+    "Wh0"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 125,
-   "camelot": "10B",
-   "energy": 0.66,
-   "instrumental": 0.89,
-   "duration_s": 486
+   "genre": "Jackin House",
+   "bpm": 126,
+   "camelot": "6A",
+   "energy": 0.95,
+   "instrumental": 0.0,
+   "duration_s": 192
   },
   {
    "n": 35,
-   "id": "16nQcMPdWQ3XllnnvoPRtr",
-   "title": "Extase",
+   "id": "0oCmgl3K9mPPsDIyRVPYTU",
+   "title": "Hey You!",
    "artists": [
-    "Julian Wassermann"
+    "The Cube Guys"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 125,
-   "camelot": "10B",
-   "energy": 0.67,
-   "instrumental": 0.94,
-   "duration_s": 372
+   "genre": "Jackin House",
+   "bpm": 126,
+   "camelot": "4B",
+   "energy": 0.98,
+   "instrumental": 0.89,
+   "duration_s": 444
   },
   {
    "n": 36,
-   "id": "0DXSMJTD1SBU7PNwlgqda9",
-   "title": "Love The Noise - Radio Edit",
+   "id": "2sTEiEN6OTO9Xi7ZE2DFs0",
+   "title": "Save Our Soul - Rework 2021",
    "artists": [
-    "Giorgia Angiuli",
-    "Gardens of God"
+    "Bob Sinclar"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 125,
-   "camelot": "9B",
-   "energy": 0.72,
-   "instrumental": 0.75,
-   "duration_s": 252
+   "genre": "House",
+   "bpm": 126,
+   "camelot": "2A",
+   "energy": 0.99,
+   "instrumental": 0.91,
+   "duration_s": 156
   },
   {
    "n": 37,
-   "id": "6JcHGCnx7iWrtZS26TJGK3",
-   "title": "Gimme Something",
+   "id": "0E1SCTYpxJ9bw5Z3IHYAOL",
+   "title": "Burning - Original Mix",
    "artists": [
-    "Drauf & Dran",
-    "Rich Vom Dorf"
+    "The Cube Guys"
    ],
-   "genre": "Progressive House",
-   "bpm": 125,
-   "camelot": "9B",
-   "energy": 0.73,
-   "instrumental": 0.76,
-   "duration_s": 353
+   "genre": "Jackin House",
+   "bpm": 126,
+   "camelot": "5A",
+   "energy": 0.99,
+   "instrumental": 0.87,
+   "duration_s": 417
   },
   {
    "n": 38,
-   "id": "4umLzOBGXqKqNVAuYJqAGi",
-   "title": "Diamant",
+   "id": "5zw1Yus60yIBjFkdS9Jpjj",
+   "title": "Unlock",
    "artists": [
-    "Stephan Bodzin"
+    "ANOTR"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 125,
-   "camelot": "8B",
-   "energy": 0.83,
-   "instrumental": 0.88,
-   "duration_s": 548
+   "genre": "Nu Disco / Disco",
+   "bpm": 128,
+   "camelot": "8A",
+   "energy": 0.55,
+   "instrumental": 0.65,
+   "duration_s": 223
   },
   {
    "n": 39,
-   "id": "66RlWkGoiQzKKedZR25kPm",
-   "title": "Lose Control (Mixed)",
+   "id": "1EDauZV0EO8vY4LqQOT2h5",
+   "title": "Gkii - Martin Buttrich Blib Dub - Mixed",
    "artists": [
-    "Hannes Bieger",
-    "Luna Semara"
+    "Stevie R",
+    "CERPINTXT",
+    "Martin Buttrich"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 126,
-   "camelot": "9B",
-   "energy": 0.78,
-   "instrumental": 0.8,
-   "duration_s": 404
+   "genre": "Indie Dance",
+   "bpm": 128,
+   "camelot": "3B",
+   "energy": 0.75,
+   "instrumental": 0.9,
+   "duration_s": 90
   },
   {
    "n": 40,
-   "id": "2oRrosZu67qZ1g0FvxFVBS",
-   "title": "Shake This World",
+   "id": "2TEPMRBEN4rQQ3pjbQhX2i",
+   "title": "Icaro",
    "artists": [
-    "Konstantin Sibold"
+    "TIBASKO"
    ],
-   "genre": "Melodic House & Techno",
-   "bpm": 126,
-   "camelot": "3A",
-   "energy": 0.88,
-   "instrumental": 0.85,
-   "duration_s": 345
+   "genre": "House",
+   "bpm": 128,
+   "camelot": "10A",
+   "energy": 0.85,
+   "instrumental": 0.89,
+   "duration_s": 255
   }
  ],
  "week": [

@@ -1,0 +1,684 @@
+{
+ "date": "2027-01-02",
+ "weekday": 5,
+ "weekday_name": "Sábado",
+ "title": "Sábado · side project 🛠️",
+ "description": "Ambient, electronica e downtempo pro projeto pessoal.",
+ "genres": [
+  "Downtempo",
+  "Ambient",
+  "Electronica"
+ ],
+ "playlist_name": "DevOps Radio",
+ "playlist_id": "7D7kQLmpgm0OjGukyzmdDZ",
+ "repo_url": "github.com/dmaax/devops-radio",
+ "duration_min": 249,
+ "tracks": [
+  {
+   "n": 1,
+   "id": "2gb81DReTCiQpzl7L6wMph",
+   "title": "Amare",
+   "artists": [
+    "Hollie Kenniff",
+    "Helios"
+   ],
+   "genre": "Ambient",
+   "bpm": 60,
+   "camelot": "2B",
+   "energy": 0.17,
+   "instrumental": 0.98,
+   "duration_s": 227
+  },
+  {
+   "n": 2,
+   "id": "2cgqE1Pu7V0xeboA5R1T9R",
+   "title": "if it was right",
+   "artists": [
+    "Antent",
+    "Nectry",
+    "thedeathlysilence"
+   ],
+   "genre": "Ambient",
+   "bpm": 70,
+   "camelot": "3B",
+   "energy": 0.09,
+   "instrumental": 0.84,
+   "duration_s": 143
+  },
+  {
+   "n": 3,
+   "id": "1ZcgtURFOOn1CSdJP7WJKF",
+   "title": "Illicity (pt.1)",
+   "artists": [
+    "Extended Spirit"
+   ],
+   "genre": "Downtempo",
+   "bpm": 83,
+   "camelot": "3B",
+   "energy": 0.55,
+   "instrumental": 0.86,
+   "duration_s": 231
+  },
+  {
+   "n": 4,
+   "id": "5hye8OHcobZgpFfB9aCAW7",
+   "title": "Folha de Jurema - Xique-Xique's Dragonfruit Mix",
+   "artists": [
+    "Salvador Araguaya",
+    "Spaniol",
+    "Artéria FM",
+    "Xique-Xique"
+   ],
+   "genre": "Downtempo",
+   "bpm": 90,
+   "camelot": "8A",
+   "energy": 0.48,
+   "instrumental": 0.68,
+   "duration_s": 509
+  },
+  {
+   "n": 5,
+   "id": "6pkQGTGWWFdhFLp8zBvV9k",
+   "title": "Hobolicious",
+   "artists": [
+    "Theo Gramal"
+   ],
+   "genre": "Downtempo",
+   "bpm": 92,
+   "camelot": "9A",
+   "energy": 0.51,
+   "instrumental": 0.86,
+   "duration_s": 443
+  },
+  {
+   "n": 6,
+   "id": "6EoUeqkKpALb2HXWyEYIDk",
+   "title": "Nylon Bell Pot",
+   "artists": [
+    "Ben Hackett"
+   ],
+   "genre": "Ambient",
+   "bpm": 94,
+   "camelot": "10B",
+   "energy": 0.29,
+   "instrumental": 0.92,
+   "duration_s": 218
+  },
+  {
+   "n": 7,
+   "id": "0LnYpTkKV2pioQ0aKMbC0f",
+   "title": "Jojo In The Stars - Hraach Slow Version",
+   "artists": [
+    "Armen Miran",
+    "Hraach"
+   ],
+   "genre": "Downtempo",
+   "bpm": 94,
+   "camelot": "7A",
+   "energy": 0.67,
+   "instrumental": 0.92,
+   "duration_s": 416
+  },
+  {
+   "n": 8,
+   "id": "36OM8gCNPLDYAhuHoj6WJV",
+   "title": "Buteo Buteo - Iorie Remix",
+   "artists": [
+    "Lukas Endhardt",
+    "Iorie"
+   ],
+   "genre": "Downtempo",
+   "bpm": 94,
+   "camelot": "9B",
+   "energy": 0.69,
+   "instrumental": 0.91,
+   "duration_s": 491
+  },
+  {
+   "n": 9,
+   "id": "0PYMIPuZk9AjcmkscMeC3D",
+   "title": "Elysian",
+   "artists": [
+    "Bonobo"
+   ],
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "11A",
+   "energy": 0.37,
+   "instrumental": 0.93,
+   "duration_s": 182
+  },
+  {
+   "n": 10,
+   "id": "6uXBETWr8aySaLnmQyBcqw",
+   "title": "Oued",
+   "artists": [
+    "apaj"
+   ],
+   "genre": "Downtempo",
+   "bpm": 95,
+   "camelot": "7B",
+   "energy": 0.4,
+   "instrumental": 0.87,
+   "duration_s": 432
+  },
+  {
+   "n": 11,
+   "id": "02bRAIc9epcAu5I5LvnApN",
+   "title": "Electric Counterpoint (Rescored and Reimagined by Emanuele Naima): II. Slow",
+   "artists": [
+    "Steve Reich",
+    "EMANUELE NAIMA"
+   ],
+   "genre": "Ambient",
+   "bpm": 96,
+   "camelot": "1B",
+   "energy": 0.62,
+   "instrumental": 0.86,
+   "duration_s": 203
+  },
+  {
+   "n": 12,
+   "id": "30tifs9tO3pIW3gc5HlsTI",
+   "title": "From the Beginning - Extended Version",
+   "artists": [
+    "Zazou",
+    "Just Emma"
+   ],
+   "genre": "Downtempo",
+   "bpm": 98,
+   "camelot": "9B",
+   "energy": 0.35,
+   "instrumental": 0.73,
+   "duration_s": 520
+  },
+  {
+   "n": 13,
+   "id": "2eFD2BNy3BprnK7Nr0V1U4",
+   "title": "Wie Im Traum - Kunterweiß Remix",
+   "artists": [
+    "Deisen",
+    "AKASHA MX",
+    "Kunterweiß"
+   ],
+   "genre": "Downtempo",
+   "bpm": 98,
+   "camelot": "9A",
+   "energy": 0.44,
+   "instrumental": 0.92,
+   "duration_s": 556
+  },
+  {
+   "n": 14,
+   "id": "0UfqtjRY5NA4mxdTrQnTwP",
+   "title": "Parabel",
+   "artists": [
+    "Luca Musto"
+   ],
+   "genre": "Downtempo",
+   "bpm": 99,
+   "camelot": "11B",
+   "energy": 0.49,
+   "instrumental": 0.89,
+   "duration_s": 479
+  },
+  {
+   "n": 15,
+   "id": "4p18xN2XQGTfVPmyCi97hq",
+   "title": "A Spoonful of Honey - Lui Mafuta & Puste Remix",
+   "artists": [
+    "KlangDruide",
+    "Lui Mafuta",
+    "Puste"
+   ],
+   "genre": "Downtempo",
+   "bpm": 99,
+   "camelot": "11A",
+   "energy": 0.64,
+   "instrumental": 0.92,
+   "duration_s": 339
+  },
+  {
+   "n": 16,
+   "id": "5xu3vYCpi6qdWVMNmAJQEq",
+   "title": "Cafe De Anatolia",
+   "artists": [
+    "Rialians on Earth",
+    "Billy Esteban",
+    "Cafe De Anatolia"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "4A",
+   "energy": 0.34,
+   "instrumental": 0.91,
+   "duration_s": 567
+  },
+  {
+   "n": 17,
+   "id": "7f7Apjf3erOg3KbK4Fi46E",
+   "title": "AwoGoyk",
+   "artists": [
+    "LUM"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "11A",
+   "energy": 0.42,
+   "instrumental": 0.88,
+   "duration_s": 375
+  },
+  {
+   "n": 18,
+   "id": "0L4q003vamXtfG1bDXzvF2",
+   "title": "Mr Barron",
+   "artists": [
+    "Jacob Groening"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "4A",
+   "energy": 0.42,
+   "instrumental": 0.42,
+   "duration_s": 370
+  },
+  {
+   "n": 19,
+   "id": "1mjADuO3StnfpD6DX44QKT",
+   "title": "Preludio - Zoe Reijue Remix",
+   "artists": [
+    "Xique-Xique",
+    "Zoe Reijue"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "8A",
+   "energy": 0.46,
+   "instrumental": 0.83,
+   "duration_s": 370
+  },
+  {
+   "n": 20,
+   "id": "5UyTYDB6fdfpWg8f2jN2qW",
+   "title": "Isha - Sangeet's Lost in the Temple Remix",
+   "artists": [
+    "Kapchiz",
+    "kośa records",
+    "Sangeet"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "9B",
+   "energy": 0.48,
+   "instrumental": 0.57,
+   "duration_s": 370
+  },
+  {
+   "n": 21,
+   "id": "6ZIAgA3tIjbJnNQjYxb76B",
+   "title": "La Veleta - Kunterweiß Remix",
+   "artists": [
+    "Oliver Koletzki",
+    "Kunterweiß"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "9B",
+   "energy": 0.56,
+   "instrumental": 0.92,
+   "duration_s": 423
+  },
+  {
+   "n": 22,
+   "id": "1ljBBK6uIhjuxmL7etHP39",
+   "title": "Oriental Tales",
+   "artists": [
+    "Rapossa"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "10B",
+   "energy": 0.6,
+   "instrumental": 0.83,
+   "duration_s": 503
+  },
+  {
+   "n": 23,
+   "id": "1cUNnEPRAvhV9iRjWspIQV",
+   "title": "Under the Surface - Planet Caravan Remix",
+   "artists": [
+    "Feinheitsbrei",
+    "Planet Caravan"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "3A",
+   "energy": 0.63,
+   "instrumental": 0.89,
+   "duration_s": 398
+  },
+  {
+   "n": 24,
+   "id": "4PVJNlD30jL84q1FcsdGJ4",
+   "title": "Lagerfeuer",
+   "artists": [
+    "Deisen"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "10B",
+   "energy": 0.67,
+   "instrumental": 0.82,
+   "duration_s": 434
+  },
+  {
+   "n": 25,
+   "id": "6trpdc70zCTrRBei85bc3f",
+   "title": "The Summer Is Old",
+   "artists": [
+    "Saive",
+    "Kleiber"
+   ],
+   "genre": "Downtempo",
+   "bpm": 100,
+   "camelot": "3B",
+   "energy": 0.69,
+   "instrumental": 0.89,
+   "duration_s": 318
+  },
+  {
+   "n": 26,
+   "id": "620HKdm642mp3k2VYoxxfE",
+   "title": "Odyssey",
+   "artists": [
+    "Rival Consoles"
+   ],
+   "genre": "Electronica",
+   "bpm": 101,
+   "camelot": "9B",
+   "energy": 0.61,
+   "instrumental": 0.9,
+   "duration_s": 282
+  },
+  {
+   "n": 27,
+   "id": "2TuY4P7BF8yAnkWwdMYeLY",
+   "title": "Marabou Blues - Kunterweiß Remix",
+   "artists": [
+    "Theo Gramal",
+    "Timbaba",
+    "Kunterweiß"
+   ],
+   "genre": "Downtempo",
+   "bpm": 103,
+   "camelot": "10A",
+   "energy": 0.31,
+   "instrumental": 0.88,
+   "duration_s": 523
+  },
+  {
+   "n": 28,
+   "id": "7q7ADZ5huqi7bf0vdWHDwZ",
+   "title": "Breathless",
+   "artists": [
+    "Helios",
+    "Hollie Kenniff"
+   ],
+   "genre": "Ambient",
+   "bpm": 105,
+   "camelot": "11B",
+   "energy": 0.3,
+   "instrumental": 0.95,
+   "duration_s": 186
+  },
+  {
+   "n": 29,
+   "id": "5VWVVSABdgccboSdrKGiZH",
+   "title": "Fortune Days",
+   "artists": [
+    "The Glitch Mob"
+   ],
+   "genre": "Electronica",
+   "bpm": 105,
+   "camelot": "12A",
+   "energy": 0.67,
+   "instrumental": 0.81,
+   "duration_s": 383
+  },
+  {
+   "n": 30,
+   "id": "1LjJhtaJdQJZ7jPHV94UpH",
+   "title": "Passing By",
+   "artists": [
+    "Jelena Ciric",
+    "Snorri Hallgrímsson",
+    "Cécile Lacharme",
+    "Oliver Patrice Weder"
+   ],
+   "genre": "Ambient",
+   "bpm": 110,
+   "camelot": "8B",
+   "energy": 0.3,
+   "instrumental": 0.9,
+   "duration_s": 333
+  },
+  {
+   "n": 31,
+   "id": "2puKQ2WQoMrVcEf4LyvX2z",
+   "title": "Roots",
+   "artists": [
+    "Ptr."
+   ],
+   "genre": "Downtempo",
+   "bpm": 110,
+   "camelot": "10A",
+   "energy": 0.53,
+   "instrumental": 0.88,
+   "duration_s": 231
+  },
+  {
+   "n": 32,
+   "id": "4XK1a9vdsiDmhvdkFzGCQh",
+   "title": "Full Circle",
+   "artists": [
+    "George FitzGerald",
+    "Boxed In"
+   ],
+   "genre": "Downtempo",
+   "bpm": 113,
+   "camelot": "7A",
+   "energy": 0.65,
+   "instrumental": 0.86,
+   "duration_s": 293
+  },
+  {
+   "n": 33,
+   "id": "0FMgzGbCh8yNMibGY5L2cM",
+   "title": "What Kinda Music - Jordan Rakei Remix",
+   "artists": [
+    "Tom Misch",
+    "Yussef Dayes"
+   ],
+   "genre": "Downtempo",
+   "bpm": 115,
+   "camelot": "3A",
+   "energy": 0.61,
+   "instrumental": 0.81,
+   "duration_s": 341
+  },
+  {
+   "n": 34,
+   "id": "41FNZsY7w7KaTQ2bjxdR6w",
+   "title": "MOON MUSiC",
+   "artists": [
+    "Coldplay",
+    "Jon Hopkins"
+   ],
+   "genre": "Electronica",
+   "bpm": 120,
+   "camelot": "11A",
+   "energy": 0.25,
+   "instrumental": 0.83,
+   "duration_s": 276
+  },
+  {
+   "n": 35,
+   "id": "6730LysZdBvgjo5MgWo4Tm",
+   "title": "Howler - ANNA Remix",
+   "artists": [
+    "Martin Gore",
+    "ANNA"
+   ],
+   "genre": "Electronica",
+   "bpm": 120,
+   "camelot": "10B",
+   "energy": 0.52,
+   "instrumental": 0.9,
+   "duration_s": 379
+  },
+  {
+   "n": 36,
+   "id": "14Wre255GwZnzmvEIBiob5",
+   "title": "Your Love Will Set You Free (c2's Set U Free RMX)",
+   "artists": [
+    "Caribou"
+   ],
+   "genre": "Electronica",
+   "bpm": 120,
+   "camelot": "10A",
+   "energy": 0.55,
+   "instrumental": 0.76,
+   "duration_s": 402
+  },
+  {
+   "n": 37,
+   "id": "2svaHuH4fOlD0Q6O3ORZRt",
+   "title": "Your Love Will Set You Free - c2's Set U Free RMX",
+   "artists": [
+    "Caribou"
+   ],
+   "genre": "Electronica",
+   "bpm": 120,
+   "camelot": "10A",
+   "energy": 0.55,
+   "instrumental": 0.76,
+   "duration_s": 402
+  },
+  {
+   "n": 38,
+   "id": "0Jd8WLhhbWgDWAPnZuqwCH",
+   "title": "Eternal Spring",
+   "artists": [
+    "Jack Wyllie",
+    "Portico Quartet",
+    "Duncan Bellamy",
+    "Lotte Betts-Dean"
+   ],
+   "genre": "Ambient",
+   "bpm": 122,
+   "camelot": "8B",
+   "energy": 0.54,
+   "instrumental": 0.95,
+   "duration_s": 322
+  },
+  {
+   "n": 39,
+   "id": "4IP7AHGrJugUw0RnstSUWn",
+   "title": "Avante",
+   "artists": [
+    "L_cio"
+   ],
+   "genre": "Ambient",
+   "bpm": 123,
+   "camelot": "9B",
+   "energy": 0.53,
+   "instrumental": 0.9,
+   "duration_s": 427
+  },
+  {
+   "n": 40,
+   "id": "5SQfaEP8LREQlWeVWioKtH",
+   "title": "Simmer - Octo Octa's Bring Forth Peace From Pain Mix",
+   "artists": [
+    "Throwing Snow",
+    "Octo Octa"
+   ],
+   "genre": "Electronica",
+   "bpm": 125,
+   "camelot": "12A",
+   "energy": 0.57,
+   "instrumental": 0.82,
+   "duration_s": 648
+  }
+ ],
+ "week": [
+  {
+   "weekday": 0,
+   "name": "Segunda",
+   "title": "Segunda · aquecendo a sprint ☕",
+   "genres": [
+    "Organic House",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 1,
+   "name": "Terça",
+   "title": "Terça · deep focus 🎧",
+   "genres": [
+    "Minimal / Deep Tech",
+    "Deep House",
+    "Techno (Raw / Deep / Hypnotic)"
+   ]
+  },
+  {
+   "weekday": 2,
+   "name": "Quarta",
+   "title": "Quarta · on-call 🔥",
+   "genres": [
+    "Techno (Peak Time / Driving)",
+    "Hard Techno"
+   ]
+  },
+  {
+   "weekday": 3,
+   "name": "Quinta",
+   "title": "Quinta · flow state 🌊",
+   "genres": [
+    "Melodic House & Techno",
+    "Progressive House"
+   ]
+  },
+  {
+   "weekday": 4,
+   "name": "Sexta",
+   "title": "Sexta · sem deploy hoje 🪩",
+   "genres": [
+    "House",
+    "Nu Disco / Disco",
+    "Indie Dance",
+    "Jackin House"
+   ]
+  },
+  {
+   "weekday": 5,
+   "name": "Sábado",
+   "title": "Sábado · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  },
+  {
+   "weekday": 6,
+   "name": "Domingo",
+   "title": "Domingo · side project 🛠️",
+   "genres": [
+    "Ambient",
+    "Electronica",
+    "Downtempo"
+   ]
+  }
+ ]
+}
